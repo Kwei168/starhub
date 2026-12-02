@@ -248,7 +248,6 @@
  "ttttmr/Wechat2RSS": "tools",
  "unclecode/crawl4ai": "tools",
  "usestrix/strix": "coding",
- "vectorize-io/hindsight": "agent",
  "vercel-labs/agent-skills": "learning",
  "vercel-labs/skills": "agent",
  "vibrantlabsai/ragas": "coding",
@@ -437,5 +436,10 @@
  "Ebony-Vinyl/dsh-our-free-model": "tools",
  "Ebony-Vinyl/EAC-design-world": "video",
  "baidu/Unlimited-SVG": "video",
- "limin112/min-skill": "agent"
+ "limin112/min-skill": "agent",
+ "LanyXiaosheng/bookflow-skill": "content",
+ "vibe-motion/skills": "agent",
+ "robbietilton/Editroom": "video",
+ "cathrynlavery/diagram-design": "frontend",
+ "hindsightai/hindsight": "agent"
 }
