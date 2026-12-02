@@ -247,7 +247,6 @@
  "ttttmr/Wechat2RSS": "tools",
  "unclecode/crawl4ai": "tools",
  "usestrix/strix": "coding",
- "vectorize-io/hindsight": "agent",
  "vercel-labs/agent-skills": "learning",
  "vercel-labs/skills": "agent",
  "vibrantlabsai/ragas": "coding",
@@ -435,5 +434,14 @@
  "zds-xiaoxin/stardust-legacy": "agent",
  "awesomedata/awesome-public-datasets": "info",
  "n8n-io/n8n": "tools",
- "XiaomingX/ai-money-maker-handbook": "learning"
+ "XiaomingX/ai-money-maker-handbook": "learning",
+ "baidu/Unlimited-SVG": "video",
+ "limin112/min-skill": "agent",
+ "LanyXiaosheng/bookflow-skill": "content",
+ "vibe-motion/skills": "agent",
+ "robbietilton/Editroom": "video",
+ "cathrynlavery/diagram-design": "frontend",
+ "hindsightai/hindsight": "agent",
+ "ycsj131419-netizen/city-tourism-film": "video",
+ "win4r/MuseAI-Skills": "agent"
 }
