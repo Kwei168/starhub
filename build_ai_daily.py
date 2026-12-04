@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Generate ai-daily.html from AIHOT 公开 API v1（https://aihot.virxact.com/api/v1/items，
+"""Generate ai-daily.html from AIHOT 公开 API v1（https://aihot.news/api/v1/items，
 匿名只读、无需 Key）+ 多渠道快讯（Hacker News / The Verge / TechCrunch / arXiv /
 36氪 / AtlasNote）。
 API 失败时依次回退 RSS（feed.xml）与本地 ai_daily.json。
@@ -10,6 +10,7 @@ API 失败时依次回退 RSS（feed.xml）与本地 ai_daily.json。
 """
 import html as html_mod
 import datetime
+import gzip
 import json
 import os
 import re
@@ -20,8 +21,8 @@ import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 
-RSS_URL = "https://aihot.virxact.com/feed.xml"  # API 失败时的降级回退
-API_URL = "https://aihot.virxact.com/api/v1/items"  # 公开 API v1，匿名只读
+RSS_URL = "https://aihot.news/feed.xml"  # API 失败时的降级回退
+API_URL = "https://aihot.news/api/v1/items"  # 公开 API v1，匿名只读
 OUT = "ai-daily.html"
 FALLBACK_SRC = "ai_daily.json"  # RSS 失败时回退到本地 JSON
 
@@ -154,6 +155,14 @@ def _zh_typo(s):
     return out
 
 
+def _read_body(r, limit):
+    """读取响应正文；AIHOT 只发压缩内容（gzip），urllib 不会自动解压。"""
+    raw = r.read(limit)
+    if (r.headers.get("Content-Encoding") or "").lower() == "gzip":
+        raw = gzip.decompress(raw)
+    return raw
+
+
 def fetch_api():
     """拉取 AIHOT 公开 API v1 精选条目（匿名只读，无需 Key）。
     取最近 7 天精选，由 _filter_today 统一做 36h 窗口筛选（与 RSS 行为一致）。
@@ -162,10 +171,11 @@ def fetch_api():
     req = urllib.request.Request(url, headers={
         "User-Agent": "Mozilla/5.0 (starhub-auto-update)",
         "Accept": "application/json",
+        "Accept-Encoding": "gzip",
     })
     try:
         with urllib.request.urlopen(req, timeout=20) as r:
-            data = json.loads(r.read(2000000).decode("utf-8", errors="replace"))
+            data = json.loads(_read_body(r, 2000000).decode("utf-8", errors="replace"))
     except Exception as e:
         print("[AI晨报] API 拉取失败: %s" % e, file=sys.stderr)
         return None
@@ -199,10 +209,11 @@ def fetch_rss():
     req = urllib.request.Request(RSS_URL, headers={
         "User-Agent": "Mozilla/5.0 (starhub-auto-update)",
         "Accept": "application/rss+xml, application/xml, text/xml",
+        "Accept-Encoding": "gzip",
     })
     try:
         with urllib.request.urlopen(req, timeout=20) as r:
-            raw = r.read(500000).decode("utf-8", errors="replace")
+            raw = _read_body(r, 500000).decode("utf-8", errors="replace")
     except Exception as e:
         print("[AI晨报] RSS 拉取失败: %s" % e, file=sys.stderr)
         return None
