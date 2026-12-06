@@ -10,6 +10,7 @@
 """
 import collections
 import datetime
+import gzip
 import hashlib
 import html as html_mod
 import json
@@ -58,7 +59,7 @@ TRACKING_FILE = "daily_insight_tracking_history.jsonl"  # 构建质量追踪日�
 CONFIG_FILE = "build_config.json"
 
 # ── AIHOT API ──
-AIHOT_API_URL = "https://aihot.virxact.com/api/v1/items"
+AIHOT_API_URL = "https://aihot.news/api/v1/items"
 
 # ── AGI Hunt 配置 ──
 AGIHUNT_CHANNELS = [
@@ -324,10 +325,14 @@ def _fetch_aihot():
     req = urllib.request.Request(url, headers={
         "User-Agent": "Mozilla/5.0 (starhub-auto-update)",
         "Accept": "application/json",
+        "Accept-Encoding": "gzip",
     })
     try:
         with urllib.request.urlopen(req, timeout=20) as r:
-            data = json.loads(r.read(2000000).decode("utf-8", errors="replace"))
+            raw = r.read(2000000)
+            if (r.headers.get("Content-Encoding") or "").lower() == "gzip":
+                raw = gzip.decompress(raw)
+            data = json.loads(raw.decode("utf-8", errors="replace"))
     except Exception as e:
         print("[每日洞察] AIHOT 拉取失败: %s" % e, file=sys.stderr)
         return []
@@ -481,8 +486,22 @@ def _load_snapshot():
             with open(SNAPSHOT_FILE, "r", encoding="utf-8") as f:
                 snap = json.load(f)
             if snap.get("date") == NOW_BJ.strftime("%Y-%m-%d"):
-                print("[每日洞察] 复用今日快照: %d AIHOT + %d AGI Hunt" % (
-                    len(snap.get("aihot_items", [])), len(snap.get("agihunt_items", []))))
+                if snap.get("aihot_items"):
+                    print("[每日洞察] 复用今日快照: %d AIHOT + %d AGI Hunt" % (
+                        len(snap.get("aihot_items", [])), len(snap.get("agihunt_items", []))))
+                    return snap
+                # 今日快照的 AIHOT 为空（上次抓取失败）：只补抓 AIHOT，AGI Hunt 沿用缓存
+                aihot = _fetch_aihot()
+                if aihot:
+                    snap["aihot_items"] = aihot
+                    snap["fetched_at"] = NOW_BJ.isoformat()
+                    try:
+                        _atomic_write_json(SNAPSHOT_FILE, snap)
+                    except Exception as e:
+                        print("[每日洞察] 快照写回失败: %s" % e, file=sys.stderr)
+                else:
+                    print("[每日洞察] 快照 AIHOT 仍为空，沿用缓存（AGI Hunt %d 条）" % len(
+                        snap.get("agihunt_items", [])), file=sys.stderr)
                 return snap
         except Exception:
             pass
@@ -3026,8 +3045,9 @@ def _llm_phase1(llm, clusters, global_context=None):
     ]
     result = llm.complete(messages, temperature=0.3, max_tokens=4200)
     parsed = _robust_parse_json(result)
-    if not parsed:
-        print("[每日洞察] Phase 1 LLM 输出解析失败", file=sys.stderr)
+    if not isinstance(parsed, dict) or not parsed:
+        print("[每日洞察] Phase 1 LLM 输出解析失败（期望对象，实际 %s）" % type(parsed).__name__,
+              file=sys.stderr)
         return None
     print("[每日洞察] Phase 1 LLM 成功: theme + %d events" % len(parsed.get("events", [])))
     return parsed
