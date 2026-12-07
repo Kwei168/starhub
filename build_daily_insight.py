@@ -3046,8 +3046,8 @@ def _llm_phase1(llm, clusters, global_context=None):
     result = llm.complete(messages, temperature=0.3, max_tokens=4200)
     parsed = _robust_parse_json(result)
     if not isinstance(parsed, dict) or not parsed:
-        print("[每日洞察] Phase 1 LLM 输出解析失败（期望对象，实际 %s）" % type(parsed).__name__,
-              file=sys.stderr)
+        print("[每日洞察] Phase 1 LLM 输出解析失败（期望对象，实际 %s，长度 %d），原始输出前300字: %r" % (
+            type(parsed).__name__, len(result or ""), (result or "")[:300]), file=sys.stderr)
         return None
     print("[每日洞察] Phase 1 LLM 成功: theme + %d events" % len(parsed.get("events", [])))
     return parsed
