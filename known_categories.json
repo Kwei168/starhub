@@ -445,5 +445,9 @@
  "win4r/MuseAI-Skills": "agent",
  "joeseesun/joka": "tools",
  "f/prompts.chat": "info",
- "Aaryan1524/Visualize": "agent"
+ "Aaryan1524/Visualize": "agent",
+ "langbot-app/LangBot": "assistant",
+ "aporiafox/AI-Xue": "learning",
+ "twobirdsfly/Hentai-Park": "media",
+ "sakuraoxo-clio/weiyu-vibevideo-skills": "video"
 }
