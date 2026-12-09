@@ -1,27 +1,27 @@
 {
-  "date": "2026-12-04",
-  "builds": 18,
-  "triggers": 18,
+  "date": "2026-12-10",
+  "builds": 1,
+  "triggers": 1,
   "deploys": 0,
   "refreshes": 0,
   "last_build": {
     "type": "build",
     "mode": "incremental",
-    "duration_s": 396.6,
+    "duration_s": 325.1,
     "sources_total": 952,
-    "sources_fetched": 923,
-    "sources_with_data": 923,
-    "sources_failed": 29,
-    "items_fetched": 16004,
-    "items_snapshot": 9843,
-    "sources_after_gate": 724,
-    "sources_empty_after_gate": 201,
+    "sources_fetched": 924,
+    "sources_with_data": 924,
+    "sources_failed": 28,
+    "items_fetched": 16014,
+    "items_snapshot": 10386,
+    "sources_after_gate": 715,
+    "sources_empty_after_gate": 211,
     "sources_empty_detail": [
       {
         "key": "mcp_spec_rel_18",
         "name": "MCP Specification Releases",
         "n_items": 9,
-        "newest_age_h": 3094.5,
+        "newest_age_h": 3215.4,
         "window_h": 168.0,
         "undatable": 0
       },
@@ -29,7 +29,7 @@
         "key": "juliaevans_0",
         "name": "Julia Evans",
         "n_items": 20,
-        "newest_age_h": 1647.3,
+        "newest_age_h": 1768.3,
         "window_h": 168.0,
         "undatable": 0
       },
@@ -37,7 +37,7 @@
         "key": "overreacted_2",
         "name": "Overreacted",
         "n_items": 30,
-        "newest_age_h": 1863.3,
+        "newest_age_h": 1984.3,
         "window_h": 168.0,
         "undatable": 0
       },
@@ -45,7 +45,7 @@
         "key": "atlasnote_11",
         "name": "AtlasNote",
         "n_items": 30,
-        "newest_age_h": 323.7,
+        "newest_age_h": 444.7,
         "window_h": 72.0,
         "undatable": 0
       },
@@ -53,23 +53,15 @@
         "key": "mozilla_hacks_77",
         "name": "Mozilla Hacks",
         "n_items": 20,
-        "newest_age_h": 2447.8,
+        "newest_age_h": 2568.7,
         "window_h": 168.0,
         "undatable": 0
       },
       {
-        "key": "supabase_blog_79",
-        "name": "Supabase Blog",
-        "n_items": 30,
-        "newest_age_h": 272.3,
-        "window_h": 72.0,
-        "undatable": 0
-      },
-      {
-        "key": "构建被动收入_9",
-        "name": "构建被动收入",
-        "n_items": 30,
-        "newest_age_h": 255.3,
+        "key": "月光博客_15",
+        "name": "月光博客",
+        "n_items": 10,
+        "newest_age_h": 197.0,
         "window_h": 168.0,
         "undatable": 0
       },
@@ -77,23 +69,15 @@
         "key": "扯氮集_25",
         "name": "扯氮集",
         "n_items": 10,
-        "newest_age_h": 220.3,
+        "newest_age_h": 341.3,
         "window_h": 118.7,
         "undatable": 0
       },
       {
-        "key": "太隐_4",
-        "name": "太隐",
+        "key": "疯投圈_29",
+        "name": "疯投圈",
         "n_items": 30,
-        "newest_age_h": 481.3,
-        "window_h": 168.0,
-        "undatable": 0
-      },
-      {
-        "key": "云风的blog_5",
-        "name": "云风的BLOG",
-        "n_items": 15,
-        "newest_age_h": 256.7,
+        "newest_age_h": 282.3,
         "window_h": 168.0,
         "undatable": 0
       },
@@ -101,7 +85,7 @@
         "key": "胡涂说_6",
         "name": "胡涂说",
         "n_items": 30,
-        "newest_age_h": 183.3,
+        "newest_age_h": 304.3,
         "window_h": 168.0,
         "undatable": 0
       },
@@ -109,7 +93,7 @@
         "key": "程序员的喵_7",
         "name": "程序员的喵",
         "n_items": 20,
-        "newest_age_h": 1610.6,
+        "newest_age_h": 1731.6,
         "window_h": 168.0,
         "undatable": 0
       },
@@ -117,7 +101,7 @@
         "key": "oldjblog_8",
         "name": "oldj blog",
         "n_items": 10,
-        "newest_age_h": 1783.9,
+        "newest_age_h": 1904.8,
         "window_h": 168.0,
         "undatable": 0
       },
@@ -125,7 +109,7 @@
         "key": "卡瓦邦噶_13",
         "name": "卡瓦邦噶",
         "n_items": 10,
-        "newest_age_h": 347.4,
+        "newest_age_h": 468.3,
         "window_h": 168.0,
         "undatable": 0
       },
@@ -133,7 +117,7 @@
         "key": "风雪之隅_14",
         "name": "风雪之隅",
         "n_items": 30,
-        "newest_age_h": 845.6,
+        "newest_age_h": 966.5,
         "window_h": 168.0,
         "undatable": 0
       },
@@ -141,7 +125,7 @@
         "key": "离别歌_15",
         "name": "离别歌",
         "n_items": 10,
-        "newest_age_h": 1966.7,
+        "newest_age_h": 2087.6,
         "window_h": 168.0,
         "undatable": 0
       },
@@ -149,15 +133,7 @@
         "key": "hellogithub_17",
         "name": "HelloGitHub",
         "n_items": 30,
-        "newest_age_h": 183.1,
-        "window_h": 168.0,
-        "undatable": 0
-      },
-      {
-        "key": "张鑫旭_18",
-        "name": "张鑫旭",
-        "n_items": 5,
-        "newest_age_h": 171.6,
+        "newest_age_h": 304.1,
         "window_h": 168.0,
         "undatable": 0
       },
@@ -165,15 +141,23 @@
         "key": "mactalk池建强_22",
         "name": "MacTalk池建强",
         "n_items": 10,
-        "newest_age_h": 798.5,
+        "newest_age_h": 919.5,
         "window_h": 168.0,
         "undatable": 0
       },
       {
-        "key": "baiyun_30",
-        "name": "BAI YUN",
-        "n_items": 30,
-        "newest_age_h": 1284.0,
+        "key": "elmagnifico_31",
+        "name": "elmagnifico",
+        "n_items": 10,
+        "newest_age_h": 216.3,
+        "window_h": 96.0,
+        "undatable": 0
+      },
+      {
+        "key": "全栈应用开发_36",
+        "name": "全栈应用开发",
+        "n_items": 20,
+        "newest_age_h": 169.8,
         "window_h": 168.0,
         "undatable": 0
       },
@@ -181,7 +165,7 @@
         "key": "tinyprojects_37",
         "name": "Tiny Projects",
         "n_items": 15,
-        "newest_age_h": 37887.3,
+        "newest_age_h": 38008.3,
         "window_h": 168.0,
         "undatable": 0
       },
@@ -189,7 +173,7 @@
         "key": "笨方法学写作_38",
         "name": "笨方法学写作",
         "n_items": 9,
-        "newest_age_h": 3403.2,
+        "newest_age_h": 3524.2,
         "window_h": 168.0,
         "undatable": 0
       },
@@ -197,15 +181,15 @@
         "key": "西秦公子_39",
         "name": "西秦公子",
         "n_items": 10,
-        "newest_age_h": 487.0,
+        "newest_age_h": 608.0,
         "window_h": 167.4,
         "undatable": 0
       },
       {
-        "key": "golang_weekly_92",
-        "name": "Golang Weekly",
+        "key": "rust_weekly_91",
+        "name": "This Week in Rust",
         "n_items": 4,
-        "newest_age_h": 183.3,
+        "newest_age_h": 179.3,
         "window_h": 168.0,
         "undatable": 0
       },
@@ -213,7 +197,7 @@
         "key": "idaily_1",
         "name": "iDaily",
         "n_items": 30,
-        "newest_age_h": 340.3,
+        "newest_age_h": 461.3,
         "window_h": 72.0,
         "undatable": 0
       },
@@ -221,15 +205,7 @@
         "key": "法广中文_4",
         "name": "法广中文",
         "n_items": 20,
-        "newest_age_h": 1034.1,
-        "window_h": 72.0,
-        "undatable": 0
-      },
-      {
-        "key": "bbc中文_5",
-        "name": "BBC中文",
-        "n_items": 30,
-        "newest_age_h": 1228.7,
+        "newest_age_h": 1155.0,
         "window_h": 72.0,
         "undatable": 0
       },
@@ -237,7 +213,7 @@
         "key": "NHK World_21",
         "name": "NHK World",
         "n_items": 30,
-        "newest_age_h": 2287.0,
+        "newest_age_h": 2408.0,
         "window_h": 168.0,
         "undatable": 0
       },
@@ -245,7 +221,7 @@
         "key": "起朱楼宴宾客_8",
         "name": "起朱楼宴宾客",
         "n_items": 15,
-        "newest_age_h": 555.8,
+        "newest_age_h": 676.8,
         "window_h": 168.0,
         "undatable": 0
       },
@@ -253,15 +229,47 @@
         "key": "前端早读课_7",
         "name": "前端早读课",
         "n_items": 10,
-        "newest_age_h": 519.3,
+        "newest_age_h": 640.3,
         "window_h": 96.0,
+        "undatable": 0
+      },
+      {
+        "key": "歸藏的ai工具箱_9",
+        "name": "歸藏的AI工具箱",
+        "n_items": 10,
+        "newest_age_h": 208.0,
+        "window_h": 168.0,
+        "undatable": 0
+      },
+      {
+        "key": "web3天空之城_17",
+        "name": "Web3天空之城",
+        "n_items": 10,
+        "newest_age_h": 182.2,
+        "window_h": 168.0,
+        "undatable": 0
+      },
+      {
+        "key": "月之暗面_kimi_26",
+        "name": "月之暗面 Kimi",
+        "n_items": 10,
+        "newest_age_h": 174.3,
+        "window_h": 156.0,
+        "undatable": 0
+      },
+      {
+        "key": "deepseek_31",
+        "name": "DeepSeek",
+        "n_items": 10,
+        "newest_age_h": 195.9,
+        "window_h": 168.0,
         "undatable": 0
       },
       {
         "key": "jina_ai_32",
         "name": "Jina AI",
         "n_items": 10,
-        "newest_age_h": 1856.3,
+        "newest_age_h": 1977.3,
         "window_h": 168.0,
         "undatable": 0
       },
@@ -269,23 +277,15 @@
         "key": "语言即世界language_is_world_35",
         "name": "语言即世界language is world",
         "n_items": 10,
-        "newest_age_h": 2127.3,
+        "newest_age_h": 2248.3,
         "window_h": 168.0,
-        "undatable": 0
-      },
-      {
-        "key": "dify_36",
-        "name": "Dify",
-        "n_items": 10,
-        "newest_age_h": 419.8,
-        "window_h": 149.3,
         "undatable": 0
       },
       {
         "key": "通义实验室_38",
         "name": "通义实验室",
         "n_items": 10,
-        "newest_age_h": 3294.4,
+        "newest_age_h": 3415.4,
         "window_h": 147.3,
         "undatable": 0
       },
@@ -293,7 +293,23 @@
         "key": "ai炼金术_44",
         "name": "AI炼金术",
         "n_items": 10,
-        "newest_age_h": 292.5,
+        "newest_age_h": 413.5,
+        "window_h": 168.0,
+        "undatable": 0
+      },
+      {
+        "key": "山行ai_46",
+        "name": "山行AI",
+        "n_items": 10,
+        "newest_age_h": 180.6,
+        "window_h": 72.0,
+        "undatable": 0
+      },
+      {
+        "key": "土猛的员外_47",
+        "name": "土猛的员外",
+        "n_items": 10,
+        "newest_age_h": 208.8,
         "window_h": 168.0,
         "undatable": 0
       },
@@ -301,7 +317,7 @@
         "key": "deeplearningai_48",
         "name": "DeeplearningAI",
         "n_items": 10,
-        "newest_age_h": 2026.6,
+        "newest_age_h": 2147.5,
         "window_h": 72.0,
         "undatable": 0
       },
@@ -309,7 +325,7 @@
         "key": "李继刚_57",
         "name": "李继刚",
         "n_items": 10,
-        "newest_age_h": 1277.3,
+        "newest_age_h": 1398.2,
         "window_h": 168.0,
         "undatable": 0
       },
@@ -317,7 +333,7 @@
         "key": "优设_63",
         "name": "优设",
         "n_items": 10,
-        "newest_age_h": 961.8,
+        "newest_age_h": 1082.8,
         "window_h": 96.0,
         "undatable": 0
       },
@@ -325,23 +341,7 @@
         "key": "体验进阶_64",
         "name": "体验进阶",
         "n_items": 10,
-        "newest_age_h": 2127.0,
-        "window_h": 168.0,
-        "undatable": 0
-      },
-      {
-        "key": "超人的电话亭_65",
-        "name": "超人的电话亭",
-        "n_items": 10,
-        "newest_age_h": 384.7,
-        "window_h": 118.0,
-        "undatable": 0
-      },
-      {
-        "key": "ai产品黄叔_67",
-        "name": "AI产品黄叔",
-        "n_items": 9,
-        "newest_age_h": 265.7,
+        "newest_age_h": 2247.9,
         "window_h": 168.0,
         "undatable": 0
       },
@@ -349,7 +349,7 @@
         "key": "强少来了_68",
         "name": "强少来了",
         "n_items": 10,
-        "newest_age_h": 1958.3,
+        "newest_age_h": 2079.3,
         "window_h": 168.0,
         "undatable": 0
       },
@@ -357,7 +357,7 @@
         "key": "哔哩哔哩技术_70",
         "name": "哔哩哔哩技术",
         "n_items": 10,
-        "newest_age_h": 1091.3,
+        "newest_age_h": 1212.3,
         "window_h": 168.0,
         "undatable": 0
       },
@@ -365,7 +365,7 @@
         "key": "滴滴技术_72",
         "name": "滴滴技术",
         "n_items": 10,
-        "newest_age_h": 603.3,
+        "newest_age_h": 724.3,
         "window_h": 168.0,
         "undatable": 0
       },
@@ -373,7 +373,7 @@
         "key": "奇舞精选_73",
         "name": "奇舞精选",
         "n_items": 10,
-        "newest_age_h": 1183.8,
+        "newest_age_h": 1304.8,
         "window_h": 168.0,
         "undatable": 0
       },
@@ -381,7 +381,7 @@
         "key": "qunar技术沙龙_77",
         "name": "Qunar技术沙龙",
         "n_items": 10,
-        "newest_age_h": 997.4,
+        "newest_age_h": 1118.4,
         "window_h": 168.0,
         "undatable": 0
       },
@@ -389,15 +389,7 @@
         "key": "hellogithub_80",
         "name": "HelloGitHub",
         "n_items": 10,
-        "newest_age_h": 183.1,
-        "window_h": 168.0,
-        "undatable": 0
-      },
-      {
-        "key": "42章经_86",
-        "name": "42章经",
-        "n_items": 10,
-        "newest_age_h": 290.3,
+        "newest_age_h": 304.0,
         "window_h": 168.0,
         "undatable": 0
       },
@@ -405,7 +397,7 @@
         "key": "投资实习所_92",
         "name": "投资实习所",
         "n_items": 10,
-        "newest_age_h": 890.6,
+        "newest_age_h": 1011.6,
         "window_h": 168.0,
         "undatable": 0
       },
@@ -413,7 +405,7 @@
         "key": "43_talks_110",
         "name": "43 Talks",
         "n_items": 10,
-        "newest_age_h": 2070.6,
+        "newest_age_h": 2191.5,
         "window_h": 168.0,
         "undatable": 0
       },
@@ -421,7 +413,7 @@
         "key": "言午_111",
         "name": "言午",
         "n_items": 10,
-        "newest_age_h": 2960.0,
+        "newest_age_h": 3080.9,
         "window_h": 168.0,
         "undatable": 0
       },
@@ -429,23 +421,23 @@
         "key": "思特沃克洞见_112",
         "name": "思特沃克洞见",
         "n_items": 10,
-        "newest_age_h": 707.3,
+        "newest_age_h": 828.3,
         "window_h": 168.0,
+        "undatable": 0
+      },
+      {
+        "key": "draco正在vibecoding_123",
+        "name": "Draco正在VibeCoding",
+        "n_items": 10,
+        "newest_age_h": 176.1,
+        "window_h": 142.3,
         "undatable": 0
       },
       {
         "key": "xiaomi_mimo_139",
         "name": "Xiaomi MiMo",
         "n_items": 10,
-        "newest_age_h": 1712.0,
-        "window_h": 168.0,
-        "undatable": 0
-      },
-      {
-        "key": "钉钉_140",
-        "name": "钉钉",
-        "n_items": 10,
-        "newest_age_h": 372.0,
+        "newest_age_h": 1832.9,
         "window_h": 168.0,
         "undatable": 0
       },
@@ -453,7 +445,7 @@
         "key": "携程技术_142",
         "name": "携程技术",
         "n_items": 10,
-        "newest_age_h": 438.3,
+        "newest_age_h": 559.3,
         "window_h": 168.0,
         "undatable": 0
       },
@@ -461,23 +453,15 @@
         "key": "爱奇艺技术产品团队_144",
         "name": "爱奇艺技术产品团队",
         "n_items": 10,
-        "newest_age_h": 541.3,
+        "newest_age_h": 662.3,
         "window_h": 168.0,
-        "undatable": 0
-      },
-      {
-        "key": "老俞闲话_148",
-        "name": "老俞闲话",
-        "n_items": 10,
-        "newest_age_h": 437.9,
-        "window_h": 81.4,
         "undatable": 0
       },
       {
         "key": "支付宝体验科技_163",
         "name": "支付宝体验科技",
         "n_items": 10,
-        "newest_age_h": 221.7,
+        "newest_age_h": 342.7,
         "window_h": 72.0,
         "undatable": 0
       },
@@ -485,23 +469,23 @@
         "key": "秋芝2046_164",
         "name": "秋芝2046",
         "n_items": 10,
-        "newest_age_h": 243.1,
+        "newest_age_h": 364.1,
         "window_h": 75.7,
+        "undatable": 0
+      },
+      {
+        "key": "吴鲁加_165",
+        "name": "吴鲁加",
+        "n_items": 10,
+        "newest_age_h": 183.3,
+        "window_h": 72.0,
         "undatable": 0
       },
       {
         "key": "高可用架构_168",
         "name": "高可用架构",
         "n_items": 10,
-        "newest_age_h": 3611.4,
-        "window_h": 168.0,
-        "undatable": 0
-      },
-      {
-        "key": "腾讯云中间件_169",
-        "name": "腾讯云中间件",
-        "n_items": 10,
-        "newest_age_h": 415.3,
+        "newest_age_h": 3732.4,
         "window_h": 168.0,
         "undatable": 0
       },
@@ -509,7 +493,7 @@
         "key": "从码农到工匠_177",
         "name": "从码农到工匠",
         "n_items": 10,
-        "newest_age_h": 699.9,
+        "newest_age_h": 820.9,
         "window_h": 104.9,
         "undatable": 0
       },
@@ -517,7 +501,7 @@
         "key": "hellosreagent_179",
         "name": "HelloSREAgent",
         "n_items": 10,
-        "newest_age_h": 276.2,
+        "newest_age_h": 397.1,
         "window_h": 126.0,
         "undatable": 0
       },
@@ -525,7 +509,7 @@
         "key": "刘言飞语_181",
         "name": "刘言飞语",
         "n_items": 10,
-        "newest_age_h": 533.8,
+        "newest_age_h": 654.8,
         "window_h": 168.0,
         "undatable": 0
       },
@@ -533,31 +517,39 @@
         "key": "产品二姐_182",
         "name": "产品二姐",
         "n_items": 10,
-        "newest_age_h": 2077.0,
+        "newest_age_h": 2198.0,
         "window_h": 166.2,
         "undatable": 0
       },
       {
-        "key": "zartbot_195",
-        "name": "zartbot",
+        "key": "产品犬舍_196",
+        "name": "产品犬舍",
         "n_items": 10,
-        "newest_age_h": 319.2,
-        "window_h": 168.0,
-        "undatable": 0
-      },
-      {
-        "key": "字节跳动开源_197",
-        "name": "字节跳动开源",
-        "n_items": 10,
-        "newest_age_h": 413.4,
-        "window_h": 168.0,
+        "newest_age_h": 183.0,
+        "window_h": 72.0,
         "undatable": 0
       },
       {
         "key": "二一的笔记_198",
         "name": "二一的笔记",
         "n_items": 10,
-        "newest_age_h": 341.1,
+        "newest_age_h": 462.0,
+        "window_h": 168.0,
+        "undatable": 0
+      },
+      {
+        "key": "一泽eze_199",
+        "name": "一泽Eze",
+        "n_items": 10,
+        "newest_age_h": 207.4,
+        "window_h": 168.0,
+        "undatable": 0
+      },
+      {
+        "key": "phodal_207",
+        "name": "phodal",
+        "n_items": 10,
+        "newest_age_h": 169.6,
         "window_h": 168.0,
         "undatable": 0
       },
@@ -565,7 +557,7 @@
         "key": "毛有话说_208",
         "name": "毛有话说",
         "n_items": 10,
-        "newest_age_h": 1033.3,
+        "newest_age_h": 1154.3,
         "window_h": 72.0,
         "undatable": 0
       },
@@ -573,15 +565,31 @@
         "key": "泽平宏观_210",
         "name": "泽平宏观",
         "n_items": 6,
-        "newest_age_h": 1031.3,
+        "newest_age_h": 1152.3,
         "window_h": 72.0,
         "undatable": 0
       },
       {
-        "key": "高瓴时间_212",
-        "name": "高瓴时间",
+        "key": "峰瑞资本_211",
+        "name": "峰瑞资本",
         "n_items": 10,
-        "newest_age_h": 1695.8,
+        "newest_age_h": 171.7,
+        "window_h": 168.0,
+        "undatable": 0
+      },
+      {
+        "key": "高瓴创投_213",
+        "name": "高瓴创投",
+        "n_items": 10,
+        "newest_age_h": 222.8,
+        "window_h": 168.0,
+        "undatable": 0
+      },
+      {
+        "key": "郑立涛_226",
+        "name": "郑立涛",
+        "n_items": 10,
+        "newest_age_h": 179.7,
         "window_h": 168.0,
         "undatable": 0
       },
@@ -589,7 +597,7 @@
         "key": "佳芮的创业笔记_227",
         "name": "佳芮的创业笔记",
         "n_items": 10,
-        "newest_age_h": 2617.3,
+        "newest_age_h": 2738.2,
         "window_h": 168.0,
         "undatable": 0
       },
@@ -597,7 +605,7 @@
         "key": "心智工具箱_276",
         "name": "心智工具箱",
         "n_items": 10,
-        "newest_age_h": 461.9,
+        "newest_age_h": 582.8,
         "window_h": 168.0,
         "undatable": 0
       },
@@ -605,7 +613,7 @@
         "key": "陈鲁豫的电影沙发_286",
         "name": "陈鲁豫的电影沙发",
         "n_items": 10,
-        "newest_age_h": 2885.9,
+        "newest_age_h": 3006.9,
         "window_h": 115.7,
         "undatable": 0
       },
@@ -613,7 +621,7 @@
         "key": "饭统戴老板_288",
         "name": "饭统戴老板",
         "n_items": 10,
-        "newest_age_h": 219.3,
+        "newest_age_h": 340.3,
         "window_h": 168.0,
         "undatable": 0
       },
@@ -621,7 +629,7 @@
         "key": "caoz的梦呓_290",
         "name": "caoz的梦呓",
         "n_items": 10,
-        "newest_age_h": 180.9,
+        "newest_age_h": 301.8,
         "window_h": 168.0,
         "undatable": 0
       },
@@ -629,7 +637,7 @@
         "key": "孟岩_292",
         "name": "孟岩",
         "n_items": 10,
-        "newest_age_h": 726.6,
+        "newest_age_h": 847.5,
         "window_h": 168.0,
         "undatable": 0
       },
@@ -637,7 +645,7 @@
         "key": "小众消息_298",
         "name": "小众消息",
         "n_items": 10,
-        "newest_age_h": 220.3,
+        "newest_age_h": 341.2,
         "window_h": 168.0,
         "undatable": 0
       },
@@ -645,7 +653,7 @@
         "key": "investguru_304",
         "name": "investguru",
         "n_items": 10,
-        "newest_age_h": 255.5,
+        "newest_age_h": 376.5,
         "window_h": 168.0,
         "undatable": 0
       },
@@ -653,7 +661,7 @@
         "key": "廖信忠_306",
         "name": "廖信忠",
         "n_items": 10,
-        "newest_age_h": 194.3,
+        "newest_age_h": 315.3,
         "window_h": 144.3,
         "undatable": 0
       },
@@ -661,7 +669,7 @@
         "key": "王建硕_324",
         "name": "王建硕",
         "n_items": 10,
-        "newest_age_h": 2664.3,
+        "newest_age_h": 2785.3,
         "window_h": 72.0,
         "undatable": 0
       },
@@ -669,23 +677,39 @@
         "key": "范冰的二次学习_332",
         "name": "范冰的二次学习",
         "n_items": 10,
-        "newest_age_h": 373.0,
+        "newest_age_h": 494.0,
         "window_h": 72.0,
         "undatable": 0
       },
       {
-        "key": "后浪研究所_352",
-        "name": "后浪研究所",
+        "key": "得到_358",
+        "name": "得到",
         "n_items": 10,
-        "newest_age_h": 365.9,
+        "newest_age_h": 175.8,
         "window_h": 72.0,
         "undatable": 0
       },
       {
-        "key": "屠龙之术_2",
-        "name": "屠龙之术",
+        "key": "张小珺jùn｜商业访谈录_0",
+        "name": "张小珺Jùn｜商业访谈录",
         "n_items": 15,
-        "newest_age_h": 260.8,
+        "newest_age_h": 232.3,
+        "window_h": 168.0,
+        "undatable": 0
+      },
+      {
+        "key": "罗永浩的十字路口_1",
+        "name": "罗永浩的十字路口",
+        "n_items": 15,
+        "newest_age_h": 203.1,
+        "window_h": 168.0,
+        "undatable": 0
+      },
+      {
+        "key": "42章经_3",
+        "name": "42章经",
+        "n_items": 15,
+        "newest_age_h": 267.3,
         "window_h": 168.0,
         "undatable": 0
       },
@@ -693,7 +717,23 @@
         "key": "硬地骇客_4",
         "name": "硬地骇客",
         "n_items": 15,
-        "newest_age_h": 2971.6,
+        "newest_age_h": 3092.6,
+        "window_h": 168.0,
+        "undatable": 0
+      },
+      {
+        "key": "高能量_8",
+        "name": "高能量",
+        "n_items": 15,
+        "newest_age_h": 277.3,
+        "window_h": 168.0,
+        "undatable": 0
+      },
+      {
+        "key": "此话当真_9",
+        "name": "此话当真",
+        "n_items": 15,
+        "newest_age_h": 216.3,
         "window_h": 168.0,
         "undatable": 0
       },
@@ -701,7 +741,31 @@
         "key": "牛油果烤面包_10",
         "name": "牛油果烤面包",
         "n_items": 15,
-        "newest_age_h": 1884.4,
+        "newest_age_h": 2005.4,
+        "window_h": 168.0,
+        "undatable": 0
+      },
+      {
+        "key": "科技乱炖_15",
+        "name": "科技乱炖",
+        "n_items": 15,
+        "newest_age_h": 240.7,
+        "window_h": 168.0,
+        "undatable": 0
+      },
+      {
+        "key": "what's_next｜科技早知道_16",
+        "name": "What's Next｜科技早知道",
+        "n_items": 15,
+        "newest_age_h": 175.3,
+        "window_h": 168.0,
+        "undatable": 0
+      },
+      {
+        "key": "疯投圈_18",
+        "name": "疯投圈",
+        "n_items": 15,
+        "newest_age_h": 282.3,
         "window_h": 168.0,
         "undatable": 0
       },
@@ -709,7 +773,7 @@
         "key": "枫言枫语_20",
         "name": "枫言枫语",
         "n_items": 15,
-        "newest_age_h": 185.9,
+        "newest_age_h": 306.9,
         "window_h": 168.0,
         "undatable": 0
       },
@@ -717,7 +781,7 @@
         "key": "保持偏见_21",
         "name": "保持偏见",
         "n_items": 15,
-        "newest_age_h": 1259.2,
+        "newest_age_h": 1380.2,
         "window_h": 168.0,
         "undatable": 0
       },
@@ -725,7 +789,7 @@
         "key": "三五环_22",
         "name": "三五环",
         "n_items": 15,
-        "newest_age_h": 183.3,
+        "newest_age_h": 304.3,
         "window_h": 168.0,
         "undatable": 0
       },
@@ -733,7 +797,15 @@
         "key": "皮蛋漫游记_23",
         "name": "皮蛋漫游记",
         "n_items": 15,
-        "newest_age_h": 680.3,
+        "newest_age_h": 801.2,
+        "window_h": 168.0,
+        "undatable": 0
+      },
+      {
+        "key": "ai炼金术_24",
+        "name": "AI炼金术",
+        "n_items": 15,
+        "newest_age_h": 170.7,
         "window_h": 168.0,
         "undatable": 0
       },
@@ -741,7 +813,15 @@
         "key": "信号与噪声_26",
         "name": "信号与噪声",
         "n_items": 15,
-        "newest_age_h": 191.3,
+        "newest_age_h": 312.3,
+        "window_h": 168.0,
+        "undatable": 0
+      },
+      {
+        "key": "知行小酒馆_29",
+        "name": "知行小酒馆",
+        "n_items": 15,
+        "newest_age_h": 171.8,
         "window_h": 168.0,
         "undatable": 0
       },
@@ -749,7 +829,15 @@
         "key": "无人知晓_34",
         "name": "无人知晓",
         "n_items": 15,
-        "newest_age_h": 2427.3,
+        "newest_age_h": 2548.3,
+        "window_h": 168.0,
+        "undatable": 0
+      },
+      {
+        "key": "纵横四海_35",
+        "name": "纵横四海",
+        "n_items": 15,
+        "newest_age_h": 200.0,
         "window_h": 168.0,
         "undatable": 0
       },
@@ -757,15 +845,23 @@
         "key": "自我进化论_36",
         "name": "自我进化论",
         "n_items": 15,
-        "newest_age_h": 1995.3,
+        "newest_age_h": 2116.3,
         "window_h": 168.0,
         "undatable": 0
       },
       {
-        "key": "谭立人_40",
-        "name": "谭立人",
+        "key": "慢速生长_38",
+        "name": "慢速生长",
         "n_items": 15,
-        "newest_age_h": 289.5,
+        "newest_age_h": 168.3,
+        "window_h": 168.0,
+        "undatable": 0
+      },
+      {
+        "key": "李诞_41",
+        "name": "李诞",
+        "n_items": 15,
+        "newest_age_h": 192.3,
         "window_h": 168.0,
         "undatable": 0
       },
@@ -773,15 +869,15 @@
         "key": "岩中花述_42",
         "name": "岩中花述",
         "n_items": 15,
-        "newest_age_h": 253.3,
+        "newest_age_h": 374.3,
         "window_h": 168.0,
         "undatable": 0
       },
       {
-        "key": "不合时宜_51",
-        "name": "不合时宜",
+        "key": "天真不天真_52",
+        "name": "天真不天真",
         "n_items": 15,
-        "newest_age_h": 567.3,
+        "newest_age_h": 208.3,
         "window_h": 168.0,
         "undatable": 0
       },
@@ -789,7 +885,7 @@
         "key": "卫诗婕｜漫谈light_the_star_59",
         "name": "卫诗婕｜漫谈Light the Star",
         "n_items": 15,
-        "newest_age_h": 278.8,
+        "newest_age_h": 399.8,
         "window_h": 168.0,
         "undatable": 0
       },
@@ -797,7 +893,7 @@
         "key": "宝玉的分享_383",
         "name": "宝玉的分享",
         "n_items": 30,
-        "newest_age_h": 1095.3,
+        "newest_age_h": 1216.3,
         "window_h": 96.0,
         "undatable": 0
       },
@@ -805,7 +901,15 @@
         "key": "deeplearning_ai_385",
         "name": "deeplearning.ai",
         "n_items": 16,
-        "newest_age_h": 504.3,
+        "newest_age_h": 625.3,
+        "window_h": 168.0,
+        "undatable": 0
+      },
+      {
+        "key": "last_week_in_ai_387",
+        "name": "Last Week in AI",
+        "n_items": 20,
+        "newest_age_h": 198.3,
         "window_h": 168.0,
         "undatable": 0
       },
@@ -813,31 +917,31 @@
         "key": "david_heinemeier_hansson_389",
         "name": "David Heinemeier Hansson",
         "n_items": 30,
-        "newest_age_h": 983.4,
+        "newest_age_h": 1104.4,
         "window_h": 168.0,
         "undatable": 0
       },
       {
-        "key": "martin_fowler_391",
-        "name": "Martin Fowler",
-        "n_items": 30,
-        "newest_age_h": 332.7,
-        "window_h": 72.0,
+        "key": "microsoft_research_blog_396",
+        "name": "Microsoft Research Blog",
+        "n_items": 10,
+        "newest_age_h": 215.2,
+        "window_h": 168.0,
         "undatable": 0
       },
       {
-        "key": "aws_architecture_blog_392",
-        "name": "AWS Architecture Blog",
-        "n_items": 20,
-        "newest_age_h": 332.5,
-        "window_h": 72.0,
-        "undatable": 0
+        "key": "qdrant_417",
+        "name": "Qdrant",
+        "n_items": 30,
+        "newest_age_h": 184.3,
+        "window_h": 168.0,
+        "undatable": 20
       },
       {
         "key": "ai_musings_by_mu_421",
         "name": "AI Musings by Mu",
         "n_items": 20,
-        "newest_age_h": 215.4,
+        "newest_age_h": 336.4,
         "window_h": 168.0,
         "undatable": 0
       },
@@ -845,15 +949,23 @@
         "key": "elevenlabs_blog_424",
         "name": "ElevenLabs Blog",
         "n_items": 30,
-        "newest_age_h": 447.3,
+        "newest_age_h": 568.3,
         "window_h": 168.0,
+        "undatable": 0
+      },
+      {
+        "key": "gino_notes_426",
+        "name": "Gino Notes",
+        "n_items": 30,
+        "newest_age_h": 2416.3,
+        "window_h": 144.0,
         "undatable": 0
       },
       {
         "key": "anthropic_news_428",
         "name": "Anthropic News",
         "n_items": 10,
-        "newest_age_h": 1151.3,
+        "newest_age_h": 1272.3,
         "window_h": 72.0,
         "undatable": 0
       },
@@ -861,7 +973,7 @@
         "key": "ai_at_meta_blog_429",
         "name": "AI at Meta Blog",
         "n_items": 12,
-        "newest_age_h": 3135.3,
+        "newest_age_h": 3256.3,
         "window_h": 168.0,
         "undatable": 0
       },
@@ -869,7 +981,7 @@
         "key": "elevate_430",
         "name": "Elevate",
         "n_items": 20,
-        "newest_age_h": 1227.8,
+        "newest_age_h": 1348.7,
         "window_h": 168.0,
         "undatable": 0
       },
@@ -877,7 +989,7 @@
         "key": "alex_albert_alexalbert_437",
         "name": "Alex Albert(@alexalbert__)",
         "n_items": 30,
-        "newest_age_h": 522.4,
+        "newest_age_h": 643.3,
         "window_h": 72.0,
         "undatable": 0
       },
@@ -885,7 +997,7 @@
         "key": "mike_krieger_mikeyk_439",
         "name": "Mike Krieger(@mikeyk)",
         "n_items": 30,
-        "newest_age_h": 264.7,
+        "newest_age_h": 385.6,
         "window_h": 72.0,
         "undatable": 0
       },
@@ -893,7 +1005,7 @@
         "key": "marc_andreessen_pmarca_441",
         "name": "Marc Andreessen 🇺🇸(@pmarca)",
         "n_items": 30,
-        "newest_age_h": 205.4,
+        "newest_age_h": 326.4,
         "window_h": 72.0,
         "undatable": 0
       },
@@ -901,23 +1013,23 @@
         "key": "andrej_karpathy_karpathy_443",
         "name": "Andrej Karpathy(@karpathy)",
         "n_items": 30,
-        "newest_age_h": 184.2,
+        "newest_age_h": 305.1,
         "window_h": 141.2,
         "undatable": 0
       },
       {
-        "key": "fei_fei_li_drfeifei_448",
-        "name": "Fei-Fei Li(@drfeifei)",
+        "key": "lex_fridman_lexfridman_457",
+        "name": "Lex Fridman(@lexfridman)",
         "n_items": 30,
-        "newest_age_h": 191.3,
-        "window_h": 134.7,
+        "newest_age_h": 185.4,
+        "window_h": 168.0,
         "undatable": 0
       },
       {
         "key": "sualeh_asif_sualehasif996_463",
         "name": "Sualeh Asif(@sualehasif996)",
         "n_items": 21,
-        "newest_age_h": 2585.9,
+        "newest_age_h": 2706.8,
         "window_h": 168.0,
         "undatable": 0
       },
@@ -925,7 +1037,7 @@
         "key": "binyuan_hui_huybery_466",
         "name": "Binyuan Hui(@huybery)",
         "n_items": 27,
-        "newest_age_h": 278.4,
+        "newest_age_h": 399.3,
         "window_h": 168.0,
         "undatable": 0
       },
@@ -933,63 +1045,47 @@
         "key": "ian_goodfellow_goodfellow_ian_469",
         "name": "Ian Goodfellow(@goodfellow_ian)",
         "n_items": 20,
-        "newest_age_h": 350.6,
+        "newest_age_h": 471.5,
         "window_h": 168.0,
         "undatable": 0
       },
       {
-        "key": "berkeley_ai_research_berkeley_ai_471",
-        "name": "Berkeley AI Research(@berkeley_ai)",
-        "n_items": 25,
-        "newest_age_h": 520.4,
-        "window_h": 168.0,
-        "undatable": 0
-      },
-      {
-        "key": "ai_at_meta_aiatmeta_478",
-        "name": "AI at Meta(@AIatMeta)",
-        "n_items": 30,
-        "newest_age_h": 330.4,
-        "window_h": 72.0,
+        "key": "groq_inc_groqinc_470",
+        "name": "Groq Inc(@GroqInc)",
+        "n_items": 28,
+        "newest_age_h": 169.6,
+        "window_h": 142.3,
         "undatable": 0
       },
       {
         "key": "geoffrey_hinton_geoffreyhinton_480",
         "name": "Geoffrey Hinton(@geoffreyhinton)",
         "n_items": 28,
-        "newest_age_h": 1177.2,
+        "newest_age_h": 1298.2,
         "window_h": 168.0,
+        "undatable": 0
+      },
+      {
+        "key": "jina_ai_jinaai_484",
+        "name": "Jina AI(@JinaAI_)",
+        "n_items": 30,
+        "newest_age_h": 206.7,
+        "window_h": 72.0,
         "undatable": 0
       },
       {
         "key": "character_ai_character_ai_491",
         "name": "Character.AI(@character_ai)",
         "n_items": 30,
-        "newest_age_h": 1553.8,
+        "newest_age_h": 1674.8,
         "window_h": 81.1,
-        "undatable": 0
-      },
-      {
-        "key": "v0_v0_513",
-        "name": "v0(@v0)",
-        "n_items": 30,
-        "newest_age_h": 522.6,
-        "window_h": 99.2,
         "undatable": 0
       },
       {
         "key": "hailuo_ai_minimax_hailuo_ai_516",
         "name": "Hailuo AI (MiniMax)(@Hailuo_AI)",
         "n_items": 30,
-        "newest_age_h": 189.1,
-        "window_h": 72.0,
-        "undatable": 0
-      },
-      {
-        "key": "lovartai_lovart_ai_522",
-        "name": "LovartAI(@lovart_ai)",
-        "n_items": 30,
-        "newest_age_h": 404.0,
+        "newest_age_h": 310.0,
         "window_h": 72.0,
         "undatable": 0
       },
@@ -997,7 +1093,7 @@
         "key": "aman_sanger_amanrsanger_525",
         "name": "Aman Sanger(@amanrsanger)",
         "n_items": 25,
-        "newest_age_h": 2735.4,
+        "newest_age_h": 2856.4,
         "window_h": 168.0,
         "undatable": 0
       },
@@ -1005,7 +1101,15 @@
         "key": "google_ai_developers_googleaidevs_533",
         "name": "Google AI Developers(@googleaidevs)",
         "n_items": 30,
-        "newest_age_h": 1772.5,
+        "newest_age_h": 1893.4,
+        "window_h": 72.0,
+        "undatable": 0
+      },
+      {
+        "key": "eric_jing_ericjing_ai_536",
+        "name": "Eric Jing(@ericjing_ai)",
+        "n_items": 30,
+        "newest_age_h": 191.3,
         "window_h": 72.0,
         "undatable": 0
       },
@@ -1013,7 +1117,7 @@
         "key": "jim_fan_drjimfan_538",
         "name": "Jim Fan(@DrJimFan)",
         "n_items": 30,
-        "newest_age_h": 238.8,
+        "newest_age_h": 359.8,
         "window_h": 72.0,
         "undatable": 0
       },
@@ -1021,7 +1125,7 @@
         "key": "deepseek_deepseek_ai_542",
         "name": "DeepSeek(@deepseek_ai)",
         "n_items": 30,
-        "newest_age_h": 504.9,
+        "newest_age_h": 625.8,
         "window_h": 72.0,
         "undatable": 0
       },
@@ -1029,7 +1133,7 @@
         "key": "skywork_skywork_ai_545",
         "name": "Skywork(@Skywork_ai)",
         "n_items": 30,
-        "newest_age_h": 1209.1,
+        "newest_age_h": 1330.0,
         "window_h": 72.0,
         "undatable": 0
       },
@@ -1037,7 +1141,7 @@
         "key": "cat_catwu_549",
         "name": "cat(@_catwu)",
         "n_items": 30,
-        "newest_age_h": 710.9,
+        "newest_age_h": 831.8,
         "window_h": 95.6,
         "undatable": 0
       },
@@ -1045,7 +1149,7 @@
         "key": "augment_code_augmentcode_550",
         "name": "Augment Code(@augmentcode)",
         "n_items": 30,
-        "newest_age_h": 1368.2,
+        "newest_age_h": 1489.1,
         "window_h": 72.0,
         "undatable": 0
       },
@@ -1053,39 +1157,31 @@
         "key": "poe_poe_platform_555",
         "name": "Poe(@poe_platform)",
         "n_items": 30,
-        "newest_age_h": 2063.6,
+        "newest_age_h": 2184.6,
         "window_h": 81.1,
-        "undatable": 0
-      },
-      {
-        "key": "replicate_replicate_557",
-        "name": "Replicate(@replicate)",
-        "n_items": 30,
-        "newest_age_h": 353.0,
-        "window_h": 72.0,
         "undatable": 0
       },
       {
         "key": "lilian_weng_lilianweng_560",
         "name": "Lilian Weng(@lilianweng)",
         "n_items": 30,
-        "newest_age_h": 3110.4,
+        "newest_age_h": 3231.3,
         "window_h": 168.0,
+        "undatable": 0
+      },
+      {
+        "key": "sahil_lavingia_shl_569",
+        "name": "Sahil Lavingia(@shl)",
+        "n_items": 30,
+        "newest_age_h": 258.3,
+        "window_h": 72.0,
         "undatable": 0
       },
       {
         "key": "jan_leike_janleike_576",
         "name": "Jan Leike(@janleike)",
         "n_items": 30,
-        "newest_age_h": 330.3,
-        "window_h": 72.0,
-        "undatable": 0
-      },
-      {
-        "key": "richard_socher_richardsocher_577",
-        "name": "Richard Socher(@RichardSocher)",
-        "n_items": 30,
-        "newest_age_h": 191.2,
+        "newest_age_h": 451.3,
         "window_h": 72.0,
         "undatable": 0
       },
@@ -1093,23 +1189,23 @@
         "key": "adam_d_angelo_adamdangelo_579",
         "name": "Adam D'Angelo(@adamdangelo)",
         "n_items": 18,
-        "newest_age_h": 375.1,
+        "newest_age_h": 496.1,
         "window_h": 168.0,
-        "undatable": 0
-      },
-      {
-        "key": "martin_fowler_martinfowler_585",
-        "name": "Martin Fowler(@martinfowler)",
-        "n_items": 30,
-        "newest_age_h": 332.5,
-        "window_h": 72.0,
         "undatable": 0
       },
       {
         "key": "abyss的小屋_603",
         "name": "Abyss的小屋",
         "n_items": 10,
-        "newest_age_h": 1138.9,
+        "newest_age_h": 1259.8,
+        "window_h": 168.0,
+        "undatable": 0
+      },
+      {
+        "key": "amiya的书桌_604",
+        "name": "Amiya的书桌",
+        "n_items": 30,
+        "newest_age_h": 232.3,
         "window_h": 168.0,
         "undatable": 0
       },
@@ -1117,15 +1213,31 @@
         "key": "android_performance_605",
         "name": "Android Performance",
         "n_items": 30,
-        "newest_age_h": 479.3,
+        "newest_age_h": 600.3,
         "window_h": 72.0,
+        "undatable": 0
+      },
+      {
+        "key": "bboysoul_s_blog_606",
+        "name": "Bboysoul's Blog",
+        "n_items": 20,
+        "newest_age_h": 222.3,
+        "window_h": 72.0,
+        "undatable": 0
+      },
+      {
+        "key": "canva_engineering_blog_607",
+        "name": "Canva - Engineering Blog",
+        "n_items": 10,
+        "newest_age_h": 229.3,
+        "window_h": 168.0,
         "undatable": 0
       },
       {
         "key": "engineering_at_slack_608",
         "name": "Engineering at Slack",
         "n_items": 8,
-        "newest_age_h": 3431.1,
+        "newest_age_h": 3552.1,
         "window_h": 168.0,
         "undatable": 0
       },
@@ -1133,7 +1245,7 @@
         "key": "eric_s_blog_609",
         "name": "Eric's Blog",
         "n_items": 30,
-        "newest_age_h": 447.3,
+        "newest_age_h": 568.3,
         "window_h": 72.0,
         "undatable": 0
       },
@@ -1141,7 +1253,7 @@
         "key": "etsy_engineering_code_as_craft_610",
         "name": "Etsy Engineering | Code as Craft",
         "n_items": 20,
-        "newest_age_h": 1585.9,
+        "newest_age_h": 1706.8,
         "window_h": 168.0,
         "undatable": 0
       },
@@ -1149,23 +1261,23 @@
         "key": "icodex_前端技术博客_专注_react_typescript_ai_与性能优化_blog_611",
         "name": "icodex | 前端技术博客 | 专注 React、TypeScript、AI 与性能优化 Blog",
         "n_items": 20,
-        "newest_age_h": 1647.3,
+        "newest_age_h": 1768.3,
         "window_h": 168.0,
         "undatable": 0
       },
       {
-        "key": "python_insider_618",
-        "name": "Python Insider",
-        "n_items": 30,
-        "newest_age_h": 447.3,
-        "window_h": 72.0,
+        "key": "liesauer_s_blog_613",
+        "name": "LiesAuer's Blog",
+        "n_items": 10,
+        "newest_age_h": 270.4,
+        "window_h": 168.0,
         "undatable": 0
       },
       {
         "key": "rust_blog_619",
         "name": "Rust Blog",
         "n_items": 10,
-        "newest_age_h": 183.3,
+        "newest_age_h": 304.3,
         "window_h": 168.0,
         "undatable": 0
       },
@@ -1173,7 +1285,7 @@
         "key": "rxliuli_blog_620",
         "name": "rxliuli blog",
         "n_items": 20,
-        "newest_age_h": 2518.5,
+        "newest_age_h": 2639.5,
         "window_h": 147.7,
         "undatable": 0
       },
@@ -1181,7 +1293,7 @@
         "key": "ryanuo_621",
         "name": "RYANUO",
         "n_items": 30,
-        "newest_age_h": 441.1,
+        "newest_age_h": 562.1,
         "window_h": 72.0,
         "undatable": 0
       },
@@ -1189,7 +1301,7 @@
         "key": "sjdhome_623",
         "name": "sjdhome",
         "n_items": 23,
-        "newest_age_h": 872.9,
+        "newest_age_h": 993.8,
         "window_h": 168.0,
         "undatable": 0
       },
@@ -1197,15 +1309,23 @@
         "key": "spotify_engineering_625",
         "name": "Spotify Engineering",
         "n_items": 5,
-        "newest_age_h": 169.3,
+        "newest_age_h": 290.2,
         "window_h": 168.0,
+        "undatable": 0
+      },
+      {
+        "key": "taxodium_627",
+        "name": "Taxodium",
+        "n_items": 15,
+        "newest_age_h": 288.4,
+        "window_h": 72.0,
         "undatable": 0
       },
       {
         "key": "the_airbnb_tech_blog_medium_628",
         "name": "The Airbnb Tech Blog - Medium",
         "n_items": 10,
-        "newest_age_h": 405.3,
+        "newest_age_h": 526.2,
         "window_h": 168.0,
         "undatable": 0
       },
@@ -1213,15 +1333,7 @@
         "key": "usubeni_fantasy_633",
         "name": "Usubeni Fantasy",
         "n_items": 20,
-        "newest_age_h": 605.5,
-        "window_h": 168.0,
-        "undatable": 0
-      },
-      {
-        "key": "农码生涯_无酒无花_the_coding_life_no_wine_no_shine_637",
-        "name": "农码生涯，无酒无花 – The coding life, no wine, no shine.",
-        "n_items": 10,
-        "newest_age_h": 2595.8,
+        "newest_age_h": 726.4,
         "window_h": 168.0,
         "undatable": 0
       },
@@ -1229,7 +1341,7 @@
         "key": "千里之豪的格物垛_638",
         "name": "千里之豪的格物垛",
         "n_items": 10,
-        "newest_age_h": 282.9,
+        "newest_age_h": 403.8,
         "window_h": 168.0,
         "undatable": 0
       },
@@ -1237,7 +1349,7 @@
         "key": "后端技术杂谈_639",
         "name": "后端技术杂谈",
         "n_items": 20,
-        "newest_age_h": 1873.4,
+        "newest_age_h": 1994.3,
         "window_h": 168.0,
         "undatable": 0
       },
@@ -1245,7 +1357,7 @@
         "key": "喵喵小站_博客志_641",
         "name": "喵喵小站・博客志",
         "n_items": 10,
-        "newest_age_h": 173.8,
+        "newest_age_h": 294.7,
         "window_h": 168.0,
         "undatable": 0
       },
@@ -1253,7 +1365,7 @@
         "key": "夜法之书_642",
         "name": "夜法之书",
         "n_items": 10,
-        "newest_age_h": 2029.3,
+        "newest_age_h": 2150.3,
         "window_h": 168.0,
         "undatable": 0
       },
@@ -1261,39 +1373,15 @@
         "key": "如有乐享_643",
         "name": "如有乐享",
         "n_items": 10,
-        "newest_age_h": 181.7,
-        "window_h": 168.0,
+        "newest_age_h": 302.6,
+        "window_h": 144.3,
         "undatable": 0
       },
       {
         "key": "寒夜雨_644",
         "name": "寒夜雨",
         "n_items": 10,
-        "newest_age_h": 175.5,
-        "window_h": 168.0,
-        "undatable": 0
-      },
-      {
-        "key": "张洪heo_645",
-        "name": "张洪Heo",
-        "n_items": 20,
-        "newest_age_h": 439.3,
-        "window_h": 135.0,
-        "undatable": 0
-      },
-      {
-        "key": "张鑫旭_鑫空间_鑫生活_646",
-        "name": "张鑫旭-鑫空间-鑫生活",
-        "n_items": 5,
-        "newest_age_h": 171.6,
-        "window_h": 168.0,
-        "undatable": 0
-      },
-      {
-        "key": "王圆圆_iconpik_648",
-        "name": "王圆圆 - ICONPIK",
-        "n_items": 15,
-        "newest_age_h": 341.4,
+        "newest_age_h": 296.5,
         "window_h": 168.0,
         "undatable": 0
       },
@@ -1301,39 +1389,31 @@
         "key": "皓子的小站_650",
         "name": "皓子的小站",
         "n_items": 30,
-        "newest_age_h": 642.2,
+        "newest_age_h": 763.1,
         "window_h": 168.0,
         "undatable": 0
       },
       {
-        "key": "维基萌_652",
-        "name": "维基萌",
-        "n_items": 10,
-        "newest_age_h": 206.7,
-        "window_h": 150.7,
-        "undatable": 0
-      },
-      {
-        "key": "豌豆花下猫_655",
-        "name": "豌豆花下猫",
-        "n_items": 30,
-        "newest_age_h": 1551.3,
-        "window_h": 168.0,
-        "undatable": 0
-      },
-      {
-        "key": "阁子_656",
-        "name": "阁子",
+        "key": "粥里有勺糖_651",
+        "name": "粥里有勺糖",
         "n_items": 20,
-        "newest_age_h": 340.3,
-        "window_h": 72.0,
+        "newest_age_h": 219.2,
+        "window_h": 168.0,
+        "undatable": 0
+      },
+      {
+        "key": "虹墨空间站_654",
+        "name": "虹墨空间站",
+        "n_items": 10,
+        "newest_age_h": 218.3,
+        "window_h": 168.0,
         "undatable": 0
       },
       {
         "key": "鸟窝_657",
         "name": "鸟窝",
         "n_items": 20,
-        "newest_age_h": 1666.5,
+        "newest_age_h": 1787.5,
         "window_h": 72.0,
         "undatable": 0
       },
@@ -1341,15 +1421,31 @@
         "key": "黑羽的个人博客_658",
         "name": "黑羽的个人博客",
         "n_items": 20,
-        "newest_age_h": 1828.1,
+        "newest_age_h": 1949.0,
         "window_h": 168.0,
+        "undatable": 0
+      },
+      {
+        "key": "安全客_664",
+        "name": "安全客",
+        "n_items": 20,
+        "newest_age_h": 181.9,
+        "window_h": 72.0,
+        "undatable": 0
+      },
+      {
+        "key": "61_s_life_690",
+        "name": "61’s life",
+        "n_items": 30,
+        "newest_age_h": 222.7,
+        "window_h": 116.5,
         "undatable": 0
       },
       {
         "key": "jax_691",
         "name": "jax",
         "n_items": 10,
-        "newest_age_h": 2639.4,
+        "newest_age_h": 2760.3,
         "window_h": 168.0,
         "undatable": 0
       },
@@ -1357,7 +1453,7 @@
         "key": "知足常乐_水星投资理财的基本意念_696",
         "name": "知足常乐-水星投资理财的基本意念",
         "n_items": 13,
-        "newest_age_h": 218.9,
+        "newest_age_h": 339.9,
         "window_h": 168.0,
         "undatable": 0
       },
@@ -1365,7 +1461,7 @@
         "key": "abb00717_699",
         "name": "ABB00717",
         "n_items": 30,
-        "newest_age_h": 1898.0,
+        "newest_age_h": 2018.9,
         "window_h": 116.7,
         "undatable": 0
       },
@@ -1373,15 +1469,31 @@
         "key": "dort_的博客_701",
         "name": "Dort 的博客",
         "n_items": 15,
-        "newest_age_h": 1839.3,
+        "newest_age_h": 1960.3,
         "window_h": 168.0,
         "undatable": 0
       },
       {
-        "key": "justzht_s_echochamber_705",
-        "name": "JustZht's EchoChamber",
-        "n_items": 15,
-        "newest_age_h": 513.6,
+        "key": "happy_xiao_702",
+        "name": "happy xiao",
+        "n_items": 6,
+        "newest_age_h": 248.8,
+        "window_h": 168.0,
+        "undatable": 0
+      },
+      {
+        "key": "jake_blog_703",
+        "name": "Jake blog",
+        "n_items": 20,
+        "newest_age_h": 211.3,
+        "window_h": 168.0,
+        "undatable": 0
+      },
+      {
+        "key": "jame_704",
+        "name": "Jame",
+        "n_items": 26,
+        "newest_age_h": 184.3,
         "window_h": 168.0,
         "undatable": 0
       },
@@ -1389,7 +1501,7 @@
         "key": "m_x_chris_an_emacser_706",
         "name": "M-x Chris-An-Emacser",
         "n_items": 20,
-        "newest_age_h": 369.7,
+        "newest_age_h": 490.7,
         "window_h": 168.0,
         "undatable": 0
       },
@@ -1397,23 +1509,7 @@
         "key": "shuibaco_水八口_708",
         "name": "Shuibaco • 水八口",
         "n_items": 10,
-        "newest_age_h": 197.9,
-        "window_h": 168.0,
-        "undatable": 0
-      },
-      {
-        "key": "一派胡言_blog_710",
-        "name": "一派胡言 · Blog",
-        "n_items": 10,
-        "newest_age_h": 241.9,
-        "window_h": 168.0,
-        "undatable": 0
-      },
-      {
-        "key": "卢昌海个人主页_712",
-        "name": "卢昌海个人主页",
-        "n_items": 30,
-        "newest_age_h": 240.2,
+        "newest_age_h": 318.9,
         "window_h": 168.0,
         "undatable": 0
       },
@@ -1421,7 +1517,7 @@
         "key": "印记_713",
         "name": "印记",
         "n_items": 20,
-        "newest_age_h": 807.3,
+        "newest_age_h": 928.3,
         "window_h": 168.0,
         "undatable": 0
       },
@@ -1429,7 +1525,15 @@
         "key": "四喜丸子_714",
         "name": "四喜丸子",
         "n_items": 30,
-        "newest_age_h": 2631.3,
+        "newest_age_h": 2752.3,
+        "window_h": 168.0,
+        "undatable": 0
+      },
+      {
+        "key": "如鱼饮水_715",
+        "name": "如鱼饮水",
+        "n_items": 20,
+        "newest_age_h": 201.9,
         "window_h": 168.0,
         "undatable": 0
       },
@@ -1437,31 +1541,7 @@
         "key": "廊桥遗梦_717",
         "name": "廊桥遗梦",
         "n_items": 15,
-        "newest_age_h": 2357.0,
-        "window_h": 168.0,
-        "undatable": 0
-      },
-      {
-        "key": "梅之夏_718",
-        "name": "梅之夏",
-        "n_items": 20,
-        "newest_age_h": 181.2,
-        "window_h": 72.0,
-        "undatable": 0
-      },
-      {
-        "key": "涵哲子居_719",
-        "name": "涵哲子居",
-        "n_items": 25,
-        "newest_age_h": 687.3,
-        "window_h": 168.0,
-        "undatable": 0
-      },
-      {
-        "key": "資工小廢物_jn_721",
-        "name": "資工小廢物 - JN",
-        "n_items": 30,
-        "newest_age_h": 177.1,
+        "newest_age_h": 2478.0,
         "window_h": 168.0,
         "undatable": 0
       },
@@ -1469,7 +1549,7 @@
         "key": "闲人life_722",
         "name": "闲人LIFE",
         "n_items": 25,
-        "newest_age_h": 643.3,
+        "newest_age_h": 764.3,
         "window_h": 168.0,
         "undatable": 0
       },
@@ -1477,7 +1557,7 @@
         "key": "shinekid_729",
         "name": "ShineKid",
         "n_items": 20,
-        "newest_age_h": 323.0,
+        "newest_age_h": 443.9,
         "window_h": 91.7,
         "undatable": 0
       },
@@ -1485,39 +1565,31 @@
         "key": "tripper_press_take_photo_think_seriously_730",
         "name": "Tripper Press - Take Photo, Think Seriously.",
         "n_items": 21,
-        "newest_age_h": 2343.3,
+        "newest_age_h": 2464.3,
         "window_h": 168.0,
         "undatable": 0
       },
       {
-        "key": "先生制造_732",
-        "name": "先生制造",
-        "n_items": 20,
-        "newest_age_h": 253.3,
-        "window_h": 168.0,
-        "undatable": 0
-      },
-      {
-        "key": "静风说_734",
-        "name": "静风说",
-        "n_items": 10,
-        "newest_age_h": 482.5,
-        "window_h": 168.0,
-        "undatable": 0
-      },
-      {
-        "key": "arthur_s_review_745",
-        "name": "Arthur's Review",
+        "key": "darknet_diaries_735",
+        "name": "Darknet Diaries",
         "n_items": 30,
-        "newest_age_h": 288.0,
-        "window_h": 111.9,
+        "newest_age_h": 200.3,
+        "window_h": 168.0,
         "undatable": 0
       },
       {
         "key": "data4fun_746",
         "name": "Data4Fun",
         "n_items": 20,
-        "newest_age_h": 343.3,
+        "newest_age_h": 464.2,
+        "window_h": 168.0,
+        "undatable": 0
+      },
+      {
+        "key": "for_the_zero的个人博客_748",
+        "name": "for_the_zero的个人博客",
+        "n_items": 30,
+        "newest_age_h": 264.3,
         "window_h": 168.0,
         "undatable": 0
       },
@@ -1525,7 +1597,7 @@
         "key": "rokcso_s_blog_749",
         "name": "Rokcso's Blog",
         "n_items": 10,
-        "newest_age_h": 1045.3,
+        "newest_age_h": 1166.3,
         "window_h": 168.0,
         "undatable": 0
       },
@@ -1533,31 +1605,23 @@
         "key": "sekyoro的博客小屋_750",
         "name": "Sekyoro的博客小屋",
         "n_items": 20,
-        "newest_age_h": 1295.6,
+        "newest_age_h": 1416.5,
         "window_h": 168.0,
         "undatable": 0
       },
       {
-        "key": "冰冻大西瓜_753",
-        "name": "冰冻大西瓜",
+        "key": "创见思考_怎样度过这一生_754",
+        "name": "创见思考——怎样度过这一生",
         "n_items": 30,
-        "newest_age_h": 2122.1,
-        "window_h": 72.0,
-        "undatable": 0
-      },
-      {
-        "key": "翔宇工作流_758",
-        "name": "翔宇工作流",
-        "n_items": 15,
-        "newest_age_h": 181.7,
-        "window_h": 72.0,
+        "newest_age_h": 169.7,
+        "window_h": 105.1,
         "undatable": 0
       },
       {
         "key": "阿尔的代码屋_全栈技术笔记_760",
         "name": "阿尔的代码屋 | 全栈技术笔记",
         "n_items": 20,
-        "newest_age_h": 626.0,
+        "newest_age_h": 747.0,
         "window_h": 72.0,
         "undatable": 0
       },
@@ -1565,7 +1629,7 @@
         "key": "fragmented_ai_developer_podcast_763",
         "name": "Fragmented - AI Developer Podcast",
         "n_items": 23,
-        "newest_age_h": 1095.3,
+        "newest_age_h": 1216.3,
         "window_h": 168.0,
         "undatable": 0
       },
@@ -1573,7 +1637,23 @@
         "key": "大橘和朋友们的周刊_764",
         "name": "大橘和朋友们的周刊",
         "n_items": 5,
-        "newest_age_h": 3495.3,
+        "newest_age_h": 3616.3,
+        "window_h": 168.0,
+        "undatable": 0
+      },
+      {
+        "key": "astro_blog_790",
+        "name": "Astro Blog",
+        "n_items": 30,
+        "newest_age_h": 232.3,
+        "window_h": 168.0,
+        "undatable": 0
+      },
+      {
+        "key": "svelte_blog_791",
+        "name": "Svelte Blog",
+        "n_items": 30,
+        "newest_age_h": 208.3,
         "window_h": 168.0,
         "undatable": 0
       },
@@ -1581,7 +1661,7 @@
         "key": "nuxt_blog_792",
         "name": "Nuxt Blog",
         "n_items": 30,
-        "newest_age_h": 279.3,
+        "newest_age_h": 400.3,
         "window_h": 168.0,
         "undatable": 0
       },
@@ -1589,15 +1669,23 @@
         "key": "tailwind_css_blog_793",
         "name": "Tailwind CSS Blog",
         "n_items": 30,
-        "newest_age_h": 2066.1,
+        "newest_age_h": 2187.0,
         "window_h": 168.0,
+        "undatable": 0
+      },
+      {
+        "key": "dribbble_stories_796",
+        "name": "Dribbble Stories",
+        "n_items": 20,
+        "newest_age_h": 203.4,
+        "window_h": 72.0,
         "undatable": 0
       },
       {
         "key": "react_blog_798",
         "name": "React Blog",
         "n_items": 24,
-        "newest_age_h": 2079.3,
+        "newest_age_h": 2200.3,
         "window_h": 168.0,
         "undatable": 0
       },
@@ -1605,53 +1693,37 @@
         "key": "go_blog_800",
         "name": "Go Blog",
         "n_items": 10,
-        "newest_age_h": 591.3,
+        "newest_age_h": 712.3,
         "window_h": 168.0,
-        "undatable": 0
-      },
-      {
-        "key": "security_spoken_928",
-        "name": "Security, Spoken",
-        "n_items": 30,
-        "newest_age_h": 269.3,
-        "window_h": 96.0,
         "undatable": 0
       },
       {
         "key": "ev_news_933",
         "name": "ev.news",
         "n_items": 30,
-        "newest_age_h": 445.3,
+        "newest_age_h": 566.3,
         "window_h": 72.0,
         "undatable": 0
       }
     ],
-    "items_after_gate": 9863,
-    "items_le_base_h": 9607,
-    "items_base_to_hard_h": 256,
-    "items_over_hard_h": 0,
-    "history_before": 11640,
-    "history_after": 11767,
-    "history_expired": 75,
-    "trans_cache_hit": 8524,
+    "items_after_gate": 10423,
+    "items_le_base_h": 10135,
+    "items_base_to_hard_h": 287,
+    "items_over_hard_h": 1,
+    "history_before": 19030,
+    "history_after": 19120,
+    "history_expired": 232,
+    "trans_cache_hit": 8632,
     "trans_cache_size": 30000,
-    "trans_cache_trimmed": 19,
+    "trans_cache_trimmed": 37,
     "trans_google": 0,
-    "trans_agnes": 19,
+    "trans_agnes": 38,
     "trans_zen": 0,
     "trans_mymemory": 0,
     "trans_dict": 0,
-    "trans_skip": 7252,
-    "trans_fail": 209,
+    "trans_skip": 7200,
+    "trans_fail": 144,
     "per_source": [
-      {
-        "key": "simonwillison_12",
-        "name": "Simon Willison's Blog",
-        "cat": "ai",
-        "tier": 3,
-        "status": "ok",
-        "items": 30
-      },
       {
         "key": "openai_blog_1",
         "name": "OpenAI 博客",
@@ -1709,20 +1781,12 @@
         "items": 20
       },
       {
-        "key": "hn_llm_8",
-        "name": "Hacker News LLM",
+        "key": "simonwillison_12",
+        "name": "Simon Willison's Blog",
         "cat": "ai",
-        "tier": 2,
+        "tier": 3,
         "status": "ok",
-        "items": 19
-      },
-      {
-        "key": "hn_ai_7",
-        "name": "Hacker News AI",
-        "cat": "ai",
-        "tier": 2,
-        "status": "ok",
-        "items": 20
+        "items": 30
       },
       {
         "key": "google_research_10",
@@ -1749,14 +1813,6 @@
         "items": 0
       },
       {
-        "key": "claude_code_rel_16",
-        "name": "Claude Code Releases",
-        "cat": "ai",
-        "tier": 3,
-        "status": "ok",
-        "items": 10
-      },
-      {
         "key": "reddit_artificial_105",
         "name": "r/artificial",
         "cat": "ai",
@@ -1765,12 +1821,44 @@
         "items": 0
       },
       {
-        "key": "techcrunch_7",
-        "name": "TechCrunch",
+        "key": "juliaevans_0",
+        "name": "Julia Evans",
         "cat": "tech",
-        "tier": 2,
+        "tier": 3,
         "status": "ok",
         "items": 20
+      },
+      {
+        "key": "claude_code_rel_16",
+        "name": "Claude Code Releases",
+        "cat": "ai",
+        "tier": 3,
+        "status": "ok",
+        "items": 10
+      },
+      {
+        "key": "codex_rel_15",
+        "name": "OpenAI Codex Releases",
+        "cat": "ai",
+        "tier": 3,
+        "status": "ok",
+        "items": 10
+      },
+      {
+        "key": "aihot_full_21",
+        "name": "AI Hot 精选全文",
+        "cat": "ai",
+        "tier": 2,
+        "status": "error",
+        "items": 0
+      },
+      {
+        "key": "aihot_summary_20",
+        "name": "AI Hot 精选摘要",
+        "cat": "ai",
+        "tier": 3,
+        "status": "error",
+        "items": 0
       },
       {
         "key": "overreacted_2",
@@ -1789,8 +1877,8 @@
         "items": 10
       },
       {
-        "key": "techcrunchai_7b",
-        "name": "TechCrunch AI",
+        "key": "techcrunch_7",
+        "name": "TechCrunch",
         "cat": "tech",
         "tier": 2,
         "status": "ok",
@@ -1805,28 +1893,12 @@
         "items": 10
       },
       {
-        "key": "juliaevans_0",
-        "name": "Julia Evans",
-        "cat": "tech",
-        "tier": 3,
-        "status": "ok",
-        "items": 20
-      },
-      {
-        "key": "wired_10",
-        "name": "WIRED",
+        "key": "techcrunchai_7b",
+        "name": "TechCrunch AI",
         "cat": "tech",
         "tier": 2,
         "status": "ok",
-        "items": 30
-      },
-      {
-        "key": "atlasnote_11",
-        "name": "AtlasNote",
-        "cat": "tech",
-        "tier": 3,
-        "status": "ok",
-        "items": 30
+        "items": 20
       },
       {
         "key": "arxiv_cs_14",
@@ -1837,36 +1909,12 @@
         "items": 30
       },
       {
-        "key": "arstechnica_60",
-        "name": "Ars Technica",
+        "key": "wired_10",
+        "name": "WIRED",
         "cat": "tech",
         "tier": 2,
         "status": "ok",
-        "items": 20
-      },
-      {
-        "key": "redisblog_12",
-        "name": "Redis Blog",
-        "cat": "tech",
-        "tier": 3,
-        "status": "ok",
         "items": 30
-      },
-      {
-        "key": "codex_rel_15",
-        "name": "OpenAI Codex Releases",
-        "cat": "ai",
-        "tier": 3,
-        "status": "ok",
-        "items": 10
-      },
-      {
-        "key": "mit_tech_review_61",
-        "name": "MIT Technology Review",
-        "cat": "tech",
-        "tier": 3,
-        "status": "ok",
-        "items": 10
       },
       {
         "key": "gemini_cli_rel_17",
@@ -1877,8 +1925,24 @@
         "items": 10
       },
       {
-        "key": "schneier_64",
-        "name": "Schneier on Security",
+        "key": "arstechnica_60",
+        "name": "Ars Technica",
+        "cat": "tech",
+        "tier": 2,
+        "status": "ok",
+        "items": 20
+      },
+      {
+        "key": "aihot_pool_22",
+        "name": "AI Hot 7天公开池",
+        "cat": "ai",
+        "tier": 2,
+        "status": "error",
+        "items": 0
+      },
+      {
+        "key": "mit_tech_review_61",
+        "name": "MIT Technology Review",
         "cat": "tech",
         "tier": 3,
         "status": "ok",
@@ -1893,16 +1957,40 @@
         "items": 10
       },
       {
-        "key": "github_changelog_71",
-        "name": "GitHub Changelog",
+        "key": "schneier_64",
+        "name": "Schneier on Security",
         "cat": "tech",
         "tier": 3,
         "status": "ok",
         "items": 10
       },
       {
+        "key": "atlasnote_11",
+        "name": "AtlasNote",
+        "cat": "tech",
+        "tier": 3,
+        "status": "ok",
+        "items": 30
+      },
+      {
+        "key": "redisblog_12",
+        "name": "Redis Blog",
+        "cat": "tech",
+        "tier": 3,
+        "status": "ok",
+        "items": 30
+      },
+      {
         "key": "github_blog_70",
         "name": "GitHub Blog",
+        "cat": "tech",
+        "tier": 3,
+        "status": "ok",
+        "items": 10
+      },
+      {
+        "key": "github_changelog_71",
+        "name": "GitHub Changelog",
         "cat": "tech",
         "tier": 3,
         "status": "ok",
@@ -1923,6 +2011,14 @@
         "tier": 3,
         "status": "ok",
         "items": 10
+      },
+      {
+        "key": "mcp_spec_rel_18",
+        "name": "MCP Specification Releases",
+        "cat": "ai",
+        "tier": 3,
+        "status": "ok",
+        "items": 9
       },
       {
         "key": "cloudflare_blog_75",
@@ -1957,36 +2053,12 @@
         "items": 10
       },
       {
-        "key": "mcp_spec_rel_18",
-        "name": "MCP Specification Releases",
-        "cat": "ai",
-        "tier": 3,
-        "status": "ok",
-        "items": 9
-      },
-      {
-        "key": "aihot_full_21",
-        "name": "AI Hot 精选全文",
-        "cat": "ai",
-        "tier": 2,
-        "status": "error",
-        "items": 0
-      },
-      {
-        "key": "aihot_summary_20",
-        "name": "AI Hot 精选摘要",
-        "cat": "ai",
-        "tier": 3,
-        "status": "error",
-        "items": 0
-      },
-      {
-        "key": "mozilla_hacks_77",
-        "name": "Mozilla Hacks",
+        "key": "netflix_tech_73",
+        "name": "Netflix Tech Blog",
         "cat": "tech",
         "tier": 3,
         "status": "ok",
-        "items": 20
+        "items": 10
       },
       {
         "key": "supabase_blog_79",
@@ -2005,44 +2077,20 @@
         "items": 9
       },
       {
+        "key": "mozilla_hacks_77",
+        "name": "Mozilla Hacks",
+        "cat": "tech",
+        "tier": 3,
+        "status": "ok",
+        "items": 20
+      },
+      {
         "key": "构建被动收入_9",
         "name": "构建被动收入",
         "cat": "cn_tech",
         "tier": 3,
         "status": "ok",
         "items": 30
-      },
-      {
-        "key": "netflix_tech_73",
-        "name": "Netflix Tech Blog",
-        "cat": "tech",
-        "tier": 3,
-        "status": "ok",
-        "items": 10
-      },
-      {
-        "key": "aihot_pool_22",
-        "name": "AI Hot 7天公开池",
-        "cat": "ai",
-        "tier": 2,
-        "status": "error",
-        "items": 0
-      },
-      {
-        "key": "潮流周刊_21",
-        "name": "潮流周刊",
-        "cat": "cn_tech",
-        "tier": 3,
-        "status": "ok",
-        "items": 12
-      },
-      {
-        "key": "mcp_servers_rel_19",
-        "name": "MCP Servers Releases",
-        "cat": "ai",
-        "tier": 3,
-        "status": "ok",
-        "items": 10
       },
       {
         "key": "it之家_13",
@@ -2053,16 +2101,48 @@
         "items": 30
       },
       {
-        "key": "agihunt_0",
-        "name": "AGI Hunt",
+        "key": "mcp_servers_rel_19",
+        "name": "MCP Servers Releases",
+        "cat": "ai",
+        "tier": 3,
+        "status": "ok",
+        "items": 10
+      },
+      {
+        "key": "hn_llm_8",
+        "name": "Hacker News LLM",
         "cat": "ai",
         "tier": 2,
         "status": "ok",
-        "items": 30
+        "items": 20
       },
       {
-        "key": "少数派_4",
-        "name": "少数派",
+        "key": "hackernews_6",
+        "name": "Hacker News",
+        "cat": "tech",
+        "tier": 1,
+        "status": "ok",
+        "items": 20
+      },
+      {
+        "key": "潮流周刊_21",
+        "name": "潮流周刊",
+        "cat": "cn_tech",
+        "tier": 3,
+        "status": "ok",
+        "items": 12
+      },
+      {
+        "key": "小众软件_8",
+        "name": "小众软件",
+        "cat": "cn_tech",
+        "tier": 3,
+        "status": "ok",
+        "items": 10
+      },
+      {
+        "key": "mit科技评论_28",
+        "name": "MIT科技评论",
         "cat": "cn_tech",
         "tier": 3,
         "status": "ok",
@@ -2075,14 +2155,6 @@
         "tier": 3,
         "status": "ok",
         "items": 30
-      },
-      {
-        "key": "爱范儿_5",
-        "name": "爱范儿",
-        "cat": "cn_tech",
-        "tier": 3,
-        "status": "ok",
-        "items": 20
       },
       {
         "key": "cnbeta_41",
@@ -2101,12 +2173,12 @@
         "items": 30
       },
       {
-        "key": "mit科技评论_28",
-        "name": "MIT科技评论",
+        "key": "solidot_3",
+        "name": "Solidot",
         "cat": "cn_tech",
-        "tier": 3,
+        "tier": 2,
         "status": "ok",
-        "items": 10
+        "items": 20
       },
       {
         "key": "阮一峰的网络日志_0",
@@ -2125,36 +2197,20 @@
         "items": 30
       },
       {
-        "key": "胡涂说_6",
-        "name": "胡涂说",
-        "cat": "dev",
-        "tier": 3,
-        "status": "ok",
-        "items": 30
-      },
-      {
-        "key": "solidot_3",
-        "name": "Solidot",
-        "cat": "cn_tech",
+        "key": "hn_ai_7",
+        "name": "Hacker News AI",
+        "cat": "ai",
         "tier": 2,
         "status": "ok",
         "items": 20
       },
       {
-        "key": "云风的blog_5",
-        "name": "云风的BLOG",
-        "cat": "dev",
-        "tier": 3,
-        "status": "ok",
-        "items": 15
-      },
-      {
-        "key": "小众软件_8",
-        "name": "小众软件",
+        "key": "爱范儿_5",
+        "name": "爱范儿",
         "cat": "cn_tech",
         "tier": 3,
         "status": "ok",
-        "items": 10
+        "items": 20
       },
       {
         "key": "程序员的喵_7",
@@ -2165,17 +2221,25 @@
         "items": 20
       },
       {
-        "key": "扯氮集_25",
-        "name": "扯氮集",
-        "cat": "cn_tech",
+        "key": "胡涂说_6",
+        "name": "胡涂说",
+        "cat": "dev",
         "tier": 3,
         "status": "ok",
-        "items": 10
+        "items": 30
       },
       {
-        "key": "离别歌_15",
-        "name": "离别歌",
+        "key": "云风的blog_5",
+        "name": "云风的BLOG",
         "cat": "dev",
+        "tier": 3,
+        "status": "ok",
+        "items": 15
+      },
+      {
+        "key": "少数派_4",
+        "name": "少数派",
+        "cat": "cn_tech",
         "tier": 3,
         "status": "ok",
         "items": 10
@@ -2189,8 +2253,32 @@
         "items": 10
       },
       {
+        "key": "扯氮集_25",
+        "name": "扯氮集",
+        "cat": "cn_tech",
+        "tier": 3,
+        "status": "ok",
+        "items": 10
+      },
+      {
+        "key": "理想生活实验室_18",
+        "name": "理想生活实验室",
+        "cat": "cn_tech",
+        "tier": 3,
+        "status": "ok",
+        "items": 20
+      },
+      {
         "key": "卡瓦邦噶_13",
         "name": "卡瓦邦噶",
+        "cat": "dev",
+        "tier": 3,
+        "status": "ok",
+        "items": 10
+      },
+      {
+        "key": "离别歌_15",
+        "name": "离别歌",
         "cat": "dev",
         "tier": 3,
         "status": "ok",
@@ -2205,12 +2293,12 @@
         "items": 10
       },
       {
-        "key": "hackernews_6",
-        "name": "Hacker News",
-        "cat": "tech",
-        "tier": 1,
+        "key": "人人都是产品经理_39",
+        "name": "人人都是产品经理",
+        "cat": "cn_tech",
+        "tier": 2,
         "status": "ok",
-        "items": 20
+        "items": 15
       },
       {
         "key": "infoq推荐_26",
@@ -2229,20 +2317,12 @@
         "items": 30
       },
       {
-        "key": "理想生活实验室_18",
-        "name": "理想生活实验室",
-        "cat": "cn_tech",
+        "key": "反斗限免_24",
+        "name": "反斗限免",
+        "cat": "dev",
         "tier": 3,
         "status": "ok",
-        "items": 20
-      },
-      {
-        "key": "人人都是产品经理_39",
-        "name": "人人都是产品经理",
-        "cat": "cn_tech",
-        "tier": 2,
-        "status": "ok",
-        "items": 15
+        "items": 3
       },
       {
         "key": "tinyprojects_37",
@@ -2253,12 +2333,20 @@
         "items": 15
       },
       {
-        "key": "反斗限免_24",
-        "name": "反斗限免",
+        "key": "张鑫旭_18",
+        "name": "张鑫旭",
         "cat": "dev",
         "tier": 3,
         "status": "ok",
-        "items": 3
+        "items": 5
+      },
+      {
+        "key": "oldjblog_8",
+        "name": "oldj blog",
+        "cat": "dev",
+        "tier": 3,
+        "status": "ok",
+        "items": 10
       },
       {
         "key": "hellogithub_17",
@@ -2277,28 +2365,12 @@
         "items": 20
       },
       {
-        "key": "张鑫旭_18",
-        "name": "张鑫旭",
-        "cat": "dev",
-        "tier": 3,
-        "status": "ok",
-        "items": 5
-      },
-      {
-        "key": "小球飞鱼_42",
-        "name": "小球飞鱼",
-        "cat": "dev",
-        "tier": 3,
-        "status": "ok",
-        "items": 1
-      },
-      {
-        "key": "v2ex_all_50",
-        "name": "V2EX 全站最新",
-        "cat": "dev",
+        "key": "钛媒体_38",
+        "name": "钛媒体",
+        "cat": "cn_tech",
         "tier": 2,
         "status": "ok",
-        "items": 30
+        "items": 17
       },
       {
         "key": "笨方法学写作_38",
@@ -2309,20 +2381,44 @@
         "items": 9
       },
       {
-        "key": "涛叔_41",
-        "name": "涛叔",
-        "cat": "dev",
-        "tier": 3,
+        "key": "agihunt_0",
+        "name": "AGI Hunt",
+        "cat": "ai",
+        "tier": 2,
         "status": "ok",
-        "items": 8
+        "items": 30
       },
       {
-        "key": "全栈应用开发_36",
-        "name": "全栈应用开发",
+        "key": "v2ex_all_50",
+        "name": "V2EX 全站最新",
+        "cat": "dev",
+        "tier": 2,
+        "status": "ok",
+        "items": 30
+      },
+      {
+        "key": "hn_ask_57",
+        "name": "Hacker News Ask",
+        "cat": "dev",
+        "tier": 2,
+        "status": "ok",
+        "items": 20
+      },
+      {
+        "key": "小球飞鱼_42",
+        "name": "小球飞鱼",
         "cat": "dev",
         "tier": 3,
         "status": "ok",
-        "items": 20
+        "items": 1
+      },
+      {
+        "key": "mactalk池建强_22",
+        "name": "MacTalk池建强",
+        "cat": "dev",
+        "tier": 3,
+        "status": "ok",
+        "items": 10
       },
       {
         "key": "nodeseek_54",
@@ -2333,36 +2429,20 @@
         "items": 20
       },
       {
-        "key": "oldjblog_8",
-        "name": "oldj blog",
+        "key": "涛叔_41",
+        "name": "涛叔",
         "cat": "dev",
         "tier": 3,
         "status": "ok",
-        "items": 10
+        "items": 8
       },
       {
-        "key": "naixi_55",
-        "name": "奶昔论坛",
-        "cat": "dev",
-        "tier": 2,
-        "status": "error",
-        "items": 0
-      },
-      {
-        "key": "钛媒体_38",
-        "name": "钛媒体",
-        "cat": "cn_tech",
-        "tier": 2,
-        "status": "ok",
-        "items": 17
-      },
-      {
-        "key": "mactalk池建强_22",
-        "name": "MacTalk池建强",
+        "key": "rust_weekly_91",
+        "name": "This Week in Rust",
         "cat": "dev",
         "tier": 3,
         "status": "ok",
-        "items": 10
+        "items": 4
       },
       {
         "key": "reddit_programming_100",
@@ -2389,14 +2469,6 @@
         "items": 0
       },
       {
-        "key": "风雪之隅_14",
-        "name": "风雪之隅",
-        "cat": "dev",
-        "tier": 3,
-        "status": "ok",
-        "items": 30
-      },
-      {
         "key": "js_weekly_90",
         "name": "JavaScript Weekly",
         "cat": "dev",
@@ -2411,6 +2483,22 @@
         "tier": 3,
         "status": "ok",
         "items": 20
+      },
+      {
+        "key": "全栈应用开发_36",
+        "name": "全栈应用开发",
+        "cat": "dev",
+        "tier": 3,
+        "status": "ok",
+        "items": 20
+      },
+      {
+        "key": "golang_weekly_92",
+        "name": "Golang Weekly",
+        "cat": "dev",
+        "tier": 3,
+        "status": "ok",
+        "items": 4
       },
       {
         "key": "法广中文_4",
@@ -2437,12 +2525,12 @@
         "items": 30
       },
       {
-        "key": "rust_weekly_91",
-        "name": "This Week in Rust",
+        "key": "naixi_55",
+        "name": "奶昔论坛",
         "cat": "dev",
-        "tier": 3,
+        "tier": 2,
         "status": "ok",
-        "items": 4
+        "items": 20
       },
       {
         "key": "南方周末anyfeeder_9",
@@ -2453,28 +2541,12 @@
         "items": 10
       },
       {
-        "key": "elmagnifico_31",
-        "name": "elmagnifico",
-        "cat": "dev",
-        "tier": 3,
-        "status": "ok",
-        "items": 10
-      },
-      {
-        "key": "财富中文网_6",
-        "name": "财富中文网",
+        "key": "澎湃新闻_7",
+        "name": "澎湃新闻",
         "cat": "news",
-        "tier": 3,
+        "tier": 2,
         "status": "ok",
-        "items": 15
-      },
-      {
-        "key": "golang_weekly_92",
-        "name": "Golang Weekly",
-        "cat": "dev",
-        "tier": 3,
-        "status": "ok",
-        "items": 4
+        "items": 20
       },
       {
         "key": "半岛电视台_15",
@@ -2485,16 +2557,64 @@
         "items": 25
       },
       {
-        "key": "澎湃新闻_7",
-        "name": "澎湃新闻",
-        "cat": "news",
-        "tier": 2,
+        "key": "elmagnifico_31",
+        "name": "elmagnifico",
+        "cat": "dev",
+        "tier": 3,
         "status": "ok",
-        "items": 21
+        "items": 10
+      },
+      {
+        "key": "求是网_14",
+        "name": "求是网",
+        "cat": "news",
+        "tier": 3,
+        "status": "ok",
+        "items": 30
+      },
+      {
+        "key": "风雪之隅_14",
+        "name": "风雪之隅",
+        "cat": "dev",
+        "tier": 3,
+        "status": "ok",
+        "items": 30
+      },
+      {
+        "key": "hn_show_58",
+        "name": "Hacker News Show",
+        "cat": "dev",
+        "tier": 1,
+        "status": "ok",
+        "items": 20
+      },
+      {
+        "key": "财富中文网_6",
+        "name": "财富中文网",
+        "cat": "news",
+        "tier": 3,
+        "status": "ok",
+        "items": 15
       },
       {
         "key": "bbc中文_5",
         "name": "BBC中文",
+        "cat": "news",
+        "tier": 2,
+        "status": "ok",
+        "items": 30
+      },
+      {
+        "key": "纽约时报中文网_10",
+        "name": "纽约时报中文网",
+        "cat": "news",
+        "tier": 3,
+        "status": "ok",
+        "items": 20
+      },
+      {
+        "key": "NHK World_21",
+        "name": "NHK World",
         "cat": "news",
         "tier": 2,
         "status": "ok",
@@ -2509,44 +2629,12 @@
         "items": 30
       },
       {
-        "key": "求是网_14",
-        "name": "求是网",
-        "cat": "news",
+        "key": "起朱楼宴宾客_8",
+        "name": "起朱楼宴宾客",
+        "cat": "podcast",
         "tier": 3,
         "status": "ok",
-        "items": 30
-      },
-      {
-        "key": "纽约时报中文网_10",
-        "name": "纽约时报中文网",
-        "cat": "news",
-        "tier": 3,
-        "status": "ok",
-        "items": 20
-      },
-      {
-        "key": "hn_newest_56",
-        "name": "Hacker News 最新",
-        "cat": "dev",
-        "tier": 2,
-        "status": "ok",
-        "items": 20
-      },
-      {
-        "key": "NHK World_21",
-        "name": "NHK World",
-        "cat": "news",
-        "tier": 2,
-        "status": "ok",
-        "items": 30
-      },
-      {
-        "key": "hn_ask_57",
-        "name": "Hacker News Ask",
-        "cat": "dev",
-        "tier": 2,
-        "status": "ok",
-        "items": 20
+        "items": 15
       },
       {
         "key": "tedradiohour_10",
@@ -2557,24 +2645,16 @@
         "items": 30
       },
       {
-        "key": "起朱楼宴宾客_8",
-        "name": "起朱楼宴宾客",
-        "cat": "podcast",
-        "tier": 3,
+        "key": "hn_newest_56",
+        "name": "Hacker News 最新",
+        "cat": "dev",
+        "tier": 2,
         "status": "ok",
-        "items": 15
+        "items": 20
       },
       {
         "key": "人人都是产品经理_0",
         "name": "人人都是产品经理",
-        "cat": "wechat",
-        "tier": 3,
-        "status": "ok",
-        "items": 10
-      },
-      {
-        "key": "腾讯技术工程_1",
-        "name": "腾讯技术工程",
         "cat": "wechat",
         "tier": 3,
         "status": "ok",
@@ -2597,8 +2677,8 @@
         "items": 0
       },
       {
-        "key": "大淘宝技术_4",
-        "name": "大淘宝技术",
+        "key": "腾讯技术工程_1",
+        "name": "腾讯技术工程",
         "cat": "wechat",
         "tier": 3,
         "status": "ok",
@@ -2608,14 +2688,6 @@
         "key": "新智元_5",
         "name": "新智元",
         "cat": "wechat",
-        "tier": 3,
-        "status": "ok",
-        "items": 10
-      },
-      {
-        "key": "西秦公子_39",
-        "name": "西秦公子",
-        "cat": "dev",
         "tier": 3,
         "status": "ok",
         "items": 10
@@ -2645,72 +2717,24 @@
         "items": 10
       },
       {
+        "key": "infoq_11",
+        "name": "InfoQ",
+        "cat": "wechat",
+        "tier": 3,
+        "status": "ok",
+        "items": 10
+      },
+      {
+        "key": "西秦公子_39",
+        "name": "西秦公子",
+        "cat": "dev",
+        "tier": 3,
+        "status": "ok",
+        "items": 10
+      },
+      {
         "key": "赛博禅心_12",
         "name": "赛博禅心",
-        "cat": "wechat",
-        "tier": 3,
-        "status": "ok",
-        "items": 10
-      },
-      {
-        "key": "朝日新闻_20",
-        "name": "朝日新闻",
-        "cat": "news",
-        "tier": 2,
-        "status": "ok",
-        "items": 6
-      },
-      {
-        "key": "数字生命卡兹克_13",
-        "name": "数字生命卡兹克",
-        "cat": "wechat",
-        "tier": 3,
-        "status": "ok",
-        "items": 10
-      },
-      {
-        "key": "十字路口crossing_14",
-        "name": "十字路口Crossing",
-        "cat": "wechat",
-        "tier": 3,
-        "status": "ok",
-        "items": 10
-      },
-      {
-        "key": "京东技术_16",
-        "name": "京东技术",
-        "cat": "wechat",
-        "tier": 3,
-        "status": "ok",
-        "items": 10
-      },
-      {
-        "key": "ai前线_18",
-        "name": "AI前线",
-        "cat": "wechat",
-        "tier": 3,
-        "status": "ok",
-        "items": 10
-      },
-      {
-        "key": "web3天空之城_17",
-        "name": "Web3天空之城",
-        "cat": "wechat",
-        "tier": 3,
-        "status": "ok",
-        "items": 10
-      },
-      {
-        "key": "51cto技术栈_19",
-        "name": "51CTO技术栈",
-        "cat": "wechat",
-        "tier": 3,
-        "status": "ok",
-        "items": 10
-      },
-      {
-        "key": "稀土掘金技术社区_20",
-        "name": "稀土掘金技术社区",
         "cat": "wechat",
         "tier": 3,
         "status": "ok",
@@ -2725,10 +2749,50 @@
         "items": 20
       },
       {
-        "key": "香港01_19",
-        "name": "香港01",
-        "cat": "news",
-        "tier": 2,
+        "key": "数字生命卡兹克_13",
+        "name": "数字生命卡兹克",
+        "cat": "wechat",
+        "tier": 3,
+        "status": "ok",
+        "items": 10
+      },
+      {
+        "key": "极客公园_15",
+        "name": "极客公园",
+        "cat": "wechat",
+        "tier": 3,
+        "status": "ok",
+        "items": 10
+      },
+      {
+        "key": "web3天空之城_17",
+        "name": "Web3天空之城",
+        "cat": "wechat",
+        "tier": 3,
+        "status": "ok",
+        "items": 10
+      },
+      {
+        "key": "ai前线_18",
+        "name": "AI前线",
+        "cat": "wechat",
+        "tier": 3,
+        "status": "ok",
+        "items": 10
+      },
+      {
+        "key": "51cto技术栈_19",
+        "name": "51CTO技术栈",
+        "cat": "wechat",
+        "tier": 3,
+        "status": "ok",
+        "items": 10
+      },
+      {
+        "key": "dbaplus社群_21",
+        "name": "dbaplus社群",
+        "cat": "wechat",
+        "tier": 3,
         "status": "ok",
         "items": 10
       },
@@ -2741,8 +2805,24 @@
         "items": 10
       },
       {
-        "key": "dbaplus社群_21",
-        "name": "dbaplus社群",
+        "key": "海外独角兽_23",
+        "name": "海外独角兽",
+        "cat": "wechat",
+        "tier": 3,
+        "status": "ok",
+        "items": 10
+      },
+      {
+        "key": "谷歌开发者_24",
+        "name": "谷歌开发者",
+        "cat": "wechat",
+        "tier": 3,
+        "status": "ok",
+        "items": 10
+      },
+      {
+        "key": "稀土掘金技术社区_20",
+        "name": "稀土掘金技术社区",
         "cat": "wechat",
         "tier": 3,
         "status": "ok",
@@ -2765,24 +2845,24 @@
         "items": 10
       },
       {
-        "key": "浮之静_28",
-        "name": "浮之静",
-        "cat": "wechat",
-        "tier": 3,
-        "status": "ok",
-        "items": 10
-      },
-      {
-        "key": "甲子光年_29",
-        "name": "甲子光年",
-        "cat": "wechat",
-        "tier": 3,
+        "key": "香港01_19",
+        "name": "香港01",
+        "cat": "news",
+        "tier": 2,
         "status": "ok",
         "items": 10
       },
       {
         "key": "腾讯研究院_27",
         "name": "腾讯研究院",
+        "cat": "wechat",
+        "tier": 3,
+        "status": "ok",
+        "items": 10
+      },
+      {
+        "key": "浮之静_28",
+        "name": "浮之静",
         "cat": "wechat",
         "tier": 3,
         "status": "ok",
@@ -2805,6 +2885,14 @@
         "items": 10
       },
       {
+        "key": "jina_ai_32",
+        "name": "Jina AI",
+        "cat": "wechat",
+        "tier": 3,
+        "status": "ok",
+        "items": 10
+      },
+      {
         "key": "datawhale_33",
         "name": "Datawhale",
         "cat": "wechat",
@@ -2813,16 +2901,16 @@
         "items": 10
       },
       {
-        "key": "向阳乔木推荐看_34",
-        "name": "向阳乔木推荐看",
-        "cat": "wechat",
-        "tier": 3,
-        "status": "ok",
-        "items": 10
+        "key": "朝日新闻_20",
+        "name": "朝日新闻",
+        "cat": "news",
+        "tier": 2,
+        "status": "error",
+        "items": 0
       },
       {
-        "key": "jina_ai_32",
-        "name": "Jina AI",
+        "key": "向阳乔木推荐看_34",
+        "name": "向阳乔木推荐看",
         "cat": "wechat",
         "tier": 3,
         "status": "ok",
@@ -2837,8 +2925,8 @@
         "items": 10
       },
       {
-        "key": "dify_36",
-        "name": "Dify",
+        "key": "通义实验室_38",
+        "name": "通义实验室",
         "cat": "wechat",
         "tier": 3,
         "status": "ok",
@@ -2853,14 +2941,6 @@
         "items": 10
       },
       {
-        "key": "通义实验室_38",
-        "name": "通义实验室",
-        "cat": "wechat",
-        "tier": 3,
-        "status": "ok",
-        "items": 10
-      },
-      {
         "key": "百度文心_39",
         "name": "百度文心",
         "cat": "wechat",
@@ -2869,16 +2949,16 @@
         "items": 10
       },
       {
-        "key": "智东西_41",
-        "name": "智东西",
+        "key": "腾讯混元_40",
+        "name": "腾讯混元",
         "cat": "wechat",
         "tier": 3,
         "status": "ok",
         "items": 10
       },
       {
-        "key": "腾讯混元_40",
-        "name": "腾讯混元",
+        "key": "智东西_41",
+        "name": "智东西",
         "cat": "wechat",
         "tier": 3,
         "status": "ok",
@@ -2917,20 +2997,12 @@
         "items": 10
       },
       {
-        "key": "山行ai_46",
-        "name": "山行AI",
+        "key": "土猛的员外_47",
+        "name": "土猛的员外",
         "cat": "wechat",
         "tier": 3,
         "status": "ok",
         "items": 10
-      },
-      {
-        "key": "hn_show_58",
-        "name": "Hacker News Show",
-        "cat": "dev",
-        "tier": 1,
-        "status": "ok",
-        "items": 20
       },
       {
         "key": "deeplearningai_48",
@@ -2941,8 +3013,8 @@
         "items": 10
       },
       {
-        "key": "土猛的员外_47",
-        "name": "土猛的员外",
+        "key": "机器之心sota模型_49",
+        "name": "机器之心SOTA模型",
         "cat": "wechat",
         "tier": 3,
         "status": "ok",
@@ -2989,8 +3061,8 @@
         "items": 10
       },
       {
-        "key": "硅基观察pro_56",
-        "name": "硅基观察Pro",
+        "key": "山行ai_46",
+        "name": "山行AI",
         "cat": "wechat",
         "tier": 3,
         "status": "ok",
@@ -2999,6 +3071,14 @@
       {
         "key": "ainlp_55",
         "name": "AINLP",
+        "cat": "wechat",
+        "tier": 3,
+        "status": "ok",
+        "items": 10
+      },
+      {
+        "key": "硅基观察pro_56",
+        "name": "硅基观察Pro",
         "cat": "wechat",
         "tier": 3,
         "status": "ok",
@@ -3045,14 +3125,6 @@
         "items": 10
       },
       {
-        "key": "阿真irene_62",
-        "name": "阿真Irene",
-        "cat": "wechat",
-        "tier": 3,
-        "status": "ok",
-        "items": 10
-      },
-      {
         "key": "优设_63",
         "name": "优设",
         "cat": "wechat",
@@ -3061,8 +3133,8 @@
         "items": 10
       },
       {
-        "key": "超人的电话亭_65",
-        "name": "超人的电话亭",
+        "key": "阿真irene_62",
+        "name": "阿真Irene",
         "cat": "wechat",
         "tier": 3,
         "status": "ok",
@@ -3093,16 +3165,24 @@
         "items": 9
       },
       {
-        "key": "小米技术_69",
-        "name": "小米技术",
+        "key": "强少来了_68",
+        "name": "强少来了",
         "cat": "wechat",
         "tier": 3,
         "status": "ok",
         "items": 10
       },
       {
-        "key": "强少来了_68",
-        "name": "强少来了",
+        "key": "超人的电话亭_65",
+        "name": "超人的电话亭",
+        "cat": "wechat",
+        "tier": 3,
+        "status": "ok",
+        "items": 10
+      },
+      {
+        "key": "小米技术_69",
+        "name": "小米技术",
         "cat": "wechat",
         "tier": 3,
         "status": "ok",
@@ -3125,16 +3205,16 @@
         "items": 10
       },
       {
-        "key": "奇舞精选_73",
-        "name": "奇舞精选",
+        "key": "滴滴技术_72",
+        "name": "滴滴技术",
         "cat": "wechat",
         "tier": 3,
         "status": "ok",
         "items": 10
       },
       {
-        "key": "滴滴技术_72",
-        "name": "滴滴技术",
+        "key": "奇舞精选_73",
+        "name": "奇舞精选",
         "cat": "wechat",
         "tier": 3,
         "status": "ok",
@@ -3237,16 +3317,16 @@
         "items": 10
       },
       {
-        "key": "随机小分队_87",
-        "name": "随机小分队",
+        "key": "42章经_86",
+        "name": "42章经",
         "cat": "wechat",
         "tier": 3,
         "status": "ok",
         "items": 10
       },
       {
-        "key": "42章经_86",
-        "name": "42章经",
+        "key": "随机小分队_87",
+        "name": "随机小分队",
         "cat": "wechat",
         "tier": 3,
         "status": "ok",
@@ -3293,16 +3373,16 @@
         "items": 10
       },
       {
-        "key": "少数派_94",
-        "name": "少数派",
+        "key": "经纬创投_93",
+        "name": "经纬创投",
         "cat": "wechat",
         "tier": 3,
         "status": "ok",
         "items": 10
       },
       {
-        "key": "经纬创投_93",
-        "name": "经纬创投",
+        "key": "少数派_94",
+        "name": "少数派",
         "cat": "wechat",
         "tier": 3,
         "status": "ok",
@@ -3333,6 +3413,14 @@
         "items": 10
       },
       {
+        "key": "深网腾讯新闻_98",
+        "name": "深网腾讯新闻",
+        "cat": "wechat",
+        "tier": 3,
+        "status": "ok",
+        "items": 10
+      },
+      {
         "key": "白鲸出海_99",
         "name": "白鲸出海",
         "cat": "wechat",
@@ -3357,14 +3445,6 @@
         "items": 10
       },
       {
-        "key": "深网腾讯新闻_98",
-        "name": "深网腾讯新闻",
-        "cat": "wechat",
-        "tier": 3,
-        "status": "ok",
-        "items": 10
-      },
-      {
         "key": "夕小瑶科技说_102",
         "name": "夕小瑶科技说",
         "cat": "wechat",
@@ -3381,14 +3461,6 @@
         "items": 10
       },
       {
-        "key": "晚点latepost_105",
-        "name": "晚点LatePost",
-        "cat": "wechat",
-        "tier": 3,
-        "status": "ok",
-        "items": 10
-      },
-      {
         "key": "有新newin_104",
         "name": "有新Newin",
         "cat": "wechat",
@@ -3397,8 +3469,8 @@
         "items": 10
       },
       {
-        "key": "刘小排r_107",
-        "name": "刘小排r",
+        "key": "晚点latepost_105",
+        "name": "晚点LatePost",
         "cat": "wechat",
         "tier": 3,
         "status": "ok",
@@ -3410,11 +3482,11 @@
         "cat": "wechat",
         "tier": 3,
         "status": "ok",
-        "items": 10
+        "items": 9
       },
       {
-        "key": "机器之心_108",
-        "name": "机器之心",
+        "key": "刘小排r_107",
+        "name": "刘小排r",
         "cat": "wechat",
         "tier": 3,
         "status": "ok",
@@ -3461,8 +3533,24 @@
         "items": 10
       },
       {
+        "key": "晚点再听latercast_114",
+        "name": "晚点再听LaterCast",
+        "cat": "wechat",
+        "tier": 3,
+        "status": "ok",
+        "items": 10
+      },
+      {
         "key": "古典古少侠_115",
         "name": "古典古少侠",
+        "cat": "wechat",
+        "tier": 3,
+        "status": "ok",
+        "items": 10
+      },
+      {
+        "key": "机器之心_108",
+        "name": "机器之心",
         "cat": "wechat",
         "tier": 3,
         "status": "ok",
@@ -3493,24 +3581,8 @@
         "items": 10
       },
       {
-        "key": "晚点再听latercast_114",
-        "name": "晚点再听LaterCast",
-        "cat": "wechat",
-        "tier": 3,
-        "status": "ok",
-        "items": 10
-      },
-      {
         "key": "pm圈子_119",
         "name": "PM圈子",
-        "cat": "wechat",
-        "tier": 3,
-        "status": "ok",
-        "items": 10
-      },
-      {
-        "key": "paperagent_121",
-        "name": "PaperAgent",
         "cat": "wechat",
         "tier": 3,
         "status": "ok",
@@ -3533,48 +3605,8 @@
         "items": 10
       },
       {
-        "key": "36氪官网_376",
-        "name": "36氪官网",
-        "cat": "cn_tech",
-        "tier": 2,
-        "status": "ok",
-        "items": 30
-      },
-      {
-        "key": "腾讯科技_10",
-        "name": "腾讯科技",
-        "cat": "wechat",
-        "tier": 3,
-        "status": "ok",
-        "items": 10
-      },
-      {
-        "key": "华尔街见闻_126",
-        "name": "华尔街见闻",
-        "cat": "wechat",
-        "tier": 3,
-        "status": "ok",
-        "items": 10
-      },
-      {
-        "key": "青稞ai_127",
-        "name": "青稞AI",
-        "cat": "wechat",
-        "tier": 3,
-        "status": "ok",
-        "items": 10
-      },
-      {
-        "key": "罗西的思考_129",
-        "name": "罗西的思考",
-        "cat": "wechat",
-        "tier": 3,
-        "status": "ok",
-        "items": 10
-      },
-      {
-        "key": "武志红_130",
-        "name": "武志红",
+        "key": "paperagent_121",
+        "name": "PaperAgent",
         "cat": "wechat",
         "tier": 3,
         "status": "ok",
@@ -3589,8 +3621,56 @@
         "items": 10
       },
       {
-        "key": "人物_132",
-        "name": "人物",
+        "key": "36氪官网_376",
+        "name": "36氪官网",
+        "cat": "cn_tech",
+        "tier": 2,
+        "status": "ok",
+        "items": 30
+      },
+      {
+        "key": "大淘宝技术_4",
+        "name": "大淘宝技术",
+        "cat": "wechat",
+        "tier": 3,
+        "status": "ok",
+        "items": 10
+      },
+      {
+        "key": "playwright实战教程_125",
+        "name": "Playwright实战教程",
+        "cat": "wechat",
+        "tier": 3,
+        "status": "ok",
+        "items": 10
+      },
+      {
+        "key": "青稞ai_127",
+        "name": "青稞AI",
+        "cat": "wechat",
+        "tier": 3,
+        "status": "ok",
+        "items": 10
+      },
+      {
+        "key": "武志红_130",
+        "name": "武志红",
+        "cat": "wechat",
+        "tier": 3,
+        "status": "ok",
+        "items": 10
+      },
+      {
+        "key": "罗西的思考_129",
+        "name": "罗西的思考",
+        "cat": "wechat",
+        "tier": 3,
+        "status": "ok",
+        "items": 10
+      },
+      {
+        "key": "槽边往事_131",
+        "name": "槽边往事",
         "cat": "wechat",
         "tier": 3,
         "status": "ok",
@@ -3599,6 +3679,14 @@
       {
         "key": "猫笔刀_133",
         "name": "猫笔刀",
+        "cat": "wechat",
+        "tier": 3,
+        "status": "ok",
+        "items": 10
+      },
+      {
+        "key": "人物_132",
+        "name": "人物",
         "cat": "wechat",
         "tier": 3,
         "status": "ok",
@@ -3615,14 +3703,6 @@
       {
         "key": "南方周末_135",
         "name": "南方周末",
-        "cat": "wechat",
-        "tier": 3,
-        "status": "ok",
-        "items": 10
-      },
-      {
-        "key": "槽边往事_131",
-        "name": "槽边往事",
         "cat": "wechat",
         "tier": 3,
         "status": "ok",
@@ -3661,6 +3741,14 @@
         "items": 10
       },
       {
+        "key": "三联生活周刊_137",
+        "name": "三联生活周刊",
+        "cat": "wechat",
+        "tier": 3,
+        "status": "ok",
+        "items": 10
+      },
+      {
         "key": "飞书_141",
         "name": "飞书",
         "cat": "wechat",
@@ -3685,16 +3773,16 @@
         "items": 10
       },
       {
-        "key": "三联生活周刊_137",
-        "name": "三联生活周刊",
+        "key": "爱奇艺技术产品团队_144",
+        "name": "爱奇艺技术产品团队",
         "cat": "wechat",
         "tier": 3,
         "status": "ok",
         "items": 10
       },
       {
-        "key": "爱奇艺技术产品团队_144",
-        "name": "爱奇艺技术产品团队",
+        "key": "丁香医生_145",
+        "name": "丁香医生",
         "cat": "wechat",
         "tier": 3,
         "status": "ok",
@@ -3749,14 +3837,6 @@
         "items": 10
       },
       {
-        "key": "丁香医生_145",
-        "name": "丁香医生",
-        "cat": "wechat",
-        "tier": 3,
-        "status": "ok",
-        "items": 10
-      },
-      {
         "key": "新周刊_153",
         "name": "新周刊",
         "cat": "wechat",
@@ -3773,6 +3853,14 @@
         "items": 10
       },
       {
+        "key": "果壳_154",
+        "name": "果壳",
+        "cat": "wechat",
+        "tier": 3,
+        "status": "ok",
+        "items": 10
+      },
+      {
         "key": "knowyourself_155",
         "name": "KnowYourself",
         "cat": "wechat",
@@ -3781,16 +3869,8 @@
         "items": 10
       },
       {
-        "key": "凤凰网财经_156",
-        "name": "凤凰网财经",
-        "cat": "wechat",
-        "tier": 3,
-        "status": "ok",
-        "items": 10
-      },
-      {
-        "key": "果壳_154",
-        "name": "果壳",
+        "key": "凤凰网_157",
+        "name": "凤凰网",
         "cat": "wechat",
         "tier": 3,
         "status": "ok",
@@ -3821,16 +3901,16 @@
         "items": 10
       },
       {
-        "key": "投资界_161",
-        "name": "投资界",
+        "key": "凤凰网财经_156",
+        "name": "凤凰网财经",
         "cat": "wechat",
         "tier": 3,
         "status": "ok",
         "items": 10
       },
       {
-        "key": "凤凰网_157",
-        "name": "凤凰网",
+        "key": "投资界_161",
+        "name": "投资界",
         "cat": "wechat",
         "tier": 3,
         "status": "ok",
@@ -3909,10 +3989,10 @@
         "items": 10
       },
       {
-        "key": "钛媒体_172",
-        "name": "钛媒体",
+        "key": "央视财经_162",
+        "name": "央视财经",
         "cat": "wechat",
-        "tier": 3,
+        "tier": 2,
         "status": "ok",
         "items": 10
       },
@@ -3981,6 +4061,14 @@
         "items": 10
       },
       {
+        "key": "钛媒体_172",
+        "name": "钛媒体",
+        "cat": "wechat",
+        "tier": 3,
+        "status": "ok",
+        "items": 10
+      },
+      {
         "key": "产品二姐_182",
         "name": "产品二姐",
         "cat": "wechat",
@@ -3995,14 +4083,6 @@
         "tier": 3,
         "status": "ok",
         "items": 10
-      },
-      {
-        "key": "央视财经_162",
-        "name": "央视财经",
-        "cat": "wechat",
-        "tier": 2,
-        "status": "error",
-        "items": 0
       },
       {
         "key": "脑极体_186",
@@ -4053,8 +4133,8 @@
         "items": 10
       },
       {
-        "key": "喔家archiself_192",
-        "name": "喔家ArchiSelf",
+        "key": "小互ai_191",
+        "name": "小互AI",
         "cat": "wechat",
         "tier": 3,
         "status": "ok",
@@ -4069,8 +4149,8 @@
         "items": 10
       },
       {
-        "key": "小互ai_191",
-        "name": "小互AI",
+        "key": "喔家archiself_192",
+        "name": "喔家ArchiSelf",
         "cat": "wechat",
         "tier": 3,
         "status": "ok",
@@ -4093,6 +4173,14 @@
         "items": 10
       },
       {
+        "key": "zartbot_195",
+        "name": "zartbot",
+        "cat": "wechat",
+        "tier": 3,
+        "status": "ok",
+        "items": 10
+      },
+      {
         "key": "字节跳动开源_197",
         "name": "字节跳动开源",
         "cat": "wechat",
@@ -4101,8 +4189,8 @@
         "items": 10
       },
       {
-        "key": "zartbot_195",
-        "name": "zartbot",
+        "key": "二一的笔记_198",
+        "name": "二一的笔记",
         "cat": "wechat",
         "tier": 3,
         "status": "ok",
@@ -4125,14 +4213,6 @@
         "items": 10
       },
       {
-        "key": "二一的笔记_198",
-        "name": "二一的笔记",
-        "cat": "wechat",
-        "tier": 3,
-        "status": "ok",
-        "items": 10
-      },
-      {
         "key": "南京发布_201",
         "name": "南京发布",
         "cat": "wechat",
@@ -4141,8 +4221,16 @@
         "items": 10
       },
       {
-        "key": "网信中国_202",
-        "name": "网信中国",
+        "key": "网信北京_203",
+        "name": "网信北京",
+        "cat": "wechat",
+        "tier": 3,
+        "status": "ok",
+        "items": 10
+      },
+      {
+        "key": "腾讯云开发者_6",
+        "name": "腾讯云开发者",
         "cat": "wechat",
         "tier": 3,
         "status": "ok",
@@ -4154,11 +4242,11 @@
         "cat": "wechat",
         "tier": 3,
         "status": "ok",
-        "items": 10
+        "items": 9
       },
       {
-        "key": "网信北京_203",
-        "name": "网信北京",
+        "key": "方伟看十年_205",
+        "name": "方伟看十年",
         "cat": "wechat",
         "tier": 3,
         "status": "ok",
@@ -4181,8 +4269,8 @@
         "items": 10
       },
       {
-        "key": "方伟看十年_205",
-        "name": "方伟看十年",
+        "key": "nov心理_209",
+        "name": "NOV心理",
         "cat": "wechat",
         "tier": 3,
         "status": "ok",
@@ -4191,14 +4279,6 @@
       {
         "key": "毛有话说_208",
         "name": "毛有话说",
-        "cat": "wechat",
-        "tier": 3,
-        "status": "ok",
-        "items": 10
-      },
-      {
-        "key": "nov心理_209",
-        "name": "NOV心理",
         "cat": "wechat",
         "tier": 3,
         "status": "ok",
@@ -4229,14 +4309,6 @@
         "items": 10
       },
       {
-        "key": "聪明投资者_214",
-        "name": "聪明投资者",
-        "cat": "wechat",
-        "tier": 3,
-        "status": "ok",
-        "items": 10
-      },
-      {
         "key": "泽平宏观_210",
         "name": "泽平宏观",
         "cat": "wechat",
@@ -4245,8 +4317,24 @@
         "items": 6
       },
       {
+        "key": "中金点睛_215",
+        "name": "中金点睛",
+        "cat": "wechat",
+        "tier": 3,
+        "status": "ok",
+        "items": 10
+      },
+      {
         "key": "也谈钱_216",
         "name": "也谈钱",
+        "cat": "wechat",
+        "tier": 3,
+        "status": "ok",
+        "items": 10
+      },
+      {
+        "key": "聪明投资者_214",
+        "name": "聪明投资者",
         "cat": "wechat",
         "tier": 3,
         "status": "ok",
@@ -4269,16 +4357,16 @@
         "items": 10
       },
       {
-        "key": "棱镜_219",
-        "name": "棱镜",
+        "key": "海豚研究_220",
+        "name": "海豚研究",
         "cat": "wechat",
         "tier": 3,
         "status": "ok",
         "items": 10
       },
       {
-        "key": "中金点睛_215",
-        "name": "中金点睛",
+        "key": "棱镜_219",
+        "name": "棱镜",
         "cat": "wechat",
         "tier": 3,
         "status": "ok",
@@ -4293,24 +4381,8 @@
         "items": 10
       },
       {
-        "key": "21世纪经济报道_222",
-        "name": "21世纪经济报道",
-        "cat": "wechat",
-        "tier": 2,
-        "status": "ok",
-        "items": 10
-      },
-      {
         "key": "老钱日日谈_224",
         "name": "老钱日日谈",
-        "cat": "wechat",
-        "tier": 3,
-        "status": "ok",
-        "items": 10
-      },
-      {
-        "key": "海豚研究_220",
-        "name": "海豚研究",
         "cat": "wechat",
         "tier": 3,
         "status": "ok",
@@ -4325,14 +4397,6 @@
         "items": 10
       },
       {
-        "key": "佳芮的创业笔记_227",
-        "name": "佳芮的创业笔记",
-        "cat": "wechat",
-        "tier": 3,
-        "status": "ok",
-        "items": 10
-      },
-      {
         "key": "郑立涛_226",
         "name": "郑立涛",
         "cat": "wechat",
@@ -4341,16 +4405,24 @@
         "items": 10
       },
       {
-        "key": "中国新闻周刊_229",
-        "name": "中国新闻周刊",
+        "key": "21世纪经济报道_222",
+        "name": "21世纪经济报道",
         "cat": "wechat",
-        "tier": 3,
+        "tier": 2,
         "status": "ok",
         "items": 10
       },
       {
         "key": "财经早餐_228",
         "name": "财经早餐",
+        "cat": "wechat",
+        "tier": 3,
+        "status": "ok",
+        "items": 10
+      },
+      {
+        "key": "中国新闻周刊_229",
+        "name": "中国新闻周刊",
         "cat": "wechat",
         "tier": 3,
         "status": "ok",
@@ -4373,14 +4445,6 @@
         "items": 10
       },
       {
-        "key": "腾讯nba_234",
-        "name": "腾讯NBA",
-        "cat": "wechat",
-        "tier": 3,
-        "status": "ok",
-        "items": 10
-      },
-      {
         "key": "单读_232",
         "name": "单读",
         "cat": "wechat",
@@ -4389,8 +4453,8 @@
         "items": 10
       },
       {
-        "key": "篮球先锋报_236",
-        "name": "篮球先锋报",
+        "key": "腾讯nba_234",
+        "name": "腾讯NBA",
         "cat": "wechat",
         "tier": 3,
         "status": "ok",
@@ -4399,6 +4463,14 @@
       {
         "key": "苏群_235",
         "name": "苏群",
+        "cat": "wechat",
+        "tier": 3,
+        "status": "ok",
+        "items": 10
+      },
+      {
+        "key": "篮球先锋报_236",
+        "name": "篮球先锋报",
         "cat": "wechat",
         "tier": 3,
         "status": "ok",
@@ -4421,6 +4493,14 @@
         "items": 10
       },
       {
+        "key": "足球报_239",
+        "name": "足球报",
+        "cat": "wechat",
+        "tier": 3,
+        "status": "ok",
+        "items": 10
+      },
+      {
         "key": "体坛周报_240",
         "name": "体坛周报",
         "cat": "wechat",
@@ -4437,12 +4517,12 @@
         "items": 10
       },
       {
-        "key": "足球报_239",
-        "name": "足球报",
+        "key": "佳芮的创业笔记_227",
+        "name": "佳芮的创业笔记",
         "cat": "wechat",
         "tier": 3,
         "status": "ok",
-        "items": 9
+        "items": 10
       },
       {
         "key": "天下足球_243",
@@ -4465,14 +4545,6 @@
         "name": "五星体育",
         "cat": "wechat",
         "tier": 3,
-        "status": "ok",
-        "items": 10
-      },
-      {
-        "key": "央视新闻_245",
-        "name": "央视新闻",
-        "cat": "wechat",
-        "tier": 2,
         "status": "ok",
         "items": 10
       },
@@ -4501,16 +4573,16 @@
         "items": 10
       },
       {
-        "key": "乒乓世界_250",
-        "name": "乒乓世界",
+        "key": "腾讯财经_249",
+        "name": "腾讯财经",
         "cat": "wechat",
         "tier": 3,
         "status": "ok",
         "items": 10
       },
       {
-        "key": "腾讯财经_249",
-        "name": "腾讯财经",
+        "key": "乒乓世界_250",
+        "name": "乒乓世界",
         "cat": "wechat",
         "tier": 3,
         "status": "ok",
@@ -4525,8 +4597,16 @@
         "items": 10
       },
       {
-        "key": "科普中国_253",
-        "name": "科普中国",
+        "key": "央广网_252",
+        "name": "央广网",
+        "cat": "wechat",
+        "tier": 3,
+        "status": "ok",
+        "items": 10
+      },
+      {
+        "key": "央视新闻_245",
+        "name": "央视新闻",
         "cat": "wechat",
         "tier": 2,
         "status": "ok",
@@ -4549,8 +4629,8 @@
         "items": 10
       },
       {
-        "key": "央广网_252",
-        "name": "央广网",
+        "key": "非凡产研_257",
+        "name": "非凡产研",
         "cat": "wechat",
         "tier": 3,
         "status": "ok",
@@ -4565,10 +4645,10 @@
         "items": 10
       },
       {
-        "key": "非凡产研_257",
-        "name": "非凡产研",
+        "key": "科普中国_253",
+        "name": "科普中国",
         "cat": "wechat",
-        "tier": 3,
+        "tier": 2,
         "status": "ok",
         "items": 10
       },
@@ -4597,10 +4677,10 @@
         "items": 10
       },
       {
-        "key": "生命时报_264",
-        "name": "生命时报",
+        "key": "央视网_262",
+        "name": "央视网",
         "cat": "wechat",
-        "tier": 3,
+        "tier": 2,
         "status": "ok",
         "items": 10
       },
@@ -4613,8 +4693,8 @@
         "items": 10
       },
       {
-        "key": "cctv生活圈_266",
-        "name": "CCTV生活圈",
+        "key": "生命时报_264",
+        "name": "生命时报",
         "cat": "wechat",
         "tier": 3,
         "status": "ok",
@@ -4629,10 +4709,18 @@
         "items": 10
       },
       {
-        "key": "央视网_262",
-        "name": "央视网",
+        "key": "cctv生活圈_266",
+        "name": "CCTV生活圈",
         "cat": "wechat",
-        "tier": 2,
+        "tier": 3,
+        "status": "ok",
+        "items": 10
+      },
+      {
+        "key": "看理想_268",
+        "name": "看理想",
+        "cat": "wechat",
+        "tier": 3,
         "status": "ok",
         "items": 10
       },
@@ -4645,8 +4733,8 @@
         "items": 10
       },
       {
-        "key": "看理想_268",
-        "name": "看理想",
+        "key": "张湧说财经_271",
+        "name": "张湧说财经",
         "cat": "wechat",
         "tier": 3,
         "status": "ok",
@@ -4663,14 +4751,6 @@
       {
         "key": "wind万得_272",
         "name": "Wind万得",
-        "cat": "wechat",
-        "tier": 3,
-        "status": "ok",
-        "items": 10
-      },
-      {
-        "key": "张湧说财经_271",
-        "name": "张湧说财经",
         "cat": "wechat",
         "tier": 3,
         "status": "ok",
@@ -4733,8 +4813,8 @@
         "items": 10
       },
       {
-        "key": "携隐melody_281",
-        "name": "携隐Melody",
+        "key": "一条_278",
+        "name": "一条",
         "cat": "wechat",
         "tier": 3,
         "status": "ok",
@@ -4797,8 +4877,8 @@
         "items": 10
       },
       {
-        "key": "一条_278",
-        "name": "一条",
+        "key": "caoz的梦呓_290",
+        "name": "caoz的梦呓",
         "cat": "wechat",
         "tier": 3,
         "status": "ok",
@@ -4813,24 +4893,8 @@
         "items": 10
       },
       {
-        "key": "caoz的梦呓_290",
-        "name": "caoz的梦呓",
-        "cat": "wechat",
-        "tier": 3,
-        "status": "ok",
-        "items": 10
-      },
-      {
         "key": "孟岩_292",
         "name": "孟岩",
-        "cat": "wechat",
-        "tier": 3,
-        "status": "ok",
-        "items": 10
-      },
-      {
-        "key": "i食色摇闲情_294",
-        "name": "i食色摇闲情",
         "cat": "wechat",
         "tier": 3,
         "status": "ok",
@@ -4845,8 +4909,16 @@
         "items": 10
       },
       {
-        "key": "星球研究所_296",
-        "name": "星球研究所",
+        "key": "携隐melody_281",
+        "name": "携隐Melody",
+        "cat": "wechat",
+        "tier": 3,
+        "status": "ok",
+        "items": 10
+      },
+      {
+        "key": "i食色摇闲情_294",
+        "name": "i食色摇闲情",
         "cat": "wechat",
         "tier": 3,
         "status": "ok",
@@ -4861,8 +4933,16 @@
         "items": 10
       },
       {
-        "key": "小众消息_298",
-        "name": "小众消息",
+        "key": "利维坦_297",
+        "name": "利维坦",
+        "cat": "wechat",
+        "tier": 3,
+        "status": "ok",
+        "items": 10
+      },
+      {
+        "key": "星球研究所_296",
+        "name": "星球研究所",
         "cat": "wechat",
         "tier": 3,
         "status": "ok",
@@ -4877,8 +4957,8 @@
         "items": 10
       },
       {
-        "key": "利维坦_297",
-        "name": "利维坦",
+        "key": "小众消息_298",
+        "name": "小众消息",
         "cat": "wechat",
         "tier": 3,
         "status": "ok",
@@ -4887,6 +4967,14 @@
       {
         "key": "九边_300",
         "name": "九边",
+        "cat": "wechat",
+        "tier": 3,
+        "status": "ok",
+        "items": 10
+      },
+      {
+        "key": "知识分子_301",
+        "name": "知识分子",
         "cat": "wechat",
         "tier": 3,
         "status": "ok",
@@ -4925,8 +5013,8 @@
         "items": 10
       },
       {
-        "key": "知识分子_301",
-        "name": "知识分子",
+        "key": "廖信忠_306",
+        "name": "廖信忠",
         "cat": "wechat",
         "tier": 3,
         "status": "ok",
@@ -4935,14 +5023,6 @@
       {
         "key": "大力如山_307",
         "name": "大力如山",
-        "cat": "wechat",
-        "tier": 3,
-        "status": "ok",
-        "items": 10
-      },
-      {
-        "key": "廖信忠_306",
-        "name": "廖信忠",
         "cat": "wechat",
         "tier": 3,
         "status": "ok",
@@ -4986,27 +5066,19 @@
         "cat": "wechat",
         "tier": 3,
         "status": "ok",
+        "items": 9
+      },
+      {
+        "key": "知乎日报_311",
+        "name": "知乎日报",
+        "cat": "wechat",
+        "tier": 3,
+        "status": "ok",
         "items": 10
       },
       {
         "key": "理想国imaginist_314",
         "name": "理想国imaginist",
-        "cat": "wechat",
-        "tier": 3,
-        "status": "ok",
-        "items": 9
-      },
-      {
-        "key": "智族life_315",
-        "name": "智族Life",
-        "cat": "wechat",
-        "tier": 3,
-        "status": "ok",
-        "items": 10
-      },
-      {
-        "key": "知乎日报_311",
-        "name": "知乎日报",
         "cat": "wechat",
         "tier": 3,
         "status": "ok",
@@ -5021,8 +5093,24 @@
         "items": 10
       },
       {
+        "key": "智族life_315",
+        "name": "智族Life",
+        "cat": "wechat",
+        "tier": 3,
+        "status": "ok",
+        "items": 10
+      },
+      {
         "key": "六神磊磊读金庸_318",
         "name": "六神磊磊读金庸",
+        "cat": "wechat",
+        "tier": 3,
+        "status": "ok",
+        "items": 10
+      },
+      {
+        "key": "中科院物理所_317",
+        "name": "中科院物理所",
         "cat": "wechat",
         "tier": 3,
         "status": "ok",
@@ -5053,8 +5141,8 @@
         "items": 10
       },
       {
-        "key": "中科院物理所_317",
-        "name": "中科院物理所",
+        "key": "标志情报局_322",
+        "name": "标志情报局",
         "cat": "wechat",
         "tier": 3,
         "status": "ok",
@@ -5063,14 +5151,6 @@
       {
         "key": "游戏研究社_323",
         "name": "游戏研究社",
-        "cat": "wechat",
-        "tier": 3,
-        "status": "ok",
-        "items": 10
-      },
-      {
-        "key": "标志情报局_322",
-        "name": "标志情报局",
         "cat": "wechat",
         "tier": 3,
         "status": "ok",
@@ -5093,6 +5173,14 @@
         "items": 10
       },
       {
+        "key": "澎湃新闻_326",
+        "name": "澎湃新闻",
+        "cat": "wechat",
+        "tier": 3,
+        "status": "ok",
+        "items": 10
+      },
+      {
         "key": "读者_327",
         "name": "读者",
         "cat": "wechat",
@@ -5109,40 +5197,8 @@
         "items": 10
       },
       {
-        "key": "澎湃新闻_326",
-        "name": "澎湃新闻",
-        "cat": "wechat",
-        "tier": 3,
-        "status": "ok",
-        "items": 10
-      },
-      {
         "key": "国家人文历史_329",
         "name": "国家人文历史",
-        "cat": "wechat",
-        "tier": 3,
-        "status": "ok",
-        "items": 10
-      },
-      {
-        "key": "人民网_331",
-        "name": "人民网",
-        "cat": "wechat",
-        "tier": 2,
-        "status": "ok",
-        "items": 10
-      },
-      {
-        "key": "范冰的二次学习_332",
-        "name": "范冰的二次学习",
-        "cat": "wechat",
-        "tier": 3,
-        "status": "ok",
-        "items": 10
-      },
-      {
-        "key": "南方人物周刊_333",
-        "name": "南方人物周刊",
         "cat": "wechat",
         "tier": 3,
         "status": "ok",
@@ -5157,6 +5213,30 @@
         "items": 10
       },
       {
+        "key": "范冰的二次学习_332",
+        "name": "范冰的二次学习",
+        "cat": "wechat",
+        "tier": 3,
+        "status": "ok",
+        "items": 10
+      },
+      {
+        "key": "人民网_331",
+        "name": "人民网",
+        "cat": "wechat",
+        "tier": 2,
+        "status": "ok",
+        "items": 10
+      },
+      {
+        "key": "正和岛_334",
+        "name": "正和岛",
+        "cat": "wechat",
+        "tier": 3,
+        "status": "ok",
+        "items": 10
+      },
+      {
         "key": "界面新闻_335",
         "name": "界面新闻",
         "cat": "wechat",
@@ -5165,8 +5245,16 @@
         "items": 10
       },
       {
-        "key": "正和岛_334",
-        "name": "正和岛",
+        "key": "南方人物周刊_333",
+        "name": "南方人物周刊",
+        "cat": "wechat",
+        "tier": 3,
+        "status": "ok",
+        "items": 10
+      },
+      {
+        "key": "浪潮工作室_336",
+        "name": "浪潮工作室",
         "cat": "wechat",
         "tier": 3,
         "status": "ok",
@@ -5189,24 +5277,8 @@
         "items": 10
       },
       {
-        "key": "银行螺丝钉_339",
-        "name": "银行螺丝钉",
-        "cat": "wechat",
-        "tier": 3,
-        "status": "ok",
-        "items": 10
-      },
-      {
         "key": "集思录_340",
         "name": "集思录",
-        "cat": "wechat",
-        "tier": 3,
-        "status": "ok",
-        "items": 10
-      },
-      {
-        "key": "浪潮工作室_336",
-        "name": "浪潮工作室",
         "cat": "wechat",
         "tier": 3,
         "status": "ok",
@@ -5221,14 +5293,6 @@
         "items": 10
       },
       {
-        "key": "虹膜_343",
-        "name": "虹膜",
-        "cat": "wechat",
-        "tier": 3,
-        "status": "ok",
-        "items": 10
-      },
-      {
         "key": "阿虚同学_342",
         "name": "阿虚同学",
         "cat": "wechat",
@@ -5237,8 +5301,24 @@
         "items": 10
       },
       {
-        "key": "日本设计小站_345",
-        "name": "日本设计小站",
+        "key": "银行螺丝钉_339",
+        "name": "银行螺丝钉",
+        "cat": "wechat",
+        "tier": 3,
+        "status": "ok",
+        "items": 10
+      },
+      {
+        "key": "虹膜_343",
+        "name": "虹膜",
+        "cat": "wechat",
+        "tier": 3,
+        "status": "ok",
+        "items": 10
+      },
+      {
+        "key": "环球设计_344",
+        "name": "环球设计",
         "cat": "wechat",
         "tier": 3,
         "status": "ok",
@@ -5253,12 +5333,12 @@
         "items": 10
       },
       {
-        "key": "环球设计_344",
-        "name": "环球设计",
+        "key": "日本设计小站_345",
+        "name": "日本设计小站",
         "cat": "wechat",
         "tier": 3,
         "status": "ok",
-        "items": 10
+        "items": 8
       },
       {
         "key": "设计癖_347",
@@ -5285,8 +5365,8 @@
         "items": 10
       },
       {
-        "key": "游戏葡萄_351",
-        "name": "游戏葡萄",
+        "key": "澎湃思想市场_350",
+        "name": "澎湃思想市场",
         "cat": "wechat",
         "tier": 3,
         "status": "ok",
@@ -5301,8 +5381,8 @@
         "items": 10
       },
       {
-        "key": "澎湃思想市场_350",
-        "name": "澎湃思想市场",
+        "key": "游戏葡萄_351",
+        "name": "游戏葡萄",
         "cat": "wechat",
         "tier": 3,
         "status": "ok",
@@ -5333,14 +5413,6 @@
         "items": 10
       },
       {
-        "key": "一天一篇经济学人_356",
-        "name": "一天一篇经济学人",
-        "cat": "wechat",
-        "tier": 3,
-        "status": "ok",
-        "items": 7
-      },
-      {
         "key": "财经杂志_357",
         "name": "财经杂志",
         "cat": "wechat",
@@ -5349,16 +5421,16 @@
         "items": 10
       },
       {
-        "key": "得到_358",
-        "name": "得到",
+        "key": "一天一篇经济学人_356",
+        "name": "一天一篇经济学人",
         "cat": "wechat",
         "tier": 3,
         "status": "ok",
-        "items": 10
+        "items": 8
       },
       {
-        "key": "中国金融四十人论坛_360",
-        "name": "中国金融四十人论坛",
+        "key": "得到_358",
+        "name": "得到",
         "cat": "wechat",
         "tier": 3,
         "status": "ok",
@@ -5373,8 +5445,8 @@
         "items": 10
       },
       {
-        "key": "barrons巴伦_361",
-        "name": "Barrons巴伦",
+        "key": "中国金融四十人论坛_360",
+        "name": "中国金融四十人论坛",
         "cat": "wechat",
         "tier": 3,
         "status": "ok",
@@ -5397,6 +5469,14 @@
         "items": 10
       },
       {
+        "key": "barrons巴伦_361",
+        "name": "Barrons巴伦",
+        "cat": "wechat",
+        "tier": 3,
+        "status": "ok",
+        "items": 10
+      },
+      {
         "key": "窄播_364",
         "name": "窄播",
         "cat": "wechat",
@@ -5413,14 +5493,6 @@
         "items": 10
       },
       {
-        "key": "brand的好奇心_367",
-        "name": "BranD的好奇心",
-        "cat": "wechat",
-        "tier": 3,
-        "status": "ok",
-        "items": 10
-      },
-      {
         "key": "design360_366",
         "name": "Design360",
         "cat": "wechat",
@@ -5429,8 +5501,8 @@
         "items": 10
       },
       {
-        "key": "wallpaper中文版_369",
-        "name": "Wallpaper中文版",
+        "key": "brand的好奇心_367",
+        "name": "BranD的好奇心",
         "cat": "wechat",
         "tier": 3,
         "status": "ok",
@@ -5447,6 +5519,14 @@
       {
         "key": "工业设计_370",
         "name": "工业设计",
+        "cat": "wechat",
+        "tier": 3,
+        "status": "ok",
+        "items": 10
+      },
+      {
+        "key": "wallpaper中文版_369",
+        "name": "Wallpaper中文版",
         "cat": "wechat",
         "tier": 3,
         "status": "ok",
@@ -5477,8 +5557,8 @@
         "items": 10
       },
       {
-        "key": "infoq_11",
-        "name": "InfoQ",
+        "key": "华尔街见闻_126",
+        "name": "华尔街见闻",
         "cat": "wechat",
         "tier": 3,
         "status": "ok",
@@ -5493,16 +5573,8 @@
         "items": 15
       },
       {
-        "key": "前端早读课_7",
-        "name": "前端早读课",
-        "cat": "wechat",
-        "tier": 3,
-        "status": "ok",
-        "items": 10
-      },
-      {
-        "key": "腾讯云开发者_6",
-        "name": "腾讯云开发者",
+        "key": "dify_36",
+        "name": "Dify",
         "cat": "wechat",
         "tier": 3,
         "status": "ok",
@@ -5517,14 +5589,6 @@
         "items": 15
       },
       {
-        "key": "阿里技术_2",
-        "name": "阿里技术",
-        "cat": "wechat",
-        "tier": 3,
-        "status": "ok",
-        "items": 10
-      },
-      {
         "key": "42章经_3",
         "name": "42章经",
         "cat": "podcast",
@@ -5533,8 +5597,32 @@
         "items": 15
       },
       {
-        "key": "机器之心sota模型_49",
-        "name": "机器之心SOTA模型",
+        "key": "阿里技术_2",
+        "name": "阿里技术",
+        "cat": "wechat",
+        "tier": 3,
+        "status": "ok",
+        "items": 10
+      },
+      {
+        "key": "硅谷101_5",
+        "name": "硅谷101",
+        "cat": "podcast",
+        "tier": 3,
+        "status": "ok",
+        "items": 15
+      },
+      {
+        "key": "网信中国_202",
+        "name": "网信中国",
+        "cat": "wechat",
+        "tier": 3,
+        "status": "ok",
+        "items": 10
+      },
+      {
+        "key": "甲子光年_29",
+        "name": "甲子光年",
         "cat": "wechat",
         "tier": 3,
         "status": "ok",
@@ -5549,8 +5637,8 @@
         "items": 15
       },
       {
-        "key": "极客公园_15",
-        "name": "极客公园",
+        "key": "前端早读课_7",
+        "name": "前端早读课",
         "cat": "wechat",
         "tier": 3,
         "status": "ok",
@@ -5565,40 +5653,24 @@
         "items": 15
       },
       {
-        "key": "海外独角兽_23",
-        "name": "海外独角兽",
-        "cat": "wechat",
-        "tier": 3,
-        "status": "ok",
-        "items": 10
-      },
-      {
-        "key": "乱翻书_12",
-        "name": "乱翻书",
+        "key": "晚点聊_latetalk_11",
+        "name": "晚点聊 LateTalk",
         "cat": "podcast",
         "tier": 3,
         "status": "ok",
         "items": 15
       },
       {
-        "key": "牛油果烤面包_10",
-        "name": "牛油果烤面包",
+        "key": "声动早咖啡_14",
+        "name": "声动早咖啡",
         "cat": "podcast",
         "tier": 3,
         "status": "ok",
         "items": 15
       },
       {
-        "key": "科技乱炖_15",
-        "name": "科技乱炖",
-        "cat": "podcast",
-        "tier": 3,
-        "status": "ok",
-        "items": 15
-      },
-      {
-        "key": "谷歌开发者_24",
-        "name": "谷歌开发者",
+        "key": "十字路口crossing_14",
+        "name": "十字路口Crossing",
         "cat": "wechat",
         "tier": 3,
         "status": "ok",
@@ -5613,6 +5685,14 @@
         "items": 10
       },
       {
+        "key": "科技乱炖_15",
+        "name": "科技乱炖",
+        "cat": "podcast",
+        "tier": 3,
+        "status": "ok",
+        "items": 15
+      },
+      {
         "key": "what's_next｜科技早知道_16",
         "name": "What's Next｜科技早知道",
         "cat": "podcast",
@@ -5621,20 +5701,12 @@
         "items": 15
       },
       {
-        "key": "声东击西_17",
-        "name": "声东击西",
+        "key": "商业就是这样_19",
+        "name": "商业就是这样",
         "cat": "podcast",
         "tier": 3,
         "status": "ok",
         "items": 15
-      },
-      {
-        "key": "playwright实战教程_125",
-        "name": "Playwright实战教程",
-        "cat": "wechat",
-        "tier": 3,
-        "status": "ok",
-        "items": 10
       },
       {
         "key": "枫言枫语_20",
@@ -5645,6 +5717,22 @@
         "items": 15
       },
       {
+        "key": "京东技术_16",
+        "name": "京东技术",
+        "cat": "wechat",
+        "tier": 3,
+        "status": "ok",
+        "items": 10
+      },
+      {
+        "key": "腾讯科技_10",
+        "name": "腾讯科技",
+        "cat": "wechat",
+        "tier": 3,
+        "status": "ok",
+        "items": 10
+      },
+      {
         "key": "保持偏见_21",
         "name": "保持偏见",
         "cat": "podcast",
@@ -5653,16 +5741,8 @@
         "items": 15
       },
       {
-        "key": "ai炼金术_24",
-        "name": "AI炼金术",
-        "cat": "podcast",
-        "tier": 3,
-        "status": "ok",
-        "items": 15
-      },
-      {
-        "key": "皮蛋漫游记_23",
-        "name": "皮蛋漫游记",
+        "key": "三五环_22",
+        "name": "三五环",
         "cat": "podcast",
         "tier": 3,
         "status": "ok",
@@ -5765,16 +5845,16 @@
         "items": 15
       },
       {
-        "key": "慢速生长_38",
-        "name": "慢速生长",
+        "key": "自习室_study_room_37",
+        "name": "自习室 STUDY ROOM",
         "cat": "podcast",
         "tier": 3,
         "status": "ok",
         "items": 15
       },
       {
-        "key": "自习室_study_room_37",
-        "name": "自习室 STUDY ROOM",
+        "key": "慢速生长_38",
+        "name": "慢速生长",
         "cat": "podcast",
         "tier": 3,
         "status": "ok",
@@ -5799,14 +5879,6 @@
       {
         "key": "李诞_41",
         "name": "李诞",
-        "cat": "podcast",
-        "tier": 3,
-        "status": "ok",
-        "items": 15
-      },
-      {
-        "key": "岩中花述_42",
-        "name": "岩中花述",
         "cat": "podcast",
         "tier": 3,
         "status": "ok",
@@ -5869,16 +5941,16 @@
         "items": 15
       },
       {
-        "key": "凹凸电波_53",
-        "name": "凹凸电波",
+        "key": "天真不天真_52",
+        "name": "天真不天真",
         "cat": "podcast",
         "tier": 3,
         "status": "ok",
         "items": 15
       },
       {
-        "key": "天真不天真_52",
-        "name": "天真不天真",
+        "key": "凹凸电波_53",
+        "name": "凹凸电波",
         "cat": "podcast",
         "tier": 3,
         "status": "ok",
@@ -5925,8 +5997,8 @@
         "items": 15
       },
       {
-        "key": "此话当真_9",
-        "name": "此话当真",
+        "key": "声东击西_17",
+        "name": "声东击西",
         "cat": "podcast",
         "tier": 3,
         "status": "ok",
@@ -5941,22 +6013,6 @@
         "items": 30
       },
       {
-        "key": "疯投圈_18",
-        "name": "疯投圈",
-        "cat": "podcast",
-        "tier": 3,
-        "status": "ok",
-        "items": 15
-      },
-      {
-        "key": "商业就是这样_19",
-        "name": "商业就是这样",
-        "cat": "podcast",
-        "tier": 3,
-        "status": "ok",
-        "items": 15
-      },
-      {
         "key": "aws_machine_learning_blog_379",
         "name": "AWS Machine Learning Blog",
         "cat": "tech",
@@ -5965,16 +6021,8 @@
         "items": 20
       },
       {
-        "key": "硅谷101_5",
-        "name": "硅谷101",
-        "cat": "podcast",
-        "tier": 3,
-        "status": "ok",
-        "items": 15
-      },
-      {
-        "key": "晚点聊_latetalk_11",
-        "name": "晚点聊 LateTalk",
+        "key": "疯投圈_18",
+        "name": "疯投圈",
         "cat": "podcast",
         "tier": 3,
         "status": "ok",
@@ -5989,6 +6037,14 @@
         "items": 30
       },
       {
+        "key": "牛油果烤面包_10",
+        "name": "牛油果烤面包",
+        "cat": "podcast",
+        "tier": 3,
+        "status": "ok",
+        "items": 15
+      },
+      {
         "key": "grafana_labs_382",
         "name": "Grafana Labs",
         "cat": "tech",
@@ -5997,32 +6053,8 @@
         "items": 10
       },
       {
-        "key": "掘金本周最热_384",
-        "name": "掘金本周最热",
-        "cat": "dev",
-        "tier": 3,
-        "status": "ok",
-        "items": 20
-      },
-      {
-        "key": "deeplearning_ai_385",
-        "name": "deeplearning.ai",
-        "cat": "ai",
-        "tier": 3,
-        "status": "ok",
-        "items": 16
-      },
-      {
-        "key": "next_js_blog_388",
-        "name": "Next.js Blog",
-        "cat": "tech",
-        "tier": 3,
-        "status": "ok",
-        "items": 30
-      },
-      {
-        "key": "声动早咖啡_14",
-        "name": "声动早咖啡",
+        "key": "硬地骇客_4",
+        "name": "硬地骇客",
         "cat": "podcast",
         "tier": 3,
         "status": "ok",
@@ -6037,6 +6069,14 @@
         "items": 30
       },
       {
+        "key": "deeplearning_ai_385",
+        "name": "deeplearning.ai",
+        "cat": "ai",
+        "tier": 3,
+        "status": "ok",
+        "items": 16
+      },
+      {
         "key": "last_week_in_ai_387",
         "name": "Last Week in AI",
         "cat": "ai",
@@ -6045,12 +6085,20 @@
         "items": 20
       },
       {
-        "key": "硬地骇客_4",
-        "name": "硬地骇客",
-        "cat": "podcast",
+        "key": "next_js_blog_388",
+        "name": "Next.js Blog",
+        "cat": "tech",
         "tier": 3,
         "status": "ok",
-        "items": 15
+        "items": 30
+      },
+      {
+        "key": "量子位_377",
+        "name": "量子位",
+        "cat": "cn_tech",
+        "tier": 3,
+        "status": "ok",
+        "items": 10
       },
       {
         "key": "开始连接_linkstart_7",
@@ -6059,6 +6107,38 @@
         "tier": 3,
         "status": "ok",
         "items": 15
+      },
+      {
+        "key": "martin_fowler_391",
+        "name": "Martin Fowler",
+        "cat": "tech",
+        "tier": 3,
+        "status": "ok",
+        "items": 30
+      },
+      {
+        "key": "david_heinemeier_hansson_389",
+        "name": "David Heinemeier Hansson",
+        "cat": "tech",
+        "tier": 3,
+        "status": "ok",
+        "items": 30
+      },
+      {
+        "key": "aws_architecture_blog_392",
+        "name": "AWS Architecture Blog",
+        "cat": "tech",
+        "tier": 3,
+        "status": "ok",
+        "items": 20
+      },
+      {
+        "key": "google_deepmind_blog_390",
+        "name": "Google DeepMind Blog",
+        "cat": "ai",
+        "tier": 3,
+        "status": "ok",
+        "items": 30
       },
       {
         "key": "spring_blog_393",
@@ -6077,48 +6157,16 @@
         "items": 12
       },
       {
-        "key": "david_heinemeier_hansson_389",
-        "name": "David Heinemeier Hansson",
-        "cat": "tech",
-        "tier": 3,
-        "status": "ok",
-        "items": 30
-      },
-      {
-        "key": "屠龙之术_2",
-        "name": "屠龙之术",
+        "key": "皮蛋漫游记_23",
+        "name": "皮蛋漫游记",
         "cat": "podcast",
         "tier": 3,
         "status": "ok",
         "items": 15
       },
       {
-        "key": "三五环_22",
-        "name": "三五环",
-        "cat": "podcast",
-        "tier": 3,
-        "status": "ok",
-        "items": 15
-      },
-      {
-        "key": "infoq_397",
-        "name": "InfoQ",
-        "cat": "dev",
-        "tier": 3,
-        "status": "ok",
-        "items": 15
-      },
-      {
-        "key": "databricks_404",
-        "name": "Databricks",
-        "cat": "ai",
-        "tier": 3,
-        "status": "ok",
-        "items": 10
-      },
-      {
-        "key": "aws_architecture_blog_392",
-        "name": "AWS Architecture Blog",
+        "key": "google_cloud_blog_386",
+        "name": "Google Cloud Blog",
         "cat": "tech",
         "tier": 3,
         "status": "ok",
@@ -6133,32 +6181,72 @@
         "items": 6
       },
       {
-        "key": "martin_fowler_391",
-        "name": "Martin Fowler",
-        "cat": "tech",
+        "key": "smashing_magazine_398",
+        "name": "Smashing Magazine",
+        "cat": "dev",
         "tier": 3,
         "status": "ok",
         "items": 30
       },
       {
-        "key": "google_deepmind_blog_390",
-        "name": "Google DeepMind Blog",
-        "cat": "ai",
-        "tier": 3,
-        "status": "error",
-        "items": 0
-      },
-      {
-        "key": "docker_408",
-        "name": "Docker",
+        "key": "freecodecamp_org_402",
+        "name": "freeCodeCamp.org",
         "cat": "tech",
         "tier": 3,
         "status": "ok",
         "items": 10
       },
       {
+        "key": "ai炼金术_24",
+        "name": "AI炼金术",
+        "cat": "podcast",
+        "tier": 3,
+        "status": "ok",
+        "items": 15
+      },
+      {
+        "key": "databricks_404",
+        "name": "Databricks",
+        "cat": "ai",
+        "tier": 3,
+        "status": "ok",
+        "items": 10
+      },
+      {
+        "key": "the_intellij_idea_blog_400",
+        "name": "The IntelliJ IDEA Blog",
+        "cat": "tech",
+        "tier": 3,
+        "status": "ok",
+        "items": 12
+      },
+      {
+        "key": "infoq_397",
+        "name": "InfoQ",
+        "cat": "dev",
+        "tier": 3,
+        "status": "ok",
+        "items": 15
+      },
+      {
         "key": "visual_studio_blog_405",
         "name": "Visual Studio Blog",
+        "cat": "tech",
+        "tier": 3,
+        "status": "ok",
+        "items": 10
+      },
+      {
+        "key": "node_js_blog_407",
+        "name": "Node.js Blog",
+        "cat": "tech",
+        "tier": 3,
+        "status": "ok",
+        "items": 30
+      },
+      {
+        "key": "docker_408",
+        "name": "Docker",
         "cat": "tech",
         "tier": 3,
         "status": "ok",
@@ -6173,20 +6261,20 @@
         "items": 20
       },
       {
-        "key": "node_js_blog_407",
-        "name": "Node.js Blog",
-        "cat": "tech",
-        "tier": 3,
-        "status": "ok",
-        "items": 30
-      },
-      {
         "key": "google_developers_blog_406",
         "name": "Google Developers Blog",
         "cat": "tech",
         "tier": 3,
         "status": "ok",
         "items": 20
+      },
+      {
+        "key": "qdrant_417",
+        "name": "Qdrant",
+        "cat": "ai",
+        "tier": 3,
+        "status": "ok",
+        "items": 30
       },
       {
         "key": "the_keyword_blog_google_415",
@@ -6197,9 +6285,25 @@
         "items": 20
       },
       {
-        "key": "smashing_magazine_398",
-        "name": "Smashing Magazine",
-        "cat": "dev",
+        "key": "屠龙之术_2",
+        "name": "屠龙之术",
+        "cat": "podcast",
+        "tier": 3,
+        "status": "ok",
+        "items": 15
+      },
+      {
+        "key": "ai_musings_by_mu_421",
+        "name": "AI Musings by Mu",
+        "cat": "ai",
+        "tier": 3,
+        "status": "ok",
+        "items": 20
+      },
+      {
+        "key": "gino_notes_426",
+        "name": "Gino Notes",
+        "cat": "tech",
         "tier": 3,
         "status": "ok",
         "items": 30
@@ -6213,64 +6317,8 @@
         "items": 5
       },
       {
-        "key": "ai_musings_by_mu_421",
-        "name": "AI Musings by Mu",
-        "cat": "ai",
-        "tier": 3,
-        "status": "ok",
-        "items": 20
-      },
-      {
-        "key": "量子位_377",
-        "name": "量子位",
-        "cat": "cn_tech",
-        "tier": 3,
-        "status": "ok",
-        "items": 10
-      },
-      {
-        "key": "freecodecamp_org_402",
-        "name": "freeCodeCamp.org",
-        "cat": "tech",
-        "tier": 3,
-        "status": "ok",
-        "items": 10
-      },
-      {
-        "key": "gino_notes_426",
-        "name": "Gino Notes",
-        "cat": "tech",
-        "tier": 3,
-        "status": "error",
-        "items": 0
-      },
-      {
-        "key": "the_intellij_idea_blog_400",
-        "name": "The IntelliJ IDEA Blog",
-        "cat": "tech",
-        "tier": 3,
-        "status": "ok",
-        "items": 12
-      },
-      {
-        "key": "elevenlabs_blog_424",
-        "name": "ElevenLabs Blog",
-        "cat": "dev",
-        "tier": 3,
-        "status": "ok",
-        "items": 30
-      },
-      {
-        "key": "qdrant_417",
-        "name": "Qdrant",
-        "cat": "ai",
-        "tier": 3,
-        "status": "ok",
-        "items": 30
-      },
-      {
-        "key": "latent_space_422",
-        "name": "Latent Space",
+        "key": "elevate_430",
+        "name": "Elevate",
         "cat": "ai",
         "tier": 3,
         "status": "ok",
@@ -6285,16 +6333,16 @@
         "items": 10
       },
       {
-        "key": "google_cloud_blog_386",
-        "name": "Google Cloud Blog",
-        "cat": "tech",
+        "key": "elevenlabs_blog_424",
+        "name": "ElevenLabs Blog",
+        "cat": "dev",
         "tier": 3,
         "status": "ok",
-        "items": 20
+        "items": 30
       },
       {
-        "key": "elevate_430",
-        "name": "Elevate",
+        "key": "latent_space_422",
+        "name": "Latent Space",
         "cat": "ai",
         "tier": 3,
         "status": "ok",
@@ -6309,6 +6357,14 @@
         "items": 30
       },
       {
+        "key": "掘金本周最热_384",
+        "name": "掘金本周最热",
+        "cat": "dev",
+        "tier": 3,
+        "status": "ok",
+        "items": 20
+      },
+      {
         "key": "openai_openai_431",
         "name": "OpenAI(@OpenAI)",
         "cat": "twitter",
@@ -6317,12 +6373,36 @@
         "items": 30
       },
       {
-        "key": "microsoft_research_blog_396",
-        "name": "Microsoft Research Blog",
-        "cat": "tech",
+        "key": "乱翻书_12",
+        "name": "乱翻书",
+        "cat": "podcast",
         "tier": 3,
         "status": "ok",
-        "items": 10
+        "items": 15
+      },
+      {
+        "key": "此话当真_9",
+        "name": "此话当真",
+        "cat": "podcast",
+        "tier": 3,
+        "status": "ok",
+        "items": 15
+      },
+      {
+        "key": "dario_amodei_darioamodei_436",
+        "name": "Dario Amodei(@DarioAmodei)",
+        "cat": "twitter",
+        "tier": 3,
+        "status": "ok",
+        "items": 25
+      },
+      {
+        "key": "岩中花述_42",
+        "name": "岩中花述",
+        "cat": "podcast",
+        "tier": 3,
+        "status": "ok",
+        "items": 15
       },
       {
         "key": "ai_at_meta_blog_429",
@@ -6333,8 +6413,8 @@
         "items": 12
       },
       {
-        "key": "kevin_weil_kevinweil_440",
-        "name": "Kevin Weil 🇺🇸(@kevinweil)",
+        "key": "greg_brockman_gdb_438",
+        "name": "Greg Brockman(@gdb)",
         "cat": "twitter",
         "tier": 3,
         "status": "ok",
@@ -6365,6 +6445,14 @@
         "items": 30
       },
       {
+        "key": "microsoft_azure_blog_380",
+        "name": "Microsoft Azure Blog",
+        "cat": "tech",
+        "tier": 3,
+        "status": "error",
+        "items": 0
+      },
+      {
         "key": "anton_osika_eu_acc_antonosika_446",
         "name": "Anton Osika – eu/acc(@antonosika)",
         "cat": "twitter",
@@ -6381,24 +6469,16 @@
         "items": 30
       },
       {
-        "key": "microsoft_azure_blog_380",
-        "name": "Microsoft Azure Blog",
+        "key": "microsoft_research_blog_396",
+        "name": "Microsoft Research Blog",
         "cat": "tech",
         "tier": 3,
-        "status": "error",
-        "items": 0
-      },
-      {
-        "key": "fei_fei_li_drfeifei_448",
-        "name": "Fei-Fei Li(@drfeifei)",
-        "cat": "twitter",
-        "tier": 3,
         "status": "ok",
-        "items": 30
+        "items": 10
       },
       {
-        "key": "amjad_masad_amasad_449",
-        "name": "Amjad Masad(@amasad)",
+        "key": "replit_replit_450",
+        "name": "Replit ⠕(@Replit)",
         "cat": "twitter",
         "tier": 3,
         "status": "ok",
@@ -6453,8 +6533,8 @@
         "items": 30
       },
       {
-        "key": "clem_clementdelangue_451",
-        "name": "clem 🤗(@ClementDelangue)",
+        "key": "rowan_cheung_rowancheung_458",
+        "name": "Rowan Cheung(@rowancheung)",
         "cat": "twitter",
         "tier": 3,
         "status": "ok",
@@ -6469,8 +6549,8 @@
         "items": 30
       },
       {
-        "key": "rowan_cheung_rowancheung_458",
-        "name": "Rowan Cheung(@rowancheung)",
+        "key": "amjad_masad_amasad_449",
+        "name": "Amjad Masad(@amasad)",
         "cat": "twitter",
         "tier": 3,
         "status": "ok",
@@ -6501,20 +6581,20 @@
         "items": 30
       },
       {
-        "key": "junyang_lin_justinlin610_464",
-        "name": "Junyang Lin(@JustinLin610)",
-        "cat": "twitter",
-        "tier": 3,
-        "status": "ok",
-        "items": 30
-      },
-      {
         "key": "sualeh_asif_sualehasif996_463",
         "name": "Sualeh Asif(@sualehasif996)",
         "cat": "twitter",
         "tier": 3,
         "status": "ok",
         "items": 21
+      },
+      {
+        "key": "junyang_lin_justinlin610_464",
+        "name": "Junyang Lin(@JustinLin610)",
+        "cat": "twitter",
+        "tier": 3,
+        "status": "ok",
+        "items": 30
       },
       {
         "key": "binyuan_hui_huybery_466",
@@ -6525,16 +6605,16 @@
         "items": 27
       },
       {
-        "key": "google_deepmind_googledeepmind_467",
-        "name": "Google DeepMind(@GoogleDeepMind)",
+        "key": "qwen_alibaba_qwen_465",
+        "name": "Qwen(@Alibaba_Qwen)",
         "cat": "twitter",
         "tier": 3,
         "status": "ok",
         "items": 30
       },
       {
-        "key": "qwen_alibaba_qwen_465",
-        "name": "Qwen(@Alibaba_Qwen)",
+        "key": "google_deepmind_googledeepmind_467",
+        "name": "Google DeepMind(@GoogleDeepMind)",
         "cat": "twitter",
         "tier": 3,
         "status": "ok",
@@ -6570,7 +6650,7 @@
         "cat": "twitter",
         "tier": 3,
         "status": "ok",
-        "items": 25
+        "items": 29
       },
       {
         "key": "justine_moore_venturetwins_473",
@@ -6661,14 +6741,6 @@
         "items": 30
       },
       {
-        "key": "milvus_milvusio_483",
-        "name": "Milvus(@milvusio)",
-        "cat": "twitter",
-        "tier": 3,
-        "status": "ok",
-        "items": 30
-      },
-      {
         "key": "jina_ai_jinaai_484",
         "name": "Jina AI(@JinaAI_)",
         "cat": "twitter",
@@ -6679,6 +6751,14 @@
       {
         "key": "justin_welsh_thejustinwelsh_485",
         "name": "Justin Welsh(@thejustinwelsh)",
+        "cat": "twitter",
+        "tier": 3,
+        "status": "ok",
+        "items": 30
+      },
+      {
+        "key": "milvus_milvusio_483",
+        "name": "Milvus(@milvusio)",
         "cat": "twitter",
         "tier": 3,
         "status": "ok",
@@ -6725,6 +6805,14 @@
         "items": 30
       },
       {
+        "key": "elevenlabs_elevenlabsio_492",
+        "name": "ElevenLabs(@elevenlabsio)",
+        "cat": "twitter",
+        "tier": 3,
+        "status": "ok",
+        "items": 30
+      },
+      {
         "key": "character_ai_character_ai_491",
         "name": "Character.AI(@character_ai)",
         "cat": "twitter",
@@ -6733,8 +6821,8 @@
         "items": 30
       },
       {
-        "key": "elevenlabs_elevenlabsio_492",
-        "name": "ElevenLabs(@elevenlabsio)",
+        "key": "mem0_mem0ai_494",
+        "name": "mem0(@mem0ai)",
         "cat": "twitter",
         "tier": 3,
         "status": "ok",
@@ -6757,8 +6845,8 @@
         "items": 30
       },
       {
-        "key": "mem0_mem0ai_494",
-        "name": "mem0(@mem0ai)",
+        "key": "langchain_langchainai_497",
+        "name": "LangChain(@LangChainAI)",
         "cat": "twitter",
         "tier": 3,
         "status": "ok",
@@ -6767,14 +6855,6 @@
       {
         "key": "paul_couvert_itspaulai_496",
         "name": "Paul Couvert(@itsPaulAi)",
-        "cat": "twitter",
-        "tier": 3,
-        "status": "ok",
-        "items": 30
-      },
-      {
-        "key": "langchain_langchainai_497",
-        "name": "LangChain(@LangChainAI)",
         "cat": "twitter",
         "tier": 3,
         "status": "ok",
@@ -6821,16 +6901,16 @@
         "items": 30
       },
       {
-        "key": "jerry_liu_jerryjliu0_503",
-        "name": "Jerry Liu(@jerryjliu0)",
+        "key": "dify_dify_ai_504",
+        "name": "Dify(@dify_ai)",
         "cat": "twitter",
         "tier": 3,
         "status": "ok",
         "items": 30
       },
       {
-        "key": "dify_dify_ai_504",
-        "name": "Dify(@dify_ai)",
+        "key": "jerry_liu_jerryjliu0_503",
+        "name": "Jerry Liu(@jerryjliu0)",
         "cat": "twitter",
         "tier": 3,
         "status": "ok",
@@ -6949,16 +7029,16 @@
         "items": 30
       },
       {
-        "key": "宝玉_dotey_519",
-        "name": "宝玉(@dotey)",
+        "key": "ak_akhaliq_521",
+        "name": "AK(@_akhaliq)",
         "cat": "twitter",
         "tier": 3,
         "status": "ok",
         "items": 30
       },
       {
-        "key": "ak_akhaliq_521",
-        "name": "AK(@_akhaliq)",
+        "key": "宝玉_dotey_519",
+        "name": "宝玉(@dotey)",
         "cat": "twitter",
         "tier": 3,
         "status": "ok",
@@ -6973,16 +7053,16 @@
         "items": 30
       },
       {
-        "key": "figma_figma_523",
-        "name": "Figma(@figma)",
+        "key": "cursor_cursor_ai_524",
+        "name": "Cursor(@cursor_ai)",
         "cat": "twitter",
         "tier": 3,
         "status": "ok",
         "items": 30
       },
       {
-        "key": "cursor_cursor_ai_524",
-        "name": "Cursor(@cursor_ai)",
+        "key": "figma_figma_523",
+        "name": "Figma(@figma)",
         "cat": "twitter",
         "tier": 3,
         "status": "ok",
@@ -7053,14 +7133,6 @@
         "items": 30
       },
       {
-        "key": "sundar_pichai_sundarpichai_534",
-        "name": "Sundar Pichai(@sundarpichai)",
-        "cat": "twitter",
-        "tier": 3,
-        "status": "ok",
-        "items": 30
-      },
-      {
         "key": "google_gemini_app_geminiapp_535",
         "name": "Google Gemini App(@GeminiApp)",
         "cat": "twitter",
@@ -7069,8 +7141,8 @@
         "items": 30
       },
       {
-        "key": "eric_jing_ericjing_ai_536",
-        "name": "Eric Jing(@ericjing_ai)",
+        "key": "sundar_pichai_sundarpichai_534",
+        "name": "Sundar Pichai(@sundarpichai)",
         "cat": "twitter",
         "tier": 3,
         "status": "ok",
@@ -7079,6 +7151,14 @@
       {
         "key": "lenny_rachitsky_lennysan_537",
         "name": "Lenny Rachitsky(@lennysan)",
+        "cat": "twitter",
+        "tier": 3,
+        "status": "ok",
+        "items": 30
+      },
+      {
+        "key": "eric_jing_ericjing_ai_536",
+        "name": "Eric Jing(@ericjing_ai)",
         "cat": "twitter",
         "tier": 3,
         "status": "ok",
@@ -7109,16 +7189,16 @@
         "items": 30
       },
       {
-        "key": "ai_breakfast_aibreakfast_541",
-        "name": "AI Breakfast(@AiBreakfast)",
+        "key": "deepseek_deepseek_ai_542",
+        "name": "DeepSeek(@deepseek_ai)",
         "cat": "twitter",
         "tier": 3,
         "status": "ok",
         "items": 30
       },
       {
-        "key": "deepseek_deepseek_ai_542",
-        "name": "DeepSeek(@deepseek_ai)",
+        "key": "ai_breakfast_aibreakfast_541",
+        "name": "AI Breakfast(@AiBreakfast)",
         "cat": "twitter",
         "tier": 3,
         "status": "ok",
@@ -7181,16 +7261,16 @@
         "items": 30
       },
       {
-        "key": "cat_catwu_549",
-        "name": "cat(@_catwu)",
+        "key": "向阳乔木_vista8_551",
+        "name": "向阳乔木(@vista8)",
         "cat": "twitter",
         "tier": 3,
         "status": "ok",
         "items": 30
       },
       {
-        "key": "向阳乔木_vista8_551",
-        "name": "向阳乔木(@vista8)",
+        "key": "cat_catwu_549",
+        "name": "cat(@_catwu)",
         "cat": "twitter",
         "tier": 3,
         "status": "ok",
@@ -7309,16 +7389,16 @@
         "items": 30
       },
       {
-        "key": "ray_dalio_raydalio_568",
-        "name": "Ray Dalio(@RayDalio)",
+        "key": "ai_will_financeyf5_567",
+        "name": "AI Will(@FinanceYF5)",
         "cat": "twitter",
         "tier": 3,
         "status": "ok",
         "items": 30
       },
       {
-        "key": "ai_will_financeyf5_567",
-        "name": "AI Will(@FinanceYF5)",
+        "key": "ray_dalio_raydalio_568",
+        "name": "Ray Dalio(@RayDalio)",
         "cat": "twitter",
         "tier": 3,
         "status": "ok",
@@ -7373,16 +7453,16 @@
         "items": 30
       },
       {
-        "key": "meng_shao_shao_meng_575",
-        "name": "meng shao(@shao__meng)",
+        "key": "richard_socher_richardsocher_577",
+        "name": "Richard Socher(@RichardSocher)",
         "cat": "twitter",
         "tier": 3,
         "status": "ok",
         "items": 30
       },
       {
-        "key": "richard_socher_richardsocher_577",
-        "name": "Richard Socher(@RichardSocher)",
+        "key": "meng_shao_shao_meng_575",
+        "name": "meng shao(@shao__meng)",
         "cat": "twitter",
         "tier": 3,
         "status": "ok",
@@ -7429,16 +7509,16 @@
         "items": 30
       },
       {
-        "key": "claude_claudeai_584",
-        "name": "Claude(@claudeai)",
+        "key": "idoubi_idoubicc_583",
+        "name": "idoubi(@idoubicc)",
         "cat": "twitter",
         "tier": 3,
         "status": "ok",
         "items": 30
       },
       {
-        "key": "idoubi_idoubicc_583",
-        "name": "idoubi(@idoubicc)",
+        "key": "claude_claudeai_584",
+        "name": "Claude(@claudeai)",
         "cat": "twitter",
         "tier": 3,
         "status": "ok",
@@ -7453,16 +7533,16 @@
         "items": 30
       },
       {
-        "key": "viking_vikingmute_586",
-        "name": "Viking(@vikingmute)",
+        "key": "geek_geekbb_587",
+        "name": "Geek(@geekbb)",
         "cat": "twitter",
         "tier": 3,
         "status": "ok",
         "items": 30
       },
       {
-        "key": "geek_geekbb_587",
-        "name": "Geek(@geekbb)",
+        "key": "viking_vikingmute_586",
+        "name": "Viking(@vikingmute)",
         "cat": "twitter",
         "tier": 3,
         "status": "ok",
@@ -7557,14 +7637,6 @@
         "items": 20
       },
       {
-        "key": "新智元_602",
-        "name": "新智元",
-        "cat": "wechat",
-        "tier": 2,
-        "status": "ok",
-        "items": 20
-      },
-      {
         "key": "hidecloud_hidecloud_590",
         "name": "hidecloud(@hidecloud)",
         "cat": "twitter",
@@ -7573,16 +7645,24 @@
         "items": 30
       },
       {
-        "key": "amiya的书桌_604",
-        "name": "Amiya的书桌",
-        "cat": "dev",
+        "key": "新智元_602",
+        "name": "新智元",
+        "cat": "wechat",
         "tier": 2,
+        "status": "ok",
+        "items": 20
+      },
+      {
+        "key": "mike_krieger_mikeyk_439",
+        "name": "Mike Krieger(@mikeyk)",
+        "cat": "twitter",
+        "tier": 3,
         "status": "ok",
         "items": 30
       },
       {
-        "key": "android_performance_605",
-        "name": "Android Performance",
+        "key": "amiya的书桌_604",
+        "name": "Amiya的书桌",
         "cat": "dev",
         "tier": 2,
         "status": "ok",
@@ -7605,10 +7685,10 @@
         "items": 10
       },
       {
-        "key": "mike_krieger_mikeyk_439",
-        "name": "Mike Krieger(@mikeyk)",
-        "cat": "twitter",
-        "tier": 3,
+        "key": "android_performance_605",
+        "name": "Android Performance",
+        "cat": "dev",
+        "tier": 2,
         "status": "ok",
         "items": 30
       },
@@ -7621,18 +7701,10 @@
         "items": 8
       },
       {
-        "key": "greg_brockman_gdb_438",
-        "name": "Greg Brockman(@gdb)",
+        "key": "fei_fei_li_drfeifei_448",
+        "name": "Fei-Fei Li(@drfeifei)",
         "cat": "twitter",
         "tier": 3,
-        "status": "ok",
-        "items": 30
-      },
-      {
-        "key": "eric_s_blog_609",
-        "name": "Eric's Blog",
-        "cat": "dev",
-        "tier": 2,
         "status": "ok",
         "items": 30
       },
@@ -7645,12 +7717,28 @@
         "items": 20
       },
       {
+        "key": "eric_s_blog_609",
+        "name": "Eric's Blog",
+        "cat": "dev",
+        "tier": 2,
+        "status": "ok",
+        "items": 30
+      },
+      {
         "key": "icodex_前端技术博客_专注_react_typescript_ai_与性能优化_blog_611",
         "name": "icodex | 前端技术博客 | 专注 React、TypeScript、AI 与性能优化 Blog",
         "cat": "dev",
         "tier": 2,
         "status": "ok",
         "items": 20
+      },
+      {
+        "key": "abyss的小屋_603",
+        "name": "Abyss的小屋",
+        "cat": "dev",
+        "tier": 2,
+        "status": "ok",
+        "items": 10
       },
       {
         "key": "nicksxs_s_blog_614",
@@ -7677,18 +7765,10 @@
         "items": 10
       },
       {
-        "key": "chatgpt_chatgptapp_433",
-        "name": "ChatGPT(@ChatGPTapp)",
+        "key": "anthropic_anthropicai_435",
+        "name": "Anthropic(@AnthropicAI)",
         "cat": "twitter",
         "tier": 3,
-        "status": "ok",
-        "items": 30
-      },
-      {
-        "key": "ryanuo_621",
-        "name": "RYANUO",
-        "cat": "dev",
-        "tier": 2,
         "status": "ok",
         "items": 30
       },
@@ -7701,24 +7781,40 @@
         "items": 20
       },
       {
-        "key": "replit_replit_450",
-        "name": "Replit ⠕(@Replit)",
+        "key": "ryanuo_621",
+        "name": "RYANUO",
+        "cat": "dev",
+        "tier": 2,
+        "status": "ok",
+        "items": 30
+      },
+      {
+        "key": "obaby_𝐢_𝐧_void_615",
+        "name": "obaby 𝐢‍𝐧⃝ void",
+        "cat": "dev",
+        "tier": 2,
+        "status": "ok",
+        "items": 10
+      },
+      {
+        "key": "kevin_weil_kevinweil_440",
+        "name": "Kevin Weil 🇺🇸(@kevinweil)",
         "cat": "twitter",
         "tier": 3,
         "status": "ok",
         "items": 30
       },
       {
-        "key": "sjdhome_623",
-        "name": "sjdhome",
-        "cat": "dev",
-        "tier": 2,
+        "key": "clem_clementdelangue_451",
+        "name": "clem 🤗(@ClementDelangue)",
+        "cat": "twitter",
+        "tier": 3,
         "status": "ok",
-        "items": 23
+        "items": 30
       },
       {
-        "key": "smallyu的博客_624",
-        "name": "smallyu的博客",
+        "key": "stack_overflow_blog_626",
+        "name": "Stack Overflow Blog",
         "cat": "dev",
         "tier": 2,
         "status": "ok",
@@ -7733,14 +7829,6 @@
         "items": 5
       },
       {
-        "key": "stack_overflow_blog_626",
-        "name": "Stack Overflow Blog",
-        "cat": "dev",
-        "tier": 2,
-        "status": "ok",
-        "items": 30
-      },
-      {
         "key": "taxodium_627",
         "name": "Taxodium",
         "cat": "dev",
@@ -7749,52 +7837,12 @@
         "items": 15
       },
       {
-        "key": "microsoft_research_msftresearch_442",
-        "name": "Microsoft Research(@MSFTResearch)",
-        "cat": "twitter",
-        "tier": 3,
-        "status": "ok",
-        "items": 30
-      },
-      {
-        "key": "tianhe_gao_631",
-        "name": "Tianhe Gao",
+        "key": "sjdhome_623",
+        "name": "sjdhome",
         "cat": "dev",
         "tier": 2,
         "status": "ok",
-        "items": 20
-      },
-      {
-        "key": "the_new_stack_630",
-        "name": "The New Stack",
-        "cat": "dev",
-        "tier": 2,
-        "status": "ok",
-        "items": 26
-      },
-      {
-        "key": "tw93_blog_632",
-        "name": "Tw93 Blog",
-        "cat": "dev",
-        "tier": 2,
-        "status": "ok",
-        "items": 10
-      },
-      {
-        "key": "usubeni_fantasy_633",
-        "name": "Usubeni Fantasy",
-        "cat": "dev",
-        "tier": 2,
-        "status": "ok",
-        "items": 20
-      },
-      {
-        "key": "sam_altman_sama_434",
-        "name": "Sam Altman(@sama)",
-        "cat": "twitter",
-        "tier": 3,
-        "status": "ok",
-        "items": 30
+        "items": 23
       },
       {
         "key": "the_airbnb_tech_blog_medium_628",
@@ -7805,32 +7853,48 @@
         "items": 10
       },
       {
-        "key": "yiran_s_blog_635",
-        "name": "Yiran's Blog",
+        "key": "the_new_stack_630",
+        "name": "The New Stack",
         "cat": "dev",
         "tier": 2,
-        "status": "error",
-        "items": 0
+        "status": "ok",
+        "items": 26
       },
       {
-        "key": "obaby_𝐢_𝐧_void_615",
-        "name": "obaby 𝐢‍𝐧⃝ void",
+        "key": "tianhe_gao_631",
+        "name": "Tianhe Gao",
+        "cat": "dev",
+        "tier": 2,
+        "status": "ok",
+        "items": 20
+      },
+      {
+        "key": "smallyu的博客_624",
+        "name": "smallyu的博客",
+        "cat": "dev",
+        "tier": 2,
+        "status": "ok",
+        "items": 30
+      },
+      {
+        "key": "tw93_blog_632",
+        "name": "Tw93 Blog",
         "cat": "dev",
         "tier": 2,
         "status": "ok",
         "items": 10
       },
       {
-        "key": "农码生涯_无酒无花_the_coding_life_no_wine_no_shine_637",
-        "name": "农码生涯，无酒无花 – The coding life, no wine, no shine.",
-        "cat": "dev",
-        "tier": 2,
+        "key": "microsoft_research_msftresearch_442",
+        "name": "Microsoft Research(@MSFTResearch)",
+        "cat": "twitter",
+        "tier": 3,
         "status": "ok",
-        "items": 10
+        "items": 30
       },
       {
-        "key": "唐巧的博客_640",
-        "name": "唐巧的博客",
+        "key": "usubeni_fantasy_633",
+        "name": "Usubeni Fantasy",
         "cat": "dev",
         "tier": 2,
         "status": "ok",
@@ -7845,8 +7909,24 @@
         "items": 10
       },
       {
-        "key": "abyss的小屋_603",
-        "name": "Abyss的小屋",
+        "key": "唐巧的博客_640",
+        "name": "唐巧的博客",
+        "cat": "dev",
+        "tier": 2,
+        "status": "ok",
+        "items": 20
+      },
+      {
+        "key": "yiran_s_blog_635",
+        "name": "Yiran's Blog",
+        "cat": "dev",
+        "tier": 2,
+        "status": "error",
+        "items": 0
+      },
+      {
+        "key": "农码生涯_无酒无花_the_coding_life_no_wine_no_shine_637",
+        "name": "农码生涯，无酒无花 – The coding life, no wine, no shine.",
         "cat": "dev",
         "tier": 2,
         "status": "ok",
@@ -7861,14 +7941,6 @@
         "items": 30
       },
       {
-        "key": "如有乐享_643",
-        "name": "如有乐享",
-        "cat": "dev",
-        "tier": 2,
-        "status": "ok",
-        "items": 10
-      },
-      {
         "key": "夜法之书_642",
         "name": "夜法之书",
         "cat": "dev",
@@ -7877,8 +7949,8 @@
         "items": 10
       },
       {
-        "key": "anthropic_anthropicai_435",
-        "name": "Anthropic(@AnthropicAI)",
+        "key": "chatgpt_chatgptapp_433",
+        "name": "ChatGPT(@ChatGPTapp)",
         "cat": "twitter",
         "tier": 3,
         "status": "ok",
@@ -7893,14 +7965,6 @@
         "items": 20
       },
       {
-        "key": "愆伏_647",
-        "name": "愆伏",
-        "cat": "dev",
-        "tier": 2,
-        "status": "ok",
-        "items": 30
-      },
-      {
         "key": "andrej_karpathy_karpathy_443",
         "name": "Andrej Karpathy(@karpathy)",
         "cat": "twitter",
@@ -7909,12 +7973,12 @@
         "items": 30
       },
       {
-        "key": "dario_amodei_darioamodei_436",
-        "name": "Dario Amodei(@DarioAmodei)",
-        "cat": "twitter",
-        "tier": 3,
+        "key": "愆伏_647",
+        "name": "愆伏",
+        "cat": "dev",
+        "tier": 2,
         "status": "ok",
-        "items": 22
+        "items": 30
       },
       {
         "key": "liesauer_s_blog_613",
@@ -7925,12 +7989,28 @@
         "items": 10
       },
       {
-        "key": "粥里有勺糖_651",
-        "name": "粥里有勺糖",
+        "key": "如有乐享_643",
+        "name": "如有乐享",
         "cat": "dev",
         "tier": 2,
         "status": "ok",
-        "items": 20
+        "items": 10
+      },
+      {
+        "key": "sam_altman_sama_434",
+        "name": "Sam Altman(@sama)",
+        "cat": "twitter",
+        "tier": 3,
+        "status": "ok",
+        "items": 30
+      },
+      {
+        "key": "寒夜雨_644",
+        "name": "寒夜雨",
+        "cat": "dev",
+        "tier": 2,
+        "status": "ok",
+        "items": 10
       },
       {
         "key": "王圆圆_iconpik_648",
@@ -7949,8 +8029,16 @@
         "items": 10
       },
       {
-        "key": "寒夜雨_644",
-        "name": "寒夜雨",
+        "key": "喵喵小站_博客志_641",
+        "name": "喵喵小站・博客志",
+        "cat": "dev",
+        "tier": 2,
+        "status": "ok",
+        "items": 10
+      },
+      {
+        "key": "虹墨空间站_654",
+        "name": "虹墨空间站",
         "cat": "dev",
         "tier": 2,
         "status": "ok",
@@ -7965,28 +8053,12 @@
         "items": 30
       },
       {
-        "key": "老范讲故事_ai_大模型与商业世界的故事_653",
-        "name": "老范讲故事｜AI、大模型与商业世界的故事",
-        "cat": "dev",
-        "tier": 2,
-        "status": "ok",
-        "items": 10
-      },
-      {
-        "key": "鸟窝_657",
-        "name": "鸟窝",
+        "key": "粥里有勺糖_651",
+        "name": "粥里有勺糖",
         "cat": "dev",
         "tier": 2,
         "status": "ok",
         "items": 20
-      },
-      {
-        "key": "王福强的个人博客_一个架构士的思考与沉淀_649",
-        "name": "王福强的个人博客：一个架构士的思考与沉淀",
-        "cat": "dev",
-        "tier": 2,
-        "status": "ok",
-        "items": 11
       },
       {
         "key": "阁子_656",
@@ -8005,30 +8077,6 @@
         "items": 10
       },
       {
-        "key": "腾讯玄武实验室_665",
-        "name": "腾讯玄武实验室",
-        "cat": "wechat",
-        "tier": 2,
-        "status": "ok",
-        "items": 20
-      },
-      {
-        "key": "张鑫旭_鑫空间_鑫生活_646",
-        "name": "张鑫旭-鑫空间-鑫生活",
-        "cat": "dev",
-        "tier": 2,
-        "status": "ok",
-        "items": 5
-      },
-      {
-        "key": "engadget_667",
-        "name": "Engadget",
-        "cat": "news",
-        "tier": 2,
-        "status": "ok",
-        "items": 20
-      },
-      {
         "key": "zdnet_security_663",
         "name": "ZDNET Security",
         "cat": "tech",
@@ -8037,36 +8085,12 @@
         "items": 25
       },
       {
-        "key": "aigc_weekly_668",
-        "name": "AIGC Weekly",
+        "key": "鸟窝_657",
+        "name": "鸟窝",
         "cat": "dev",
         "tier": 2,
         "status": "ok",
-        "items": 30
-      },
-      {
-        "key": "aaas_science_table_of_contents_670",
-        "name": "AAAS: Science: Table of Contents",
-        "cat": "ai",
-        "tier": 2,
-        "status": "ok",
-        "items": 30
-      },
-      {
-        "key": "bbc_news_science_671",
-        "name": "BBC News — Science",
-        "cat": "ai",
-        "tier": 2,
-        "status": "ok",
-        "items": 30
-      },
-      {
-        "key": "elife_latest_articles_672",
-        "name": "eLife: latest articles",
-        "cat": "ai",
-        "tier": 2,
-        "status": "ok",
-        "items": 30
+        "items": 20
       },
       {
         "key": "alex_albert_alexalbert_437",
@@ -8077,16 +8101,80 @@
         "items": 30
       },
       {
-        "key": "flowingdata_673",
-        "name": "FlowingData",
+        "key": "engadget_667",
+        "name": "Engadget",
+        "cat": "news",
+        "tier": 2,
+        "status": "ok",
+        "items": 20
+      },
+      {
+        "key": "腾讯玄武实验室_665",
+        "name": "腾讯玄武实验室",
+        "cat": "wechat",
+        "tier": 2,
+        "status": "ok",
+        "items": 20
+      },
+      {
+        "key": "老范讲故事_ai_大模型与商业世界的故事_653",
+        "name": "老范讲故事｜AI、大模型与商业世界的故事",
+        "cat": "dev",
+        "tier": 2,
+        "status": "ok",
+        "items": 10
+      },
+      {
+        "key": "aaas_science_table_of_contents_670",
+        "name": "AAAS: Science: Table of Contents",
+        "cat": "ai",
+        "tier": 2,
+        "status": "ok",
+        "items": 30
+      },
+      {
+        "key": "aigc_weekly_668",
+        "name": "AIGC Weekly",
+        "cat": "dev",
+        "tier": 2,
+        "status": "ok",
+        "items": 30
+      },
+      {
+        "key": "张鑫旭_鑫空间_鑫生活_646",
+        "name": "张鑫旭-鑫空间-鑫生活",
+        "cat": "dev",
+        "tier": 2,
+        "status": "ok",
+        "items": 5
+      },
+      {
+        "key": "bbc_news_science_671",
+        "name": "BBC News — Science",
+        "cat": "ai",
+        "tier": 2,
+        "status": "ok",
+        "items": 30
+      },
+      {
+        "key": "nasa_674",
+        "name": "NASA",
         "cat": "ai",
         "tier": 2,
         "status": "ok",
         "items": 10
       },
       {
-        "key": "nasa_674",
-        "name": "NASA",
+        "key": "王福强的个人博客_一个架构士的思考与沉淀_649",
+        "name": "王福强的个人博客：一个架构士的思考与沉淀",
+        "cat": "dev",
+        "tier": 2,
+        "status": "ok",
+        "items": 11
+      },
+      {
+        "key": "flowingdata_673",
+        "name": "FlowingData",
         "cat": "ai",
         "tier": 2,
         "status": "ok",
@@ -8101,28 +8189,12 @@
         "items": 30
       },
       {
-        "key": "黑羽的个人博客_658",
-        "name": "黑羽的个人博客",
-        "cat": "dev",
-        "tier": 2,
-        "status": "ok",
-        "items": 20
-      },
-      {
-        "key": "security_affairs_662",
-        "name": "Security Affairs",
-        "cat": "tech",
-        "tier": 2,
-        "status": "ok",
-        "items": 10
-      },
-      {
-        "key": "quanta_magazine_679",
-        "name": "Quanta Magazine",
+        "key": "nyt_science_676",
+        "name": "NYT > Science",
         "cat": "ai",
         "tier": 2,
         "status": "ok",
-        "items": 5
+        "items": 30
       },
       {
         "key": "phys_org_latest_science_and_technology_news_stories_677",
@@ -8133,12 +8205,20 @@
         "items": 30
       },
       {
-        "key": "nyt_science_676",
-        "name": "NYT > Science",
+        "key": "plos_one_678",
+        "name": "PLOS One",
         "cat": "ai",
         "tier": 2,
         "status": "ok",
-        "items": 23
+        "items": 30
+      },
+      {
+        "key": "quanta_magazine_679",
+        "name": "Quanta Magazine",
+        "cat": "ai",
+        "tier": 2,
+        "status": "ok",
+        "items": 5
       },
       {
         "key": "cointelegraph_com_news_683",
@@ -8149,16 +8229,24 @@
         "items": 30
       },
       {
-        "key": "infoq_news_684",
-        "name": "InfoQ — News",
-        "cat": "dev",
+        "key": "scientific_american_content_global_680",
+        "name": "Scientific American Content: Global",
+        "cat": "ai",
         "tier": 2,
         "status": "ok",
-        "items": 15
+        "items": 30
       },
       {
-        "key": "plos_one_678",
-        "name": "PLOS One",
+        "key": "security_affairs_662",
+        "name": "Security Affairs",
+        "cat": "tech",
+        "tier": 2,
+        "status": "ok",
+        "items": 10
+      },
+      {
+        "key": "elife_latest_articles_672",
+        "name": "eLife: latest articles",
         "cat": "ai",
         "tier": 2,
         "status": "ok",
@@ -8189,22 +8277,6 @@
         "items": 30
       },
       {
-        "key": "propublica_687",
-        "name": "ProPublica",
-        "cat": "news",
-        "tier": 2,
-        "status": "ok",
-        "items": 20
-      },
-      {
-        "key": "虹墨空间站_654",
-        "name": "虹墨空间站",
-        "cat": "dev",
-        "tier": 2,
-        "status": "ok",
-        "items": 10
-      },
-      {
         "key": "space_the_guardian_681",
         "name": "Space | The Guardian",
         "cat": "ai",
@@ -8213,17 +8285,73 @@
         "items": 19
       },
       {
-        "key": "scientific_american_content_global_680",
-        "name": "Scientific American Content: Global",
-        "cat": "ai",
+        "key": "infoq_news_684",
+        "name": "InfoQ — News",
+        "cat": "dev",
         "tier": 2,
         "status": "ok",
-        "items": 30
+        "items": 15
+      },
+      {
+        "key": "propublica_687",
+        "name": "ProPublica",
+        "cat": "news",
+        "tier": 2,
+        "status": "ok",
+        "items": 20
+      },
+      {
+        "key": "黑羽的个人博客_658",
+        "name": "黑羽的个人博客",
+        "cat": "dev",
+        "tier": 2,
+        "status": "ok",
+        "items": 20
       },
       {
         "key": "61_s_life_690",
         "name": "61’s life",
         "cat": "tech",
+        "tier": 2,
+        "status": "ok",
+        "items": 30
+      },
+      {
+        "key": "seven_s_blog_622",
+        "name": "Seven's blog",
+        "cat": "dev",
+        "tier": 2,
+        "status": "ok",
+        "items": 30
+      },
+      {
+        "key": "space_latest_in_science_and_technology_new_scientist_682",
+        "name": "Space – latest in science and technology | New Scientist",
+        "cat": "ai",
+        "tier": 2,
+        "status": "ok",
+        "items": 10
+      },
+      {
+        "key": "macin_695",
+        "name": "Macin",
+        "cat": "news",
+        "tier": 2,
+        "status": "ok",
+        "items": 20
+      },
+      {
+        "key": "知足常乐_水星投资理财的基本意念_696",
+        "name": "知足常乐-水星投资理财的基本意念",
+        "cat": "news",
+        "tier": 2,
+        "status": "ok",
+        "items": 13
+      },
+      {
+        "key": "abb00717_699",
+        "name": "ABB00717",
+        "cat": "dev",
         "tier": 2,
         "status": "ok",
         "items": 30
@@ -8237,68 +8365,12 @@
         "items": 20
       },
       {
-        "key": "36氪_666",
-        "name": "36氪",
-        "cat": "news",
-        "tier": 2,
-        "status": "ok",
-        "items": 30
-      },
-      {
-        "key": "知足常乐_水星投资理财的基本意念_696",
-        "name": "知足常乐-水星投资理财的基本意念",
-        "cat": "news",
-        "tier": 2,
-        "status": "ok",
-        "items": 13
-      },
-      {
-        "key": "macin_695",
-        "name": "Macin",
-        "cat": "news",
-        "tier": 2,
-        "status": "ok",
-        "items": 20
-      },
-      {
-        "key": "abb00717_699",
-        "name": "ABB00717",
-        "cat": "dev",
-        "tier": 2,
-        "status": "ok",
-        "items": 30
-      },
-      {
         "key": "dort_的博客_701",
         "name": "Dort 的博客",
         "cat": "dev",
         "tier": 2,
         "status": "ok",
         "items": 15
-      },
-      {
-        "key": "space_latest_in_science_and_technology_new_scientist_682",
-        "name": "Space – latest in science and technology | New Scientist",
-        "cat": "ai",
-        "tier": 2,
-        "status": "ok",
-        "items": 10
-      },
-      {
-        "key": "another_dayu_700",
-        "name": "Another Dayu",
-        "cat": "dev",
-        "tier": 2,
-        "status": "ok",
-        "items": 10
-      },
-      {
-        "key": "jame_704",
-        "name": "Jame",
-        "cat": "dev",
-        "tier": 2,
-        "status": "ok",
-        "items": 26
       },
       {
         "key": "安全客_664",
@@ -8309,28 +8381,28 @@
         "items": 20
       },
       {
-        "key": "justzht_s_echochamber_705",
-        "name": "JustZht's EchoChamber",
+        "key": "jame_704",
+        "name": "Jame",
         "cat": "dev",
         "tier": 2,
         "status": "ok",
-        "items": 15
+        "items": 26
       },
       {
-        "key": "雷蒙三十_幫助忙碌現代人的聰明工作_好好生活的生產力指南_698",
-        "name": "雷蒙三十｜幫助忙碌現代人的聰明工作、好好生活的生產力指南",
+        "key": "36氪_666",
+        "name": "36氪",
         "cat": "news",
         "tier": 2,
         "status": "ok",
-        "items": 10
+        "items": 30
       },
       {
-        "key": "m_x_chris_an_emacser_706",
-        "name": "M-x Chris-An-Emacser",
+        "key": "another_dayu_700",
+        "name": "Another Dayu",
         "cat": "dev",
         "tier": 2,
         "status": "ok",
-        "items": 20
+        "items": 10
       },
       {
         "key": "seisamuse_707",
@@ -8341,12 +8413,12 @@
         "items": 30
       },
       {
-        "key": "皓子的小站_650",
-        "name": "皓子的小站",
+        "key": "justzht_s_echochamber_705",
+        "name": "JustZht's EchoChamber",
         "cat": "dev",
         "tier": 2,
         "status": "ok",
-        "items": 30
+        "items": 15
       },
       {
         "key": "一派胡言_blog_710",
@@ -8357,32 +8429,16 @@
         "items": 10
       },
       {
-        "key": "喵喵小站_博客志_641",
-        "name": "喵喵小站・博客志",
+        "key": "wsh_709",
+        "name": "WSH",
         "cat": "dev",
         "tier": 2,
-        "status": "ok",
-        "items": 10
+        "status": "error",
+        "items": 0
       },
       {
-        "key": "seven_s_blog_622",
-        "name": "Seven's blog",
-        "cat": "dev",
-        "tier": 2,
-        "status": "ok",
-        "items": 30
-      },
-      {
-        "key": "不吐不快_711",
-        "name": "不吐不快",
-        "cat": "dev",
-        "tier": 2,
-        "status": "ok",
-        "items": 10
-      },
-      {
-        "key": "印记_713",
-        "name": "印记",
+        "key": "m_x_chris_an_emacser_706",
+        "name": "M-x Chris-An-Emacser",
         "cat": "dev",
         "tier": 2,
         "status": "ok",
@@ -8397,12 +8453,12 @@
         "items": 30
       },
       {
-        "key": "wsh_709",
-        "name": "WSH",
-        "cat": "dev",
+        "key": "虎嗅_689",
+        "name": "虎嗅",
+        "cat": "news",
         "tier": 2,
         "status": "ok",
-        "items": 30
+        "items": 4
       },
       {
         "key": "局域自由博客_716",
@@ -8413,24 +8469,32 @@
         "items": 30
       },
       {
-        "key": "jax_691",
-        "name": "jax",
-        "cat": "tech",
-        "tier": 2,
-        "status": "ok",
-        "items": 10
-      },
-      {
-        "key": "shuibaco_水八口_708",
-        "name": "Shuibaco • 水八口",
+        "key": "不吐不快_711",
+        "name": "不吐不快",
         "cat": "dev",
         "tier": 2,
         "status": "ok",
         "items": 10
       },
       {
-        "key": "jake_blog_703",
-        "name": "Jake blog",
+        "key": "廊桥遗梦_717",
+        "name": "廊桥遗梦",
+        "cat": "dev",
+        "tier": 2,
+        "status": "ok",
+        "items": 15
+      },
+      {
+        "key": "四喜丸子_714",
+        "name": "四喜丸子",
+        "cat": "dev",
+        "tier": 2,
+        "status": "ok",
+        "items": 30
+      },
+      {
+        "key": "印记_713",
+        "name": "印记",
         "cat": "dev",
         "tier": 2,
         "status": "ok",
@@ -8445,12 +8509,36 @@
         "items": 20
       },
       {
-        "key": "廊桥遗梦_717",
-        "name": "廊桥遗梦",
+        "key": "jax_691",
+        "name": "jax",
+        "cat": "tech",
+        "tier": 2,
+        "status": "ok",
+        "items": 10
+      },
+      {
+        "key": "闲人life_722",
+        "name": "闲人LIFE",
         "cat": "dev",
         "tier": 2,
         "status": "ok",
-        "items": 15
+        "items": 25
+      },
+      {
+        "key": "shuibaco_水八口_708",
+        "name": "Shuibaco • 水八口",
+        "cat": "dev",
+        "tier": 2,
+        "status": "ok",
+        "items": 10
+      },
+      {
+        "key": "张洪heo_645",
+        "name": "张洪Heo",
+        "cat": "dev",
+        "tier": 2,
+        "status": "ok",
+        "items": 20
       },
       {
         "key": "hacker_news_723",
@@ -8469,44 +8557,12 @@
         "items": 20
       },
       {
-        "key": "資工小廢物_jn_721",
-        "name": "資工小廢物 - JN",
-        "cat": "dev",
-        "tier": 2,
-        "status": "ok",
-        "items": 30
-      },
-      {
-        "key": "闲人life_722",
-        "name": "闲人LIFE",
-        "cat": "dev",
-        "tier": 2,
-        "status": "ok",
-        "items": 25
-      },
-      {
-        "key": "kaix_in_727",
-        "name": "KAIX.IN",
-        "cat": "news",
-        "tier": 2,
-        "status": "ok",
-        "items": 6
-      },
-      {
-        "key": "linux_do_文档共建_724",
-        "name": "LINUX DO · 文档共建",
-        "cat": "dev",
-        "tier": 2,
-        "status": "ok",
-        "items": 5
-      },
-      {
         "key": "涵哲子居_719",
         "name": "涵哲子居",
         "cat": "dev",
         "tier": 2,
         "status": "ok",
-        "items": 25
+        "items": 26
       },
       {
         "key": "lobsters_725",
@@ -8517,6 +8573,14 @@
         "items": 25
       },
       {
+        "key": "皓子的小站_650",
+        "name": "皓子的小站",
+        "cat": "dev",
+        "tier": 2,
+        "status": "ok",
+        "items": 30
+      },
+      {
         "key": "tripper_press_take_photo_think_seriously_730",
         "name": "Tripper Press - Take Photo, Think Seriously.",
         "cat": "news",
@@ -8525,60 +8589,20 @@
         "items": 21
       },
       {
-        "key": "静风说_734",
-        "name": "静风说",
-        "cat": "news",
-        "tier": 2,
-        "status": "ok",
-        "items": 10
-      },
-      {
-        "key": "先生制造_732",
-        "name": "先生制造",
-        "cat": "wechat",
-        "tier": 2,
-        "status": "ok",
-        "items": 20
-      },
-      {
-        "key": "shinekid_729",
-        "name": "ShineKid",
-        "cat": "news",
-        "tier": 2,
-        "status": "ok",
-        "items": 20
-      },
-      {
-        "key": "张洪heo_645",
-        "name": "张洪Heo",
-        "cat": "dev",
-        "tier": 2,
-        "status": "ok",
-        "items": 20
-      },
-      {
-        "key": "四喜丸子_714",
-        "name": "四喜丸子",
+        "key": "資工小廢物_jn_721",
+        "name": "資工小廢物 - JN",
         "cat": "dev",
         "tier": 2,
         "status": "ok",
         "items": 30
       },
       {
-        "key": "hanselminutes_with_scott_hanselman_736",
-        "name": "Hanselminutes with Scott Hanselman",
-        "cat": "podcast",
+        "key": "kaix_in_727",
+        "name": "KAIX.IN",
+        "cat": "news",
         "tier": 2,
         "status": "ok",
-        "items": 1
-      },
-      {
-        "key": "cs_cv_updates_on_arxiv_org_739",
-        "name": "arXiv 计算机视觉",
-        "cat": "ai",
-        "tier": 3,
-        "status": "ok",
-        "items": 30
+        "items": 6
       },
       {
         "key": "darknet_diaries_735",
@@ -8589,12 +8613,60 @@
         "items": 30
       },
       {
-        "key": "虎嗅_689",
-        "name": "虎嗅",
+        "key": "linux_do_文档共建_724",
+        "name": "LINUX DO · 文档共建",
+        "cat": "dev",
+        "tier": 2,
+        "status": "ok",
+        "items": 2
+      },
+      {
+        "key": "shinekid_729",
+        "name": "ShineKid",
         "cat": "news",
         "tier": 2,
         "status": "ok",
+        "items": 20
+      },
+      {
+        "key": "hanselminutes_with_scott_hanselman_736",
+        "name": "Hanselminutes with Scott Hanselman",
+        "cat": "podcast",
+        "tier": 2,
+        "status": "ok",
+        "items": 1
+      },
+      {
+        "key": "静风说_734",
+        "name": "静风说",
+        "cat": "news",
+        "tier": 2,
+        "status": "ok",
+        "items": 10
+      },
+      {
+        "key": "cs_cv_updates_on_arxiv_org_739",
+        "name": "arXiv 计算机视觉",
+        "cat": "ai",
+        "tier": 3,
+        "status": "ok",
         "items": 30
+      },
+      {
+        "key": "jake_blog_703",
+        "name": "Jake blog",
+        "cat": "dev",
+        "tier": 2,
+        "status": "ok",
+        "items": 20
+      },
+      {
+        "key": "nixos_development_726",
+        "name": "NixOS Development",
+        "cat": "dev",
+        "tier": 2,
+        "status": "ok",
+        "items": 25
       },
       {
         "key": "fengc_s_blog_747",
@@ -8603,6 +8675,22 @@
         "tier": 3,
         "status": "ok",
         "items": 30
+      },
+      {
+        "key": "先生制造_732",
+        "name": "先生制造",
+        "cat": "wechat",
+        "tier": 2,
+        "status": "ok",
+        "items": 20
+      },
+      {
+        "key": "东评西就_731",
+        "name": "东评西就",
+        "cat": "news",
+        "tier": 2,
+        "status": "error",
+        "items": 0
       },
       {
         "key": "for_the_zero的个人博客_748",
@@ -8621,25 +8709,9 @@
         "items": 30
       },
       {
-        "key": "nixos_development_726",
-        "name": "NixOS Development",
-        "cat": "dev",
-        "tier": 2,
-        "status": "ok",
-        "items": 25
-      },
-      {
-        "key": "data4fun_746",
-        "name": "Data4Fun",
-        "cat": "dev",
-        "tier": 3,
-        "status": "ok",
-        "items": 20
-      },
-      {
-        "key": "rokcso_s_blog_749",
-        "name": "Rokcso's Blog",
-        "cat": "dev",
+        "key": "release_notes_from_openclaw_743",
+        "name": "Release notes from openclaw",
+        "cat": "ai",
         "tier": 3,
         "status": "ok",
         "items": 10
@@ -8653,12 +8725,20 @@
         "items": 10
       },
       {
-        "key": "release_notes_from_openclaw_743",
-        "name": "Release notes from openclaw",
-        "cat": "ai",
+        "key": "rokcso_s_blog_749",
+        "name": "Rokcso's Blog",
+        "cat": "dev",
         "tier": 3,
         "status": "ok",
         "items": 10
+      },
+      {
+        "key": "data4fun_746",
+        "name": "Data4Fun",
+        "cat": "dev",
+        "tier": 3,
+        "status": "ok",
+        "items": 20
       },
       {
         "key": "invest_like_the_best_with_patrick_o_shaughnessy_737",
@@ -8669,12 +8749,12 @@
         "items": 30
       },
       {
-        "key": "明立非_mingnify的博客_756",
-        "name": "明立非|Mingnify的博客",
-        "cat": "dev",
-        "tier": 3,
+        "key": "雷蒙三十_幫助忙碌現代人的聰明工作_好好生活的生產力指南_698",
+        "name": "雷蒙三十｜幫助忙碌現代人的聰明工作、好好生活的生產力指南",
+        "cat": "news",
+        "tier": 2,
         "status": "ok",
-        "items": 20
+        "items": 10
       },
       {
         "key": "reddit_linux_self_hosted_devops_ai_762",
@@ -8685,24 +8765,8 @@
         "items": 0
       },
       {
-        "key": "翔宇工作流_758",
-        "name": "翔宇工作流",
-        "cat": "dev",
-        "tier": 3,
-        "status": "ok",
-        "items": 15
-      },
-      {
-        "key": "openai_developer_community_api_761",
-        "name": "OpenAI Developer Community · API",
-        "cat": "dev",
-        "tier": 3,
-        "status": "ok",
-        "items": 25
-      },
-      {
-        "key": "阿尔的代码屋_全栈技术笔记_760",
-        "name": "阿尔的代码屋 | 全栈技术笔记",
+        "key": "明立非_mingnify的博客_756",
+        "name": "明立非|Mingnify的博客",
         "cat": "dev",
         "tier": 3,
         "status": "ok",
@@ -8717,10 +8781,18 @@
         "items": 23
       },
       {
-        "key": "码录集_757",
-        "name": "码录集",
+        "key": "阿尔的代码屋_全栈技术笔记_760",
+        "name": "阿尔的代码屋 | 全栈技术笔记",
         "cat": "dev",
         "tier": 3,
+        "status": "ok",
+        "items": 20
+      },
+      {
+        "key": "maohang_gao_s_blog_728",
+        "name": "Maohang Gao's Blog",
+        "cat": "news",
+        "tier": 2,
         "status": "ok",
         "items": 20
       },
@@ -8731,6 +8803,14 @@
         "tier": 3,
         "status": "ok",
         "items": 30
+      },
+      {
+        "key": "openai_developer_community_api_761",
+        "name": "OpenAI Developer Community · API",
+        "cat": "dev",
+        "tier": 3,
+        "status": "ok",
+        "items": 25
       },
       {
         "key": "times_of_india_world_769",
@@ -8746,31 +8826,7 @@
         "cat": "news",
         "tier": 3,
         "status": "ok",
-        "items": 15
-      },
-      {
-        "key": "sekyoro的博客小屋_750",
-        "name": "Sekyoro的博客小屋",
-        "cat": "dev",
-        "tier": 3,
-        "status": "ok",
-        "items": 20
-      },
-      {
-        "key": "maohang_gao_s_blog_728",
-        "name": "Maohang Gao's Blog",
-        "cat": "news",
-        "tier": 2,
-        "status": "ok",
-        "items": 20
-      },
-      {
-        "key": "mit科技评论热榜_765",
-        "name": "MIT科技评论热榜",
-        "cat": "cn_tech",
-        "tier": 3,
-        "status": "ok",
-        "items": 10
+        "items": 18
       },
       {
         "key": "大橘和朋友们的周刊_764",
@@ -8789,6 +8845,22 @@
         "items": 25
       },
       {
+        "key": "mit科技评论热榜_765",
+        "name": "MIT科技评论热榜",
+        "cat": "cn_tech",
+        "tier": 3,
+        "status": "ok",
+        "items": 10
+      },
+      {
+        "key": "sciencedaily_top_772",
+        "name": "ScienceDaily Top",
+        "cat": "ai",
+        "tier": 3,
+        "status": "ok",
+        "items": 30
+      },
+      {
         "key": "wired_science_775",
         "name": "WIRED Science",
         "cat": "ai",
@@ -8797,9 +8869,9 @@
         "items": 20
       },
       {
-        "key": "sciencedaily_top_772",
-        "name": "ScienceDaily Top",
-        "cat": "ai",
+        "key": "deutsche_welle_776",
+        "name": "Deutsche Welle",
+        "cat": "news",
         "tier": 3,
         "status": "ok",
         "items": 30
@@ -8813,16 +8885,8 @@
         "items": 30
       },
       {
-        "key": "deutsche_welle_776",
-        "name": "Deutsche Welle",
-        "cat": "news",
-        "tier": 3,
-        "status": "ok",
-        "items": 30
-      },
-      {
-        "key": "economist_782",
-        "name": "The Economist",
+        "key": "dw_chinese_777",
+        "name": "DW 中文",
         "cat": "news",
         "tier": 3,
         "status": "ok",
@@ -8837,6 +8901,14 @@
         "items": 24
       },
       {
+        "key": "sekyoro的博客小屋_750",
+        "name": "Sekyoro的博客小屋",
+        "cat": "dev",
+        "tier": 3,
+        "status": "ok",
+        "items": 20
+      },
+      {
         "key": "le_monde_784",
         "name": "Le Monde",
         "cat": "news",
@@ -8845,12 +8917,12 @@
         "items": 16
       },
       {
-        "key": "google_security_blog_785",
-        "name": "Google Security Blog",
-        "cat": "tech",
+        "key": "economist_782",
+        "name": "The Economist",
+        "cat": "news",
         "tier": 3,
         "status": "ok",
-        "items": 20
+        "items": 30
       },
       {
         "key": "astro_blog_790",
@@ -8861,25 +8933,25 @@
         "items": 30
       },
       {
-        "key": "dw_chinese_777",
-        "name": "DW 中文",
-        "cat": "news",
-        "tier": 3,
-        "status": "ok",
-        "items": 30
-      },
-      {
-        "key": "站长之家_770",
-        "name": "站长之家",
-        "cat": "news",
-        "tier": 3,
-        "status": "ok",
-        "items": 10
-      },
-      {
-        "key": "tailwind_css_blog_793",
-        "name": "Tailwind CSS Blog",
+        "key": "happy_xiao_702",
+        "name": "happy xiao",
         "cat": "dev",
+        "tier": 2,
+        "status": "ok",
+        "items": 6
+      },
+      {
+        "key": "冰冻大西瓜_753",
+        "name": "冰冻大西瓜",
+        "cat": "dev",
+        "tier": 3,
+        "status": "error",
+        "items": 0
+      },
+      {
+        "key": "der_spiegel_783",
+        "name": "Der Spiegel",
+        "cat": "news",
         "tier": 3,
         "status": "ok",
         "items": 30
@@ -8901,6 +8973,22 @@
         "items": 30
       },
       {
+        "key": "google_security_blog_785",
+        "name": "Google Security Blog",
+        "cat": "tech",
+        "tier": 3,
+        "status": "ok",
+        "items": 20
+      },
+      {
+        "key": "站长之家_770",
+        "name": "站长之家",
+        "cat": "news",
+        "tier": 3,
+        "status": "ok",
+        "items": 10
+      },
+      {
         "key": "nuxt_blog_792",
         "name": "Nuxt Blog",
         "cat": "dev",
@@ -8917,22 +9005,6 @@
         "items": 24
       },
       {
-        "key": "product_hunt_797",
-        "name": "Product Hunt",
-        "cat": "dev",
-        "tier": 3,
-        "status": "ok",
-        "items": 30
-      },
-      {
-        "key": "der_spiegel_783",
-        "name": "Der Spiegel",
-        "cat": "news",
-        "tier": 3,
-        "status": "ok",
-        "items": 30
-      },
-      {
         "key": "dribbble_stories_796",
         "name": "Dribbble Stories",
         "cat": "dev",
@@ -8941,8 +9013,24 @@
         "items": 20
       },
       {
-        "key": "冰冻大西瓜_753",
-        "name": "冰冻大西瓜",
+        "key": "tailwind_css_blog_793",
+        "name": "Tailwind CSS Blog",
+        "cat": "dev",
+        "tier": 3,
+        "status": "ok",
+        "items": 30
+      },
+      {
+        "key": "如鱼饮水_715",
+        "name": "如鱼饮水",
+        "cat": "dev",
+        "tier": 2,
+        "status": "ok",
+        "items": 20
+      },
+      {
+        "key": "product_hunt_797",
+        "name": "Product Hunt",
         "cat": "dev",
         "tier": 3,
         "status": "ok",
@@ -8957,36 +9045,20 @@
         "items": 0
       },
       {
-        "key": "csstricks_789",
-        "name": "CSS-Tricks",
-        "cat": "dev",
-        "tier": 3,
-        "status": "ok",
-        "items": 15
-      },
-      {
-        "key": "如鱼饮水_715",
-        "name": "如鱼饮水",
-        "cat": "dev",
-        "tier": 2,
-        "status": "ok",
-        "items": 20
-      },
-      {
-        "key": "go_blog_800",
-        "name": "Go Blog",
-        "cat": "dev",
-        "tier": 3,
-        "status": "ok",
-        "items": 10
-      },
-      {
         "key": "rfi_cn_779",
         "name": "RFI 中文",
         "cat": "news",
         "tier": 3,
         "status": "ok",
         "items": 30
+      },
+      {
+        "key": "码录集_757",
+        "name": "码录集",
+        "cat": "dev",
+        "tier": 3,
+        "status": "ok",
+        "items": 20
       },
       {
         "key": "david_senra_901",
@@ -8997,36 +9069,12 @@
         "items": 30
       },
       {
-        "key": "创见思考_怎样度过这一生_754",
-        "name": "创见思考——怎样度过这一生",
+        "key": "go_blog_800",
+        "name": "Go Blog",
         "cat": "dev",
         "tier": 3,
         "status": "ok",
-        "items": 30
-      },
-      {
-        "key": "hard_fork_909",
-        "name": "Hard Fork",
-        "cat": "podcast",
-        "tier": 3,
-        "status": "ok",
-        "items": 2
-      },
-      {
-        "key": "happy_xiao_702",
-        "name": "happy xiao",
-        "cat": "dev",
-        "tier": 2,
-        "status": "ok",
-        "items": 6
-      },
-      {
-        "key": "蓝点网_771",
-        "name": "蓝点网",
-        "cat": "news",
-        "tier": 3,
-        "status": "ok",
-        "items": 20
+        "items": 10
       },
       {
         "key": "the_exchange_906",
@@ -9037,6 +9085,30 @@
         "items": 1
       },
       {
+        "key": "hard_fork_909",
+        "name": "Hard Fork",
+        "cat": "podcast",
+        "tier": 3,
+        "status": "ok",
+        "items": 2
+      },
+      {
+        "key": "翔宇工作流_758",
+        "name": "翔宇工作流",
+        "cat": "dev",
+        "tier": 3,
+        "status": "ok",
+        "items": 15
+      },
+      {
+        "key": "创见思考_怎样度过这一生_754",
+        "name": "创见思考——怎样度过这一生",
+        "cat": "dev",
+        "tier": 3,
+        "status": "ok",
+        "items": 30
+      },
+      {
         "key": "machine_learning_tech_brief_by_hackernoo_922",
         "name": "Machine Learning Tech Brief By HackerNoon",
         "cat": "podcast",
@@ -9045,16 +9117,40 @@
         "items": 30
       },
       {
-        "key": "programming_tech_brief_by_hackernoon_923",
-        "name": "Programming Tech Brief By HackerNoon",
-        "cat": "podcast",
+        "key": "蓝点网_771",
+        "name": "蓝点网",
+        "cat": "news",
         "tier": 3,
         "status": "ok",
-        "items": 30
+        "items": 20
       },
       {
-        "key": "the_ai_daily_brief_artificial_intelligen_926",
-        "name": "The AI Daily Brief: Artificial Intelligence News and Analysis",
+        "key": "seventy3_903",
+        "name": "Seventy3",
+        "cat": "podcast",
+        "tier": 3,
+        "status": "error",
+        "items": 0
+      },
+      {
+        "key": "晚安咖啡_902",
+        "name": "晚安咖啡GoodNightCoffee",
+        "cat": "podcast",
+        "tier": 3,
+        "status": "error",
+        "items": 0
+      },
+      {
+        "key": "隔夜市场_905",
+        "name": "隔夜市场",
+        "cat": "podcast",
+        "tier": 3,
+        "status": "error",
+        "items": 0
+      },
+      {
+        "key": "tbpn_921",
+        "name": "TBPN",
         "cat": "podcast",
         "tier": 3,
         "status": "ok",
@@ -9069,36 +9165,20 @@
         "items": 30
       },
       {
-        "key": "seventy3_903",
-        "name": "Seventy3",
-        "cat": "podcast",
+        "key": "csstricks_789",
+        "name": "CSS-Tricks",
+        "cat": "dev",
         "tier": 3,
-        "status": "error",
-        "items": 0
-      },
-      {
-        "key": "bbc_world_rsshub_804",
-        "name": "BBC World (RSSHub)",
-        "cat": "news",
-        "tier": 2,
         "status": "ok",
-        "items": 30
+        "items": 15
       },
       {
-        "key": "晚安咖啡_902",
-        "name": "晚安咖啡GoodNightCoffee",
-        "cat": "podcast",
-        "tier": 3,
-        "status": "error",
-        "items": 0
-      },
-      {
-        "key": "ai_news_minute_925",
-        "name": "AI News Minute",
+        "key": "the_ai_daily_brief_artificial_intelligen_926",
+        "name": "The AI Daily Brief: Artificial Intelligence News and Analysis",
         "cat": "podcast",
         "tier": 3,
         "status": "ok",
-        "items": 1
+        "items": 30
       },
       {
         "key": "bestblogs_934",
@@ -9117,20 +9197,20 @@
         "items": 0
       },
       {
-        "key": "tbpn_921",
-        "name": "TBPN",
+        "key": "programming_tech_brief_by_hackernoon_923",
+        "name": "Programming Tech Brief By HackerNoon",
         "cat": "podcast",
         "tier": 3,
         "status": "ok",
         "items": 30
       },
       {
-        "key": "隔夜市场_905",
-        "name": "隔夜市场",
-        "cat": "podcast",
-        "tier": 3,
-        "status": "error",
-        "items": 0
+        "key": "bbc_world_rsshub_804",
+        "name": "BBC World (RSSHub)",
+        "cat": "news",
+        "tier": 2,
+        "status": "ok",
+        "items": 30
       },
       {
         "key": "daily_tech_news_show_930",
@@ -9165,20 +9245,12 @@
         "items": 0
       },
       {
-        "key": "caixin_latest_rsshub_806",
-        "name": "财新最新 (RSSHub)",
-        "cat": "news",
-        "tier": 2,
-        "status": "ok",
-        "items": 20
-      },
-      {
-        "key": "每日AI_937",
-        "name": "每日AI",
+        "key": "ai_news_minute_925",
+        "name": "AI News Minute",
         "cat": "podcast",
         "tier": 3,
         "status": "ok",
-        "items": 30
+        "items": 1
       },
       {
         "key": "wsj_tech_news_briefing_929",
@@ -9189,8 +9261,16 @@
         "items": 1
       },
       {
-        "key": "科技最前沿_936",
-        "name": "科技最前沿 | 最新科技前沿解读，做有态度的科技课",
+        "key": "security_spoken_928",
+        "name": "Security, Spoken",
+        "cat": "podcast",
+        "tier": 3,
+        "status": "ok",
+        "items": 30
+      },
+      {
+        "key": "每日AI_937",
+        "name": "每日AI",
         "cat": "podcast",
         "tier": 3,
         "status": "ok",
@@ -9205,16 +9285,32 @@
         "items": 2
       },
       {
-        "key": "code_story_startup_podcast_for_ctos_ceos_932",
-        "name": "Code Story | Startup Podcast for CTOs, CEOs and Technical Founders",
+        "key": "caixin_latest_rsshub_806",
+        "name": "财新最新 (RSSHub)",
+        "cat": "news",
+        "tier": 2,
+        "status": "ok",
+        "items": 19
+      },
+      {
+        "key": "科技最前沿_936",
+        "name": "科技最前沿 | 最新科技前沿解读，做有态度的科技课",
         "cat": "podcast",
         "tier": 3,
         "status": "ok",
         "items": 30
       },
       {
-        "key": "security_spoken_928",
-        "name": "Security, Spoken",
+        "key": "果仁聊科技_939",
+        "name": "果仁聊科技",
+        "cat": "podcast",
+        "tier": 3,
+        "status": "ok",
+        "items": 30
+      },
+      {
+        "key": "code_story_startup_podcast_for_ctos_ceos_932",
+        "name": "Code Story | Startup Podcast for CTOs, CEOs and Technical Founders",
         "cat": "podcast",
         "tier": 3,
         "status": "ok",
@@ -9237,34 +9333,18 @@
         "items": 30
       },
       {
-        "key": "果仁聊科技_939",
-        "name": "果仁聊科技",
-        "cat": "podcast",
-        "tier": 3,
-        "status": "ok",
-        "items": 30
-      },
-      {
         "key": "wallstreetcn_live_805",
         "name": "华尔街见闻直播",
         "cat": "news",
         "tier": 1,
         "status": "error",
         "items": 0
-      },
-      {
-        "key": "东评西就_731",
-        "name": "东评西就",
-        "cat": "news",
-        "tier": 2,
-        "status": "error",
-        "items": 0
       }
     ],
-    "ts": "2026-12-04T23:19:12.667268+08:00"
+    "ts": "2026-12-10T00:16:23.996552+08:00"
   },
   "last_deploy": null,
-  "total_items_latest": 9843,
-  "total_items_oldest": 9465,
-  "items_delta": 378
+  "total_items_latest": 10386,
+  "total_items_oldest": 10386,
+  "items_delta": 0
 }
