@@ -422,5 +422,6 @@
  "twobirdsfly/Hentai-Park": "跨平台多媒体聚合客户端，支持视频、音声及文本资源的播放与管理",
  "sakuraoxo-clio/weiyu-vibevideo-skills": "基于Remotion的AI视频剪辑技能包，用于生成创意视频。",
  "larashero3-dotcom/lieflat-less-ai-tone": "基于语料统计的去 AI 味 Skill，属于 AI 代理能力",
- "debpalash/VoiceStudio": "本地化 TTS/语音克隆与配音工具，涵盖多语言语音生成工作流"
+ "debpalash/VoiceStudio": "本地化 TTS/语音克隆与配音工具，涵盖多语言语音生成工作流",
+ "panqing0313/dsh-plugin-weixin": "微信通道插件，连接本地Agent与微信"
 }
