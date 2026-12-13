@@ -425,7 +425,7 @@
  "panqing0313/dsh-plugin-weixin": "微信通道插件，用于与 DSH Agent 交互",
  "liyupi/awesome-vibe-coding-websites": "awesome 合集，聚合多模型网站模板与提示词",
  "VoltAgent/claude-code-skills": "Agent 技能集，为 Claude Code 等提供扩展能",
- "genspark-ai/genoffice": "面向AI编程工具的Office文档操作技能与CLI工具链",
- "CopilotKit/OpenBot": "CopilotKit 开源多智能体运行时框架，支持任意模型与",
- "sudiptacmd/homedroid": "将闲置安卓机改造为多服务家庭服务器"
+ "genspark-ai/genoffice": "集成CLI与Agent技能，专为编程工具链提供办公文档自动化",
+ "CopilotKit/OpenBot": "生产级AI Agent框架，支持自托管与全栈集成。",
+ "sudiptacmd/homedroid": "将闲置安卓手机改造为家用服务器的实用工具方案"
 }
