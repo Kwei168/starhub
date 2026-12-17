@@ -454,5 +454,6 @@
  "VoltAgent/claude-code-skills": "agent",
  "genspark-ai/genoffice": "coding",
  "CopilotKit/OpenBot": "agent",
- "sudiptacmd/homedroid": "tools"
+ "sudiptacmd/homedroid": "tools",
+ "lonely-dance-lab/viral-topic-distill": "tools"
 }
