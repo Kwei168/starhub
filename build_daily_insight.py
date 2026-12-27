@@ -153,6 +153,10 @@ EMBED_MODEL = "BAAI/bge-m3"
 EMBED_URL = "https://api.siliconflow.cn/v1/embeddings"
 EMBED_BATCH = 32
 EMBED_DIM = 1024
+# 本地 fastembed 回退模型：只列 fastembed TextEmbedding 真正支持的（0.10.0 起已移除
+# intfloat/multilingual-e5-small，中文只剩 bge-small-zh-v1.5，512 维 ≠ EMBED_DIM，
+# 回退场次由 _compatible_new_vectors 挡住与 1024 维缓存混拼）
+LOCAL_FALLBACK_MODELS = ["BAAI/bge-small-zh-v1.5"]
 CHUNK_SIZE = 300       # 目标 chunk token 数
 CHUNK_OVERLAP = 50     # chunk 重叠 token 数
 FAISS_INDEX_FILE = "daily_insight_faiss.index"
@@ -785,7 +789,7 @@ def _embed_chunks(texts):
     try:
         from llama_index.embeddings.fastembed import FastEmbedEmbedding
         from llama_index.core import Settings
-        for model_name in ["intfloat/multilingual-e5-small", "BAAI/bge-small-zh-v1.5"]:
+        for model_name in LOCAL_FALLBACK_MODELS:
             try:
                 Settings.embed_model = FastEmbedEmbedding(model_name=model_name)
                 vecs = Settings.embed_model.get_text_embedding_batch(texts, show_progress=False)
@@ -798,6 +802,28 @@ def _embed_chunks(texts):
         pass
 
     return None, None
+
+
+def _compatible_new_vectors(old_vecs, old_model, new_vecs, new_model):
+    """新向量与旧缓存维度不一致时弃用新向量（返回 [], old_model）。
+
+    主 API 超时会回退本地 fastembed（BAAI/bge-small-zh-v1.5，512 维），缓存却是主模型
+    BAAI/bge-m3 的 1024 维；两个空间的向量不可比，直接拼进一个矩阵还会把 _np.vstack
+    炸成 ValueError（2026-12-27 三场连红：洞察崩 → 缺 daily-insight-history.html → Pages 整场不发）。
+    弃用本轮新向量、降级旧缓存即可让洞察照常产出（新增条目按既有"无向量出局"规则离开）。
+    """
+    if not new_vecs:
+        return [], old_model
+    if old_vecs is not None and getattr(old_vecs, "ndim", 0) == 2:
+        old_dim = old_vecs.shape[1]
+        new_dim = len(new_vecs[0])
+        if new_dim != old_dim:
+            print("[每日洞察] 向量维度不一致: 新向量 %d 维（%s）≠ 旧缓存 %d 维（%s），"
+                  "弃用本轮新向量、降级旧缓存" % (
+                      new_dim, new_model or "?", old_dim, old_model or "?"),
+                  file=sys.stderr)
+            return [], old_model
+    return list(new_vecs), (new_model or old_model)
 
 
 # ──────────────────── RAG: FAISS 索引 ────────────────────
@@ -5403,8 +5429,8 @@ def main():
         need_texts = [c.get("text", "")[:1000] for c in need_embed]
         new_vecs_result, new_model = _embed_chunks(need_texts)
         if new_vecs_result:
-            new_vecs_list = new_vecs_result
-            embed_model = new_model or old_model
+            new_vecs_list, embed_model = _compatible_new_vectors(
+                old_vecs, old_model, new_vecs_result, new_model)
         else:
             print("[每日洞察] 新增 embedding 失败，尝试降级到旧缓存", file=sys.stderr)
 

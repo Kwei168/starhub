@@ -560,6 +560,24 @@ PLACEHOLDER_INDEX = """<!DOCTYPE html>
 </body></html>
 """
 
+# 洞察历史页兜底源（同首页：Pages 域静态托管）。线上真页实测 588 KB、本地旧版 10.9 KB，
+# 且带标题标记；错误页/半截页既小于底线又缺标记 ⇒ 一律不顶上（错误页比缺件更糟）。
+PAGES_INSIGHT_URL = "https://kwei168.github.io/starhub/daily-insight-history.html"
+MIN_REAL_INSIGHT_BYTES = 2000
+INSIGHT_PAGE_MARK = "每日深度洞察"
+PLACEHOLDER_INSIGHT_HISTORY = """<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日深度洞察 · 历史</title></head>
+<body style="font-family:system-ui,sans-serif;max-width:38em;margin:6rem auto;padding:0 1.2em;line-height:1.7">
+<h1 style="font-size:1.15rem">洞察历史暂缺</h1>
+<p>本场每日洞察没有生成新页面（上游 embedding 或生成步骤失败），这一刻先停在上一条动态，
+下一场构建会自动补齐。</p>
+<p>其余栏目不受影响：<a href="index.html">首页</a> ·
+<a href="ai-daily.html">AI 晨报</a> · <a href="rss-aggregator.html">RSS 收藏</a>。</p>
+</body></html>
+"""
+
 
 def fetch_live_index(url):
     """取回线上首页正文；取不到返回 None。测试里打桩它（本机这条通道要走代理，CI 直连可用）。"""
@@ -601,6 +619,47 @@ def write_index_fallback(out_dir="."):
     print("[首页兜底] 取不到上一版首页，写占位页（宁可不美，不可缺件）")
     return "placeholder"
 
+
+def fetch_live_insight_history(url):
+    """取回线上洞察历史页正文；取不到返回 None。测试里打桩它（本机这条通道要走代理，CI 直连可用）。"""
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": "starhub-build/1.0"})
+        with urllib.request.urlopen(req, timeout=30) as r:
+            if getattr(r, "status", 200) != 200:
+                return None
+            return r.read().decode("utf-8", "replace")
+    except Exception as exc:  # noqa: BLE001
+        print("[洞察兜底] 取线上洞察历史页失败：%s" % exc, file=sys.stderr)
+        return None
+
+
+def _looks_like_real_insight_history(body):
+    return (bool(body) and body.lstrip().startswith("<!DOCTYPE html>")
+            and "</html>" in body and INSIGHT_PAGE_MARK in body
+            and len(body) >= MIN_REAL_INSIGHT_BYTES)
+
+
+def write_insight_history_fallback(out_dir="."):
+    """洞察失败/缺件时才补 daily-insight-history.html：先取线上上一版，取不到写占位页。
+
+    为什么必须有这一步（2026-12-27 三场连红，run 52030447610 / 52035083921 / 52041456430）：
+    每日洞察因 embedding 维度崩溃没写出本页，页面 HTML 又已退出 git ⇒ 工作树没有兜底副本
+    ⇒ Stage 必检清单缺件 ⇒ Upload/Deploy Pages 双双跳过，整站那一小时不发布。
+    判据：tests/rss_history/test_insight_history_fallback.py。
+    """
+    path = os.path.join(out_dir, "daily-insight-history.html")
+    if os.path.exists(path) and os.path.getsize(path) >= MIN_REAL_INSIGHT_BYTES:
+        return None
+    body = fetch_live_insight_history(PAGES_INSIGHT_URL)
+    if _looks_like_real_insight_history(body):
+        with open(path, "w", encoding="utf-8") as fh:
+            fh.write(body)
+        print("[洞察兜底] 本场洞察未生成页面，已用线上上一版顶上（%d B）⇒ Pages 不缺件" % len(body))
+        return "live"
+    with open(path, "w", encoding="utf-8") as fh:
+        fh.write(PLACEHOLDER_INSIGHT_HISTORY)
+    print("[洞察兜底] 取不到上一版洞察历史页，写占位页（宁可不美，不可缺件）")
+    return "placeholder"
 
 
 def load_build_config():
@@ -1483,6 +1542,11 @@ def main(mode="full"):
     except Exception:
         import traceback
         print("::error::[每日洞察] 生成失败:\n%s" % traceback.format_exc(), file=sys.stderr)
+
+    # 洞察历史页兜底：页面 HTML 已退出 git，洞察失败/无历史时工作树没有这个文件，而 Stage
+    # 必检清单含它 ⇒ 一个模块失败会让整场 Pages 不发布（2026-12-27 三场连红）。
+    # 判据：tests/rss_history/test_insight_history_fallback.py
+    write_insight_history_fallback()
 
     print("更新完成：共 %d 个项目" % len(out))
 
