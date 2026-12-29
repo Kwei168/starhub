@@ -433,6 +433,7 @@
  "yikart/AiToEarn": "利用AI实现自动发布变现的一人公司工具",
  "OpenBMB/StaffDeck": "面向企业的数字员工平台，属于一人公司或业务自动化范畴。",
  "OrderG-X/dsh-design-studio": "面向AI编程Agent的设计工作台，支持代码生成与MCP集成",
- "PopostAI/popost": "AI视频与图文内容复刻工具",
- "kevinzhow/mili-tts": "基于Rust的轻量级中文神经语音合成工具"
+ "PopostAI/popost": "本地运行多智能体视频复刻与内容生成框架",
+ "kevinzhow/mili-tts": "纯 Rust 实现的轻量级中文语音合成器，属于 TTS 音频",
+ "konlu/VideoHot": "面向短视频创作者的本地工作台，含基准与离线ASR功能"
 }
