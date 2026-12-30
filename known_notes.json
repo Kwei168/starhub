@@ -435,5 +435,6 @@
  "OrderG-X/dsh-design-studio": "面向AI编程Agent的设计工作台，支持代码生成与MCP集成",
  "PopostAI/popost": "AI 视频/图文重制与内容复用工具，支持多平台链接转项目",
  "kevinzhow/mili-tts": "中文神经语音合成工具，将文本转换为24kHz高质量音频。",
- "konlu/VideoHot": "桌面端短视频创作工作台，具备ASR、雷达及归档功能。"
+ "konlu/VideoHot": "桌面端短视频创作工作台，具备ASR、雷达及归档功能。",
+ "infiniflow/ragflow": "Agent原生RAG引擎，具备上下文基础设施能力"
 }
