@@ -34,7 +34,6 @@
  "K-Dense-AI/scientific-agent-skills": "agent",
  "KKKKhazix/AIHOT": "tools",
  "KKKKhazix/khazix-skills": "agent",
- "KongFangXun/sofagent": "agent",
  "Kwei168/tvbox": "media",
  "Kwei168/werss": "info",
  "Leonxlnx/taste-skill": "coding",
@@ -465,5 +464,6 @@
  "PopostAI/popost": "video",
  "kevinzhow/mili-tts": "media",
  "konlu/VideoHot": "video",
- "infiniflow/ragflow": "agent"
+ "infiniflow/ragflow": "agent",
+ "KongFangXun/sofagent-archive": "coding"
 }
