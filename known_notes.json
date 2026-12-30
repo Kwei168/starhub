@@ -36,7 +36,6 @@
  "K-Dense-AI/scientific-agent-skills": "Agent技能库，提供科学代理所需的专业技能和工具",
  "KKKKhazix/AIHOT": "基于MCP的自托管热点聚合框架，可自定义信源生成日报。",
  "KKKKhazix/khazix-skills": "数字生命卡兹克的开源 AI Skills 合集，支持 Cla",
- "KongFangXun/sofagent": "面向AI Agent治理与审计的运行时框架，提供变更审查与安",
  "Kwei168/tvbox": "基于Tvbox的自用媒体聚合配置，用于影视资源检索与播放。",
  "Kwei168/werss": "公众号内容聚合与RSS订阅管理工具，偏向资讯采集与整理。",
  "Leonxlnx/taste-skill": "Claude Code技能，优化AI生成代码的品味与质量",
@@ -436,5 +435,6 @@
  "PopostAI/popost": "AI 视频/图文重制与内容复用工具，支持多平台链接转项目",
  "kevinzhow/mili-tts": "中文神经语音合成工具，将文本转换为24kHz高质量音频。",
  "konlu/VideoHot": "桌面端短视频创作工作台，具备ASR、雷达及归档功能。",
- "infiniflow/ragflow": "Agentic RAG引擎，作为Agent基础设施提供检索与"
+ "infiniflow/ragflow": "Agentic RAG引擎，作为Agent基础设施提供检索与",
+ "KongFangXun/sofagent-archive": "AI编码代理的审计框架与MCP工具集"
 }
