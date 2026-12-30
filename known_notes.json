@@ -436,5 +436,5 @@
  "kevinzhow/mili-tts": "中文神经语音合成工具，将文本转换为24kHz高质量音频。",
  "konlu/VideoHot": "桌面端短视频创作工作台，具备ASR、雷达及归档功能。",
  "infiniflow/ragflow": "Agentic RAG引擎，作为Agent基础设施提供检索与",
- "KongFangXun/sofagent-archive": "面向AI编程智能体的审计、治理与合规工程工具链。"
+ "KongFangXun/sofagent-archive": "开源FDE框架，含审计规则与MCP工具集，属Agent运行时"
 }
